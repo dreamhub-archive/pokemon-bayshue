@@ -1,0 +1,157 @@
+"aa" = (/turf,/area)
+"ab" = (/turf,/area/nosee)
+"ac" = (/turf,/area/dense)
+"ad" = (/mob/people/Nurse_Joy,/turf,/area)
+"ae" = (/turf,/area/Teleporting/warp{name = "pvp1enter"; GX = 3; GY = 44; GZ = 2})
+"af" = (/turf/rooms/Centerinside,/area/dense)
+"ag" = (/turf,/area/Teleporting/warp{name = "center1leave"; GX = 39; GY = 19; GZ = 5})
+"ah" = (/turf,/area/Teleporting/warp{name = "center2leave"; GX = 12; GY = 15; GZ = 1})
+"ai" = (/mob/Professer_Oak,/turf,/area/dense)
+"aj" = (/turf/OakInside,/area)
+"ak" = (/turf,/area/Teleporting/warp{name = "oakleave"; GX = 21; GY = 5; GZ = 4})
+"al" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "0,8"},/turf/Misc/Shop{tag = ""; icon_state = "0,8"},/area/nosee)
+"am" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "1,8"},/turf/Misc/Shop{tag = ""; icon_state = "1,8"},/area/nosee)
+"an" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "2,8"},/turf/Misc/Shop{tag = ""; icon_state = "2,8"},/area/nosee)
+"ao" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "3,8"},/turf/Misc/Shop{tag = ""; icon_state = "3,8"},/area/nosee)
+"ap" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "4,8"},/turf/Misc/Shop{tag = ""; icon_state = "4,8"},/area/nosee)
+"aq" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "5,8"},/turf/Misc/Shop{tag = ""; icon_state = "5,8"},/area/nosee)
+"ar" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "6,8"},/turf/Misc/Shop{tag = ""; icon_state = "6,8"},/area/nosee)
+"as" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "7,8"},/turf/Misc/Shop{tag = ""; icon_state = "7,8"},/area/nosee)
+"at" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "8,8"},/turf/Misc/Shop{tag = ""; icon_state = "8,8"},/area/nosee)
+"au" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "9,8"},/turf/Misc/Shop{tag = ""; icon_state = "9,8"},/area/nosee)
+"av" = (/turf/rooms/PokeshopInside{tag = ""; icon_state = "10,8"},/turf/Misc/Shop{tag = ""; icon_state = "10,8"},/area/nosee)
+"aw" = (/turf/Misc/Shop{tag = ""; icon_state = "0,7"},/area)
+"ax" = (/turf/Misc/Shop{tag = ""; icon_state = "1,7"},/area)
+"ay" = (/turf/Misc/Shop{tag = ""; icon_state = "2,7"},/area)
+"az" = (/turf/Misc/Shop{tag = ""; icon_state = "3,7"},/area)
+"aA" = (/turf/Misc/Shop{tag = ""; icon_state = "4,7"},/area)
+"aB" = (/turf/Misc/Shop{tag = ""; icon_state = "5,7"},/area)
+"aC" = (/turf/Misc/Shop{tag = ""; icon_state = "6,7"},/area)
+"aD" = (/turf/Misc/Shop{tag = ""; icon_state = "7,7"},/area)
+"aE" = (/turf/Misc/Shop{tag = ""; icon_state = "8,7"},/area)
+"aF" = (/turf/Misc/Shop{tag = ""; icon_state = "9,7"},/area)
+"aG" = (/turf/Misc/Shop{tag = ""; icon_state = "10,7"},/area)
+"aH" = (/turf/Misc/Shop{tag = ""; icon_state = "0,6"},/area)
+"aI" = (/turf/Misc/Shop{tag = ""; icon_state = "1,6"},/area)
+"aJ" = (/mob/people/Shopguy2,/turf/Misc/Shop{tag = ""; icon_state = "2,6"},/area)
+"aK" = (/turf/Misc/Shop{tag = ""; icon_state = "3,6"},/area/dense)
+"aL" = (/turf/Misc/Shop{tag = ""; icon_state = "4,6"},/area/dense)
+"aM" = (/turf/Misc/Shop{tag = ""; icon_state = "5,6"},/area/dense)
+"aN" = (/turf/Misc/Shop{tag = ""; icon_state = "6,6"},/area/dense)
+"aO" = (/turf/Misc/Shop{tag = ""; icon_state = "7,6"},/area/dense)
+"aP" = (/turf/Misc/Shop{tag = ""; icon_state = "8,6"},/area/dense)
+"aQ" = (/turf/Misc/Shop{tag = ""; icon_state = "9,6"},/area/dense)
+"aR" = (/turf/Misc/Shop{tag = ""; icon_state = "10,6"},/area/dense)
+"aS" = (/mob/people/Shopguy2,/turf,/area)
+"aT" = (/turf/Misc/Shop{tag = ""; icon_state = "0,5"},/area)
+"aU" = (/turf/Misc/Shop{tag = ""; icon_state = "1,5"},/area)
+"aV" = (/mob/people/Shopguy,/turf/Misc/Shop{tag = ""; icon_state = "2,5"},/area)
+"aW" = (/turf/Misc/Shop{tag = ""; icon_state = "3,5"},/area/dense)
+"aX" = (/turf/Misc/Shop{tag = ""; icon_state = "4,5"},/area)
+"aY" = (/turf/Misc/Shop{tag = ""; icon_state = "5,5"},/area)
+"aZ" = (/turf/Misc/Shop{tag = ""; icon_state = "6,5"},/area)
+"ba" = (/turf/Misc/Shop{tag = ""; icon_state = "7,5"},/area)
+"bb" = (/turf/Misc/Shop{tag = ""; icon_state = "8,5"},/area)
+"bc" = (/turf/Misc/Shop{tag = ""; icon_state = "9,5"},/area)
+"bd" = (/turf/Misc/Shop{tag = ""; icon_state = "10,5"},/area)
+"be" = (/mob/people/Shopguy,/turf,/area)
+"bf" = (/turf/Misc/Shop{tag = ""; icon_state = "0,4"},/area)
+"bg" = (/turf/Misc/Shop{tag = ""; icon_state = "1,4"},/area)
+"bh" = (/turf/Misc/Shop{tag = ""; icon_state = "2,4"},/area)
+"bi" = (/turf/Misc/Shop{tag = ""; icon_state = "3,4"},/area/dense)
+"bj" = (/turf/Misc/Shop{tag = ""; icon_state = "4,4"},/area)
+"bk" = (/turf/Misc/Shop{tag = ""; icon_state = "5,4"},/area)
+"bl" = (/turf/Misc/Shop{tag = ""; icon_state = "6,4"},/area)
+"bm" = (/turf/Misc/Shop{tag = ""; icon_state = "7,4"},/area)
+"bn" = (/turf/Misc/Shop{tag = ""; icon_state = "8,4"},/area)
+"bo" = (/turf/Misc/Shop{tag = ""; icon_state = "9,4"},/area)
+"bp" = (/turf/Misc/Shop{tag = ""; icon_state = "10,4"},/area)
+"bq" = (/turf/Misc/Shop{tag = ""; icon_state = "0,3"},/area/dense)
+"br" = (/turf/Misc/Shop{tag = ""; icon_state = "1,3"},/area/dense)
+"bs" = (/turf/Misc/Shop{tag = ""; icon_state = "2,3"},/area/dense)
+"bt" = (/turf/Misc/Shop{tag = ""; icon_state = "3,3"},/area/dense)
+"bu" = (/turf/Misc/Shop{tag = ""; icon_state = "4,3"},/area)
+"bv" = (/turf/Misc/Shop{tag = ""; icon_state = "5,3"},/area)
+"bw" = (/turf/Misc/Shop{tag = ""; icon_state = "6,3"},/area)
+"bx" = (/turf/Misc/Shop{tag = ""; icon_state = "7,3"},/area/dense)
+"by" = (/turf/Misc/Shop{tag = ""; icon_state = "8,3"},/area/dense)
+"bz" = (/turf/Misc/Shop{tag = ""; icon_state = "9,3"},/area)
+"bA" = (/turf/Misc/Shop{tag = ""; icon_state = "10,3"},/area/dense)
+"bB" = (/turf/Misc/Shop{tag = ""; icon_state = "0,2"},/area)
+"bC" = (/turf/Misc/Shop{tag = ""; icon_state = "1,2"},/area/dense)
+"bD" = (/turf/Misc/Shop{tag = ""; icon_state = "2,2"},/area/dense)
+"bE" = (/turf/Misc/Shop{tag = ""; icon_state = "3,2"},/area)
+"bF" = (/turf/Misc/Shop{tag = ""; icon_state = "4,2"},/area)
+"bG" = (/turf/Misc/Shop{tag = ""; icon_state = "5,2"},/area)
+"bH" = (/turf/Misc/Shop{tag = ""; icon_state = "6,2"},/area)
+"bI" = (/turf/Misc/Shop{tag = ""; icon_state = "7,2"},/area/dense)
+"bJ" = (/turf/Misc/Shop{tag = ""; icon_state = "8,2"},/area/dense)
+"bK" = (/turf/Misc/Shop{tag = ""; icon_state = "9,2"},/area)
+"bL" = (/turf/Misc/Shop{tag = ""; icon_state = "10,2"},/area/dense)
+"bM" = (/turf/Misc/Shop{tag = ""; icon_state = "0,1"},/area)
+"bN" = (/turf/Misc/Shop{tag = ""; icon_state = "1,1"},/area/dense)
+"bO" = (/turf/Misc/Shop{tag = ""; icon_state = "2,1"},/area/dense)
+"bP" = (/turf/Misc/Shop{tag = ""; icon_state = "3,1"},/area)
+"bQ" = (/turf/Misc/Shop{tag = ""; icon_state = "4,1"},/area)
+"bR" = (/turf/Misc/Shop{tag = ""; icon_state = "5,1"},/area)
+"bS" = (/turf/Misc/Shop{tag = ""; icon_state = "6,1"},/area)
+"bT" = (/turf/Misc/Shop{tag = ""; icon_state = "7,1"},/area)
+"bU" = (/turf/Misc/Shop{tag = ""; icon_state = "8,1"},/area)
+"bV" = (/turf/Misc/Shop{tag = ""; icon_state = "9,1"},/area)
+"bW" = (/turf/Misc/Shop{tag = ""; icon_state = "10,1"},/area)
+"bX" = (/turf/Misc/Shop{tag = ""; icon_state = "0,0"},/area/dense)
+"bY" = (/turf/Misc/Shop{tag = ""; icon_state = "1,0"},/area)
+"bZ" = (/turf/Misc/Shop{tag = ""; icon_state = "2,0"},/area)
+"ca" = (/turf/Misc/Shop{tag = ""; icon_state = "3,0"},/area)
+"cb" = (/turf/Misc/Shop{tag = ""; icon_state = "4,0"},/area/Teleporting/warp{name = "shop1leave"; GX = 36; GY = 6; GZ = 5})
+"cc" = (/turf/Misc/Shop{tag = ""; icon_state = "5,0"},/area)
+"cd" = (/turf/Misc/Shop{tag = ""; icon_state = "6,0"},/area)
+"ce" = (/turf/Misc/Shop{tag = ""; icon_state = "7,0"},/area)
+"cf" = (/turf/Misc/Shop{tag = ""; icon_state = "8,0"},/area)
+"cg" = (/turf/Misc/Shop{tag = ""; icon_state = "9,0"},/area)
+"ch" = (/turf/Misc/Shop{tag = ""; icon_state = "10,0"},/area/dense)
+"ci" = (/turf/rooms/PokeshopInside,/area/dense)
+"cj" = (/turf,/area/Teleporting/warp{name = "shop2leave"; GX = 13; GY = 34; GZ = 1})
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abacacacacacaaaaaaaaaaacacacacacacabacacacacacaaaaaaaaaaacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaa
+abacaaaaaaacaaaaaaadaaacaaaaaaaaacabacaaaaaaacaaaaaaadaaacaaaaaaaaacacacacacacacacacacacacacacacacaa
+abacaaaaaaacacacacacacacaaaaaaaaacabacaaaaaaacacacacacacacaaaaaaaaacacaaaaaaaaaaaaaaaaaaaaaaaaaaacaa
+abacaaaaaaaaaaaaaaaaaaaaaaaaaaaaacabacaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacaaaaaaacacacacacacacacacacacaa
+abaeaaaaaaaaaaaaaaaaaaaaaaaaaaaaacabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacacacacaaaaaaaaaaaaaaaaaaacacaa
+abaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacacaaaaaaaaaaaaaaaaacacaaacacaa
+abacaaaaaaaaaaaaaaaaaaaaaaaaaaaaacabacaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacaaaaaaaaaaaaaaaaaaacacaaacacaa
+abafaaaaaaaaaaaaagaaaaaaaaaaaaacacaaafaaaaaaaaaaaaahaaaaaaaaaaaaacacacacacacacaaaiaaaaaaaaaaaaacacaa
+abacacacacacacacacacacacacacacacaaaaacacacacacacacacacacacacacacacacacaaaaaaacaaaaaaaaaaaaacacaaacaa
+abaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabacacacacacaaaaaaaaaaaaacacacacaa
+abaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabacaaaaaaaaaaaaaaaaaaaaaaaaaaacaa
+abacacacacacaaaaaaaaaaacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaacacacacacaaacaaaaaaaaaaaaaaaaaaacacacaa
+abacaaaaaaacaaaaaaadaaacaaaaaaaaacaaaaaaaaaaaaaaaaaaadaaaaaaaaaaaaacacacacaaaaaaaaaaaaaaaaaaacacacaa
+abacaaaaaaacacacacacacacaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacacacaaaaaaaaaaaaaaaaaaacacacaa
+abacaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacajaaaaaaaaaaakakaaaaaaaaacacaa
+abaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacacacacacacacacacacacacacacacaa
+abaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abacaaaaaaaaaaaaaaaaaaaaaaaaaaaaacabacaaaaaaaaaaaaaaaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abafaaaaaaaaaaaaahaaaaaaaaaaaaacacabafaaaaaaaaaaaaahaaaaaaaaaaaaacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abacacacacacacacacacacacacacacacacabacacacacacacacacacacacacacacababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaabalamanaoapaqarasatauavababaaaaaaaaaaaaaaaaaaaaaaababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaabawaxayazaAaBaCaDaEaFaGabacaaaaaaaaaaaaaaaaaaaaaaababaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaa
+aaabaHaIaJaKaLaMaNaOaPaQaRabacaaaaaSacacacacacacacacababaaaaaSacacacacacacacacacaaaaaaaaaaaaaaaaaaaa
+aaabaTaUaVaWaXaYaZbabbbcbdabacaaaabeacaaaaaaaaaaaaaaababaaaabeacaaaaaaaaaaaaaaacaaaaaaaaaaaaaaaaaaaa
+aaabbfbgbhbibjbkblbmbnbobpabacaaaaaaacaaaaaaaaaaaaaaababaaaaaaacaaaaaaaaaaaaacacaaaaaaaaaaaaaaaaaaaa
+aaabbqbrbsbtbubvbwbxbybzbAabacacacacacaaaaaaacacaaacabacacacacacaaaaaaaaaaaaacacaaaaaaaaaaaaaaaaaaaa
+aaabbBbCbDbEbFbGbHbIbJbKbLabacaaacacaaaaaaaaacacaaacabacaaacacaaaaaaaaaaaaaaacacaaaaaaaaaaaaaaaaaaaa
+aaabbMbNbObPbQbRbSbTbUbVbWabacaaacacaaaaaaaaacacaaacabacaaacacaaaaaaaaaaaaaaacacaaaaaaaaaaaaaaaaaaaa
+aaabbXbYbZcacbcccdcecfcgchababciaaaaaacjaaaaaaaaaaacababciaaaaaaaaaaaaaaaaaaacacaaaaaaaaaaaaaaaaaaaa
+aaabababababababababababababababacacacacacacacacacabababacacacacacacacacacacababaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}

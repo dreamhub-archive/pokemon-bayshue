@@ -1,0 +1,49 @@
+"a" = (/turf,/area)
+"b" = (/turf,/area/nosee)
+"c" = (/mob/login/NewChar,/turf,/area)
+"d" = (/mob/login/LoadChar,/turf,/area)
+"e" = (/turf/Misc/TitleScreen,/area)
+"f" = (/turf/titlescreen/oakscreen,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+aaaaaaaaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+aaaaaaaaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+acaccddddaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+accccddddaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+aaaaaaaaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+accccddddaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+accccddddaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+aaaaaaaaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+aaaaaaaaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+aaaaaaaaaaaaaaaabaaaaaaaaaabaaaaaaaaaaaa
+eaaaaaaaaaaaaaaabfaaaaaaaaabaaaaaaaaaaaa
+aaaaaaaaaaaaaaaabbbbbbbbbbbbaaaaaaaaaaaa
+bbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}

@@ -1,0 +1,64 @@
+"a" = (/turf/lightgrass/lightgrass36,/turf/tree/treemiddle,/area)
+"b" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/area)
+"c" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/area/dense)
+"d" = (/turf/lightgrass/lightgrass36,/area/Teleporting/warp{name = "bambottaenter"; GX = 20; GY = 2; GZ = 1})
+"e" = (/turf/tree/treebottom,/area)
+"f" = (/turf/lightgrass/lightgrass36,/turf/tree/tallgrass,/area/route2)
+"g" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/tree/tallgrass,/area/route2)
+"h" = (/turf/lightgrass/lightgrass36,/area)
+"i" = (/turf/lightgrass/lightgrass36,/turf/tree/treemiddle,/area/route2)
+"j" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/tree/treemiddle,/area)
+"k" = (/turf/tree/treebottom,/turf/tree/treemiddle,/area)
+"l" = (/turf/lightgrass/lightgrass36,/area/Teleporting/warp{name = "pinefallenter2"; GX = 39; GY = 18; GZ = 5})
+"m" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/tree/tallgrass,/turf/tree/treetop,/area)
+"n" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/tree/tallgrass,/turf/tree/treetop,/area/route2)
+"o" = (/turf/tree/treebottom,/area/route2)
+"p" = (/turf/lightgrass/lightgrass36,/area/route2)
+"q" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/area/route2)
+"r" = (/turf/lightgrass/lightgrass36,/turf/tree/tallgrass,/turf/tree/treetop,/area/route2)
+"s" = (/turf/lightgrass/lightgrass36,/turf/cliff/cliffs4,/area)
+"t" = (/turf/lightgrass/lightgrass36,/turf/cliff/cliffs3,/area)
+"u" = (/turf/lightgrass/lightgrass36,/turf/cliff/cliffs1,/area)
+
+(1,1,1) = {"
+aaaaaaaaaabbbbbbbbbbcdddcbbbbbbbbbbbbbbb
+aaaaaaaaaaaaaaaaaaaaefffaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaagffhaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaehffiaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaafhfhaaaaaaaaaaaaaaaa
+aaaaaaaaaajjjjjjjjjjbbffaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaafhaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaffaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaffkkkkkaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaafhkkkkkeeeeeeeaaaa
+aaaaaaaaaaaaaaaaaaaaaahfeeeeehfhfhhhaaaa
+eeeeeeeeeaaaaaaaaaaaaafhfhfhfffffffhaaaa
+lfhfhfhfhaaaaaaaaaaaaabmnnbnnnnnbbfhaaaa
+nbnnnbfhfaaaaaaaaaaaaaaaaaaaaaaaaaffaaaa
+aaaaaehfhaaaaaaaaaaaaaaaaaaaaaaaaahheeea
+aaeeeffbnaaaaaaaaaaaaaaaaaaaaaaaaafffffa
+aoffhfbaaaaaaaaaaaaaaaaaaaaaaaaaaahfffha
+afhbgbaaaaaaaaaaaaaaaaaaaaaaaaaaainnbhfa
+ahfaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafha
+afhaaaaaaaeeeeeeeeeeeeeeeeeeeeeekkaaahha
+affaaaaaaaffhfhfhhhfffphfhfhfphfaaaaaffa
+afheeaaaaafhffhhfffffhffhfhfpffhaaaaafha
+ahfhfaaaaahfhbnnnbqqffhffffhfhffaaaaafha
+arbfhaaaaaffhaaaaaaastttttttttuhaaaaaffa
+aaahfaaaaahfhaaaaaaahfffhffhffhfaaaaafha
+aaaffaaaaifhfaaaaaaanbnnnnbnbbfhjjjjjhfa
+aaahfaaaaahfhaaaaaaaaaaaaaaaaaffaaaaaffa
+aaafhaaaaafffaaaaaaaaaaaaaaaaaffaaaaafha
+aaaffaaaaaffhaaaaaaaaaaaaaaaaahhaaaaahfa
+eeehheeeeefhfaaaaaaaaaaaaaaaaahhaaaaafha
+fhfhpfhhhhffhaaaaaaaaaaaaaaaaafhaaaaaffa
+hfhhfffffhfhfaaaaaaaaaaaaaaaaaffaaaaafha
+fhfhfhhhffhfpaaaaaaaeeeeeeeeeehfkkkeeffa
+bbbbbbbbbbbnbaaaaaaahfhfhfffhfffaaanffha
+aaaaaaaaaaaaaaaaaaaafhfhffhffffhaaaefhna
+aaaaaaaaaaaaaaaaaaaahfbnbbmbbbbbaaagffea
+aaaaaaaaaaaaaaaaaaaafheeeeeeeeeeeeeefhna
+aaaaaaaaaaaaaaaaaaaahfffhfhffffffhfhffea
+aaaaaaaaaaaaaaaaaaaanbnbnbnnnbbnbnbnnbnj
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+"}

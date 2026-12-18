@@ -1,0 +1,2551 @@
+TILE ADJACENCY, LEARNED
+=======================
+
+6320 distinct (sheet, a, dir, b) keys.
+Per-sheet pairs are same-sheet only; the cross-sheet links
+below them are the separate graph. Every adjacency is counted twice,
+once from each end, so freq[A][E][B] == freq[B][W][A].
+A direction's percentages are of THAT direction's total.
+
+
+=== CROSS-SHEET LINKS ===
+234 tiles over all sheets, 2948 pairs in sheet-blind space.
+1430 mutual relations survive both gates, 106 of them cross a .dmi boundary.
+Used ONLY to fill the middle of a frame set; see the (adopted: ...) lines per sheet below.
+
+
+--- sheet 13: turfs.dmi --- 4424 observations, 190 pairs
+    ids: 42="poles"  129="leftstreetcorner"  130="rightstreetcorner"  131="toprightstreecorner"  132="topleftstreetcorner"  133="leftside"  134="rightside"  135="bottom"  136="top"  137="middle"  
+
+  tile 42   "poles"   292 obs   self 22.6%
+      N        4 :  42=4(100%)
+      NE       2 :  42=1(50%)  133=1(50%)
+      E       26 :  42=25(96%)  137=1(4%)
+      SE       7 :  42=3(43%)  135=3(43%)  137=1(14%)
+      S        8 :  42=4(50%)  135=4(50%)
+      SW       6 :  42=1(17%)  129=1(17%)  134=1(17%)  135=3(50%)
+      W       27 :  42=25(93%)  132=1(4%)  134=1(4%)
+      NW       4 :  42=3(75%)  134=1(25%)
+
+  tile 129  "leftstreetcorner"   23 obs   self 0.0%
+      N        2 :  132=1(50%)  137=1(50%)
+      NE       2 :  42=1(50%)  137=1(50%)
+      E        2 :  135=2(100%)
+      NW       1 :  135=1(100%)
+
+  tile 130  "rightstreetcorner"   11 obs   self 0.0%
+      N        1 :  134=1(100%)
+      W        1 :  135=1(100%)
+      NW       1 :  137=1(100%)
+
+  tile 131  "toprightstreecorner"   22 obs   self 0.0%
+      S        2 :  134=2(100%)
+      SW       2 :  137=2(100%)
+      W        2 :  136=2(100%)
+
+  tile 132  "topleftstreetcorner"   20 obs   self 0.0%
+      E        1 :  42=1(100%)
+      SE       1 :  135=1(100%)
+      S        2 :  129=1(50%)  133=1(50%)
+
+  tile 133  "leftside"   184 obs   self 17.4%
+      N       17 :  132=1(6%)  133=16(94%)
+      NE      11 :  137=11(100%)
+      E       13 :  137=13(100%)
+      SE      13 :  137=13(100%)
+      S       17 :  133=16(94%)  137=1(6%)
+      SW       1 :  42=1(100%)
+
+  tile 134  "rightside"   226 obs   self 15.0%
+      N       19 :  131=2(11%)  134=17(89%)
+      NE       1 :  42=1(100%)
+      E        1 :  42=1(100%)
+      SE       2 :  42=1(50%)  136=1(50%)
+      S       19 :  130=1(5%)  134=17(89%)  137=1(5%)
+      SW      19 :  135=1(5%)  137=18(95%)
+      W       20 :  137=20(100%)
+      NW      19 :  136=2(11%)  137=17(89%)
+
+  tile 135  "bottom"   247 obs   self 15.4%
+      N       22 :  42=4(18%)  137=18(82%)
+      NE      22 :  42=3(14%)  134=1(5%)  137=18(82%)
+      E       21 :  130=1(5%)  135=19(90%)  137=1(5%)
+      SE       1 :  129=1(100%)
+      W       21 :  129=2(10%)  135=19(90%)
+      NW      22 :  42=3(14%)  132=1(5%)  137=18(82%)
+
+  tile 136  "top"   144 obs   self 13.9%
+      E       12 :  131=2(17%)  136=10(83%)
+      SE      12 :  134=2(17%)  137=10(83%)
+      S       13 :  137=13(100%)
+      SW      11 :  137=11(100%)
+      W       11 :  136=10(91%)  137=1(9%)
+      NW       1 :  134=1(100%)
+
+  tile 137  "middle"   3255 obs   self 78.9%
+      N      345 :  133=1(0%)  134=1(0%)  136=13(4%)  137=330(96%)
+      NE     337 :  131=2(1%)  134=18(5%)  136=11(3%)  137=306(91%)
+      E      364 :  134=20(5%)  136=1(0%)  137=343(94%)
+      SE     341 :  130=1(0%)  134=17(5%)  135=18(5%)  137=305(89%)
+      S      349 :  129=1(0%)  135=18(5%)  137=330(95%)
+      SW     336 :  129=1(0%)  133=11(3%)  135=18(5%)  137=306(91%)
+      W      358 :  42=1(0%)  133=13(4%)  135=1(0%)  137=343(96%)
+      NW     329 :  42=1(0%)  133=13(4%)  136=10(3%)  137=305(93%)
+
+    neighbours (mutual: both tiles name each other)   18 one-sided claims dropped
+      tile 42   poles            NE=133(n=1, accepts 1)  SW=134(n=1, accepts 1)
+      tile 129  leftstreetcorner   E=135(n=2, accepts 1)  NW=135(n=1, accepts 1)
+      tile 130  rightstreetcorner   NW=137(n=1, accepts 2)
+      tile 131  toprightstreecorner   S=134(n=2, accepts 1)  W=136(n=2, accepts 1)
+      tile 132  topleftstreetcorner   SE=135(n=1, accepts 2)  S=133(n=1, accepts 1)
+      tile 133  leftside         N=132(n=1, accepts 2)  NE=137(n=11, accepts 2)  E=137(n=13, accepts 1)  SE=137(n=13, accepts 2)  SW=42(n=1, accepts 1)
+      tile 134  rightside        N=131(n=2, accepts 1)  NE=42(n=1, accepts 3)  SW=135(n=1, accepts 2)  W=137(n=20, accepts 1)
+      tile 135  bottom           N=137(n=18, accepts 1)  NE=134(n=1, accepts 1)  SE=129(n=1, accepts 1)  W=129(n=2, accepts 1)  NW=132(n=1, accepts 1)
+      tile 136  top              E=131(n=2, accepts 1)  S=137(n=13, accepts 1)
+      tile 137  middle           N=136(n=13, accepts 1)  E=134(n=20, accepts 1)  SE=130(n=1, accepts 1)  S=135(n=18, accepts 2)  SW=133(n=11, accepts 1)  W=133(n=13, accepts 1)  NW=133(n=13, accepts 1)
+
+    layout from the walk
+
+    sheet layout  4 x 3, 10 of 10 tiles placed
+      .              topleftstreetcorner top            toprightstreecorner 
+      .              leftside       middle         rightside      
+      poles          leftstreetcorner bottom         rightstreetcorner 
+    10 placed of 10, 0 conflicts
+
+    1 set after cutting where the art does not meet:  3x3/9 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 12 cols, 126 of 138 frames read, 10 placed by the walk, decoded here]
+      tile 42    0 1 0 0   0x0000000000000100
+      tile 129   1 1 0 0   0x0100000000000100
+      tile 130   1 0 0 0   0x0100000000000000
+      tile 131   0 0 1 0   0x0000010000000000
+      tile 132   0 0 1 1   0x0000010001000000
+      tile 133   1 1 1 1   0x0100010001000100
+      tile 134   1 0 1 0   0x0100010000000000
+      tile 135   1 1 0 0   0x0100000000000100
+      tile 136   0 0 1 1   0x0000010001000000
+      tile 137   1 1 1 1   0x0100010001000100
+
+
+--- sheet 21: flower.dmi --- 229 observations, 26 pairs
+    ids: 0="1"[+0]  4="2"  
+
+  tile 0    "1"   120 obs   self 5.0%
+      N        1 :  0=1(100%)
+      E        1 :  0=1(100%)
+      SE       1 :  0=1(100%)
+      S        1 :  0=1(100%)
+      W        1 :  0=1(100%)
+      NW       1 :  0=1(100%)
+
+  tile 4    "2"   109 obs   self 7.3%
+      NE       3 :  4=3(100%)
+      SE       1 :  4=1(100%)
+      SW       3 :  4=3(100%)
+      NW       1 :  4=1(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    1              
+      tile 4    2              
+
+
+--- sheet 22: bush.dmi --- 13179 observations, 86 pairs
+    ids: 1="treetop"  2="treebottom"  3="treemiddle"  
+
+  tile 1    "treetop"   2155 obs   self 16.4%
+      N       79 :  1=1(1%)  3=78(99%)
+      NE      79 :  1=1(1%)  2=1(1%)  3=77(97%)
+      E      179 :  1=171(96%)  3=8(4%)
+      SE     177 :  1=4(2%)  2=10(6%)  3=163(92%)
+      S      187 :  1=1(1%)  2=13(7%)  3=173(93%)
+      SW     176 :  1=1(1%)  2=10(6%)  3=165(94%)
+      W      181 :  1=171(94%)  2=2(1%)  3=8(4%)
+      NW      80 :  1=4(5%)  3=76(95%)
+
+  tile 2    "treebottom"   1002 obs   self 18.4%
+      N      102 :  1=13(13%)  3=89(87%)
+      NE      96 :  1=10(10%)  2=1(1%)  3=85(89%)
+      E       95 :  1=2(2%)  2=90(95%)  3=3(3%)
+      SE       5 :  2=1(20%)  3=4(80%)
+      SW       5 :  1=1(20%)  2=1(20%)  3=3(60%)
+      W       95 :  2=90(95%)  3=5(5%)
+      NW      96 :  1=10(10%)  2=1(1%)  3=85(89%)
+
+  tile 3    "treemiddle"   10022 obs   self 75.2%
+      N     1164 :  1=173(15%)  3=991(85%)
+      NE    1042 :  1=165(16%)  2=3(0%)  3=874(84%)
+      E     1040 :  1=8(1%)  2=5(0%)  3=1027(99%)
+      SE    1035 :  1=76(7%)  2=85(8%)  3=874(84%)
+      S     1158 :  1=78(7%)  2=89(8%)  3=991(86%)
+      SW    1036 :  1=77(7%)  2=85(8%)  3=874(84%)
+      W     1038 :  1=8(1%)  2=3(0%)  3=1027(99%)
+      NW    1041 :  1=163(16%)  2=4(0%)  3=874(84%)
+
+    neighbours (mutual: both tiles name each other)   7 one-sided claims dropped
+      tile 1    treetop          N=3(n=78, accepts 2)  NE=3(n=77, accepts 2)  E=3(n=8, accepts 2)  SE=3(n=163, accepts 1)  S=3(n=173, accepts 1)  SW=3(n=165, accepts 1)  NW=3(n=76, accepts 2)
+      tile 2    treebottom       W=3(n=5, accepts 2)
+      tile 3    treemiddle       N=1(n=173, accepts 1)  NE=1(n=165, accepts 1)  E=2(n=5, accepts 1)  SE=1(n=76, accepts 1)  S=1(n=78, accepts 1)  SW=1(n=77, accepts 1)  W=1(n=8, accepts 1)  NW=1(n=163, accepts 1)
+
+    layout from the walk
+
+    sheet layout  3 x 1, 3 of 3 tiles placed
+      treetop        treemiddle     treebottom     
+    3 placed of 3, 4 conflicts   (partial)
+
+    1 set after cutting where the art does not meet:  3x1/3 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 6 frames read, 3 placed by the walk]
+      tile 1     0 1 0 0   0x0000000000000100
+      tile 2     1 0 0 0   0x0100000000000000
+      tile 3     1 1 0 0   0x0100000000000100
+
+
+--- sheet 33: china stand.dmi --- 1467 observations, 412 pairs
+    ids: 0="0,0"  1="1,0"  2="5,0"  3="6,0"  4="7,0"  5="8,0"  6="0,1"  7="1,1"  8="5,1"  9="6,1"  10="7,1"  11="8,1"  12="0,2"  13="1,2"  14="2,2"  15="3,2"  16="4,2"  17="5,2"  18="6,2"  19="7,2"  20="8,2"  21="1,3"  22="2,3"  23="3,3"  24="4,3"  25="5,3"  26="1,4"  27="2,4"  28="3,4"  29="4,4"  30="5,4"  
+
+  tile 0    "0,0"   19 obs   self 0.0%
+      N        2 :  6=2(100%)
+      NE       2 :  7=2(100%)
+      E        2 :  1=2(100%)
+
+  tile 1    "1,0"   42 obs   self 0.0%
+      N        4 :  7=4(100%)
+      W        2 :  0=2(100%)
+      NW       4 :  6=4(100%)
+
+  tile 2    "5,0"   42 obs   self 0.0%
+      N        4 :  8=4(100%)
+      NE       4 :  9=4(100%)
+      E        2 :  3=2(100%)
+
+  tile 3    "6,0"   26 obs   self 0.0%
+      N        2 :  9=2(100%)
+      NE       2 :  10=2(100%)
+      E        2 :  4=2(100%)
+      W        2 :  2=2(100%)
+      NW       2 :  8=2(100%)
+
+  tile 4    "7,0"   26 obs   self 0.0%
+      N        2 :  10=2(100%)
+      NE       2 :  11=2(100%)
+      E        2 :  5=2(100%)
+      W        2 :  3=2(100%)
+      NW       2 :  9=2(100%)
+
+  tile 5    "8,0"   19 obs   self 0.0%
+      N        2 :  11=2(100%)
+      W        2 :  4=2(100%)
+      NW       2 :  10=2(100%)
+
+  tile 6    "0,1"   46 obs   self 0.0%
+      N        3 :  12=3(100%)
+      NE       4 :  13=4(100%)
+      E        4 :  7=4(100%)
+      SE       4 :  1=4(100%)
+      S        2 :  0=2(100%)
+
+  tile 7    "1,1"   53 obs   self 0.0%
+      N        4 :  13=4(100%)
+      NE       4 :  14=4(100%)
+      S        4 :  1=4(100%)
+      SW       2 :  0=2(100%)
+      W        4 :  6=4(100%)
+      NW       3 :  12=3(100%)
+
+  tile 8    "5,1"   54 obs   self 0.0%
+      N        4 :  17=4(100%)
+      NE       4 :  18=4(100%)
+      E        4 :  9=4(100%)
+      SE       2 :  3=2(100%)
+      S        4 :  2=4(100%)
+      NW       4 :  16=4(100%)
+
+  tile 9    "6,1"   59 obs   self 0.0%
+      N        4 :  18=4(100%)
+      NE       3 :  19=3(100%)
+      E        4 :  10=4(100%)
+      SE       2 :  4=2(100%)
+      S        2 :  3=2(100%)
+      SW       4 :  2=4(100%)
+      W        4 :  8=4(100%)
+      NW       4 :  17=4(100%)
+
+  tile 10   "7,1"   56 obs   self 0.0%
+      N        3 :  19=3(100%)
+      NE       3 :  20=3(100%)
+      E        4 :  11=4(100%)
+      SE       2 :  5=2(100%)
+      S        2 :  4=2(100%)
+      SW       2 :  3=2(100%)
+      W        4 :  9=4(100%)
+      NW       4 :  18=4(100%)
+
+  tile 11   "8,1"   43 obs   self 0.0%
+      N        3 :  20=3(100%)
+      S        2 :  5=2(100%)
+      SW       2 :  4=2(100%)
+      W        4 :  10=4(100%)
+      NW       3 :  19=3(100%)
+
+  tile 12   "0,2"   33 obs   self 0.0%
+      NE       3 :  21=3(100%)
+      E        3 :  13=3(100%)
+      SE       3 :  7=3(100%)
+      S        3 :  6=3(100%)
+
+  tile 13   "1,2"   55 obs   self 0.0%
+      N        4 :  21=4(100%)
+      NE       4 :  22=4(100%)
+      E        4 :  14=4(100%)
+      S        4 :  7=4(100%)
+      SW       4 :  6=4(100%)
+      W        3 :  12=3(100%)
+
+  tile 14   "2,2"   56 obs   self 0.0%
+      N        4 :  22=4(100%)
+      NE       4 :  23=4(100%)
+      E        4 :  15=4(100%)
+      SW       4 :  7=4(100%)
+      W        4 :  13=4(100%)
+      NW       4 :  21=4(100%)
+
+  tile 15   "3,2"   52 obs   self 0.0%
+      N        4 :  23=4(100%)
+      NE       4 :  24=4(100%)
+      E        4 :  16=4(100%)
+      W        4 :  14=4(100%)
+      NW       4 :  22=4(100%)
+
+  tile 16   "4,2"   56 obs   self 0.0%
+      N        4 :  24=4(100%)
+      NE       4 :  25=4(100%)
+      E        4 :  17=4(100%)
+      SE       4 :  8=4(100%)
+      W        4 :  15=4(100%)
+      NW       4 :  23=4(100%)
+
+  tile 17   "5,2"   56 obs   self 0.0%
+      N        4 :  25=4(100%)
+      E        4 :  18=4(100%)
+      SE       4 :  9=4(100%)
+      S        4 :  8=4(100%)
+      W        4 :  16=4(100%)
+      NW       4 :  24=4(100%)
+
+  tile 18   "6,2"   55 obs   self 0.0%
+      E        3 :  19=3(100%)
+      SE       4 :  10=4(100%)
+      S        4 :  9=4(100%)
+      SW       4 :  8=4(100%)
+      W        4 :  17=4(100%)
+      NW       4 :  25=4(100%)
+
+  tile 19   "7,2"   39 obs   self 0.0%
+      E        3 :  20=3(100%)
+      SE       3 :  11=3(100%)
+      S        3 :  10=3(100%)
+      SW       3 :  9=3(100%)
+      W        3 :  18=3(100%)
+
+  tile 20   "8,2"   33 obs   self 0.0%
+      S        3 :  11=3(100%)
+      SW       3 :  10=3(100%)
+      W        3 :  19=3(100%)
+
+  tile 21   "1,3"   55 obs   self 0.0%
+      N        4 :  26=4(100%)
+      NE       4 :  27=4(100%)
+      E        4 :  22=4(100%)
+      SE       4 :  14=4(100%)
+      S        4 :  13=4(100%)
+      SW       3 :  12=3(100%)
+
+  tile 22   "2,3"   64 obs   self 0.0%
+      N        4 :  27=4(100%)
+      NE       4 :  28=4(100%)
+      E        4 :  23=4(100%)
+      SE       4 :  15=4(100%)
+      S        4 :  14=4(100%)
+      SW       4 :  13=4(100%)
+      W        4 :  21=4(100%)
+      NW       4 :  26=4(100%)
+
+  tile 23   "3,3"   64 obs   self 0.0%
+      N        4 :  28=4(100%)
+      NE       4 :  29=4(100%)
+      E        4 :  24=4(100%)
+      SE       4 :  16=4(100%)
+      S        4 :  15=4(100%)
+      SW       4 :  14=4(100%)
+      W        4 :  22=4(100%)
+      NW       4 :  27=4(100%)
+
+  tile 24   "4,3"   64 obs   self 0.0%
+      N        4 :  29=4(100%)
+      NE       4 :  30=4(100%)
+      E        4 :  25=4(100%)
+      SE       4 :  17=4(100%)
+      S        4 :  16=4(100%)
+      SW       4 :  15=4(100%)
+      W        4 :  23=4(100%)
+      NW       4 :  28=4(100%)
+
+  tile 25   "5,3"   56 obs   self 0.0%
+      N        4 :  30=4(100%)
+      SE       4 :  18=4(100%)
+      S        4 :  17=4(100%)
+      SW       4 :  16=4(100%)
+      W        4 :  24=4(100%)
+      NW       4 :  29=4(100%)
+
+  tile 26   "1,4"   44 obs   self 0.0%
+      E        4 :  27=4(100%)
+      SE       4 :  22=4(100%)
+      S        4 :  21=4(100%)
+
+  tile 27   "2,4"   52 obs   self 0.0%
+      E        4 :  28=4(100%)
+      SE       4 :  23=4(100%)
+      S        4 :  22=4(100%)
+      SW       4 :  21=4(100%)
+      W        4 :  26=4(100%)
+
+  tile 28   "3,4"   52 obs   self 0.0%
+      E        4 :  29=4(100%)
+      SE       4 :  24=4(100%)
+      S        4 :  23=4(100%)
+      SW       4 :  22=4(100%)
+      W        4 :  27=4(100%)
+
+  tile 29   "4,4"   52 obs   self 0.0%
+      E        4 :  30=4(100%)
+      SE       4 :  25=4(100%)
+      S        4 :  24=4(100%)
+      SW       4 :  23=4(100%)
+      W        4 :  28=4(100%)
+
+  tile 30   "5,4"   44 obs   self 0.0%
+      S        4 :  25=4(100%)
+      SW       4 :  24=4(100%)
+      W        4 :  29=4(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    0,0              N=6(n=2, accepts 1)  NE=7(n=2, accepts 1)  E=1(n=2, accepts 1)
+      tile 1    1,0              N=7(n=4, accepts 1)  W=0(n=2, accepts 1)  NW=6(n=4, accepts 1)
+      tile 2    5,0              N=8(n=4, accepts 1)  NE=9(n=4, accepts 1)  E=3(n=2, accepts 1)
+      tile 3    6,0              N=9(n=2, accepts 1)  NE=10(n=2, accepts 1)  E=4(n=2, accepts 1)  W=2(n=2, accepts 1)  NW=8(n=2, accepts 1)
+      tile 4    7,0              N=10(n=2, accepts 1)  NE=11(n=2, accepts 1)  E=5(n=2, accepts 1)  W=3(n=2, accepts 1)  NW=9(n=2, accepts 1)
+      tile 5    8,0              N=11(n=2, accepts 1)  W=4(n=2, accepts 1)  NW=10(n=2, accepts 1)
+      tile 6    0,1              N=12(n=3, accepts 1)  NE=13(n=4, accepts 1)  E=7(n=4, accepts 1)  SE=1(n=4, accepts 1)  S=0(n=2, accepts 1)
+      tile 7    1,1              N=13(n=4, accepts 1)  NE=14(n=4, accepts 1)  S=1(n=4, accepts 1)  SW=0(n=2, accepts 1)  W=6(n=4, accepts 1)  NW=12(n=3, accepts 1)
+      tile 8    5,1              N=17(n=4, accepts 1)  NE=18(n=4, accepts 1)  E=9(n=4, accepts 1)  SE=3(n=2, accepts 1)  S=2(n=4, accepts 1)  NW=16(n=4, accepts 1)
+      tile 9    6,1              N=18(n=4, accepts 1)  NE=19(n=3, accepts 1)  E=10(n=4, accepts 1)  SE=4(n=2, accepts 1)  S=3(n=2, accepts 1)  SW=2(n=4, accepts 1)  W=8(n=4, accepts 1)  NW=17(n=4, accepts 1)
+      tile 10   7,1              N=19(n=3, accepts 1)  NE=20(n=3, accepts 1)  E=11(n=4, accepts 1)  SE=5(n=2, accepts 1)  S=4(n=2, accepts 1)  SW=3(n=2, accepts 1)  W=9(n=4, accepts 1)  NW=18(n=4, accepts 1)
+      tile 11   8,1              N=20(n=3, accepts 1)  S=5(n=2, accepts 1)  SW=4(n=2, accepts 1)  W=10(n=4, accepts 1)  NW=19(n=3, accepts 1)
+      tile 12   0,2              NE=21(n=3, accepts 1)  E=13(n=3, accepts 1)  SE=7(n=3, accepts 1)  S=6(n=3, accepts 1)
+      tile 13   1,2              N=21(n=4, accepts 1)  NE=22(n=4, accepts 1)  E=14(n=4, accepts 1)  S=7(n=4, accepts 1)  SW=6(n=4, accepts 1)  W=12(n=3, accepts 1)
+      tile 14   2,2              N=22(n=4, accepts 1)  NE=23(n=4, accepts 1)  E=15(n=4, accepts 1)  SW=7(n=4, accepts 1)  W=13(n=4, accepts 1)  NW=21(n=4, accepts 1)
+      tile 15   3,2              N=23(n=4, accepts 1)  NE=24(n=4, accepts 1)  E=16(n=4, accepts 1)  W=14(n=4, accepts 1)  NW=22(n=4, accepts 1)
+      tile 16   4,2              N=24(n=4, accepts 1)  NE=25(n=4, accepts 1)  E=17(n=4, accepts 1)  SE=8(n=4, accepts 1)  W=15(n=4, accepts 1)  NW=23(n=4, accepts 1)
+      tile 17   5,2              N=25(n=4, accepts 1)  E=18(n=4, accepts 1)  SE=9(n=4, accepts 1)  S=8(n=4, accepts 1)  W=16(n=4, accepts 1)  NW=24(n=4, accepts 1)
+      tile 18   6,2              E=19(n=3, accepts 1)  SE=10(n=4, accepts 1)  S=9(n=4, accepts 1)  SW=8(n=4, accepts 1)  W=17(n=4, accepts 1)  NW=25(n=4, accepts 1)
+      tile 19   7,2              E=20(n=3, accepts 1)  SE=11(n=3, accepts 1)  S=10(n=3, accepts 1)  SW=9(n=3, accepts 1)  W=18(n=3, accepts 1)
+      tile 20   8,2              S=11(n=3, accepts 1)  SW=10(n=3, accepts 1)  W=19(n=3, accepts 1)
+      tile 21   1,3              N=26(n=4, accepts 1)  NE=27(n=4, accepts 1)  E=22(n=4, accepts 1)  SE=14(n=4, accepts 1)  S=13(n=4, accepts 1)  SW=12(n=3, accepts 1)
+      tile 22   2,3              N=27(n=4, accepts 1)  NE=28(n=4, accepts 1)  E=23(n=4, accepts 1)  SE=15(n=4, accepts 1)  S=14(n=4, accepts 1)  SW=13(n=4, accepts 1)  W=21(n=4, accepts 1)  NW=26(n=4, accepts 1)
+      tile 23   3,3              N=28(n=4, accepts 1)  NE=29(n=4, accepts 1)  E=24(n=4, accepts 1)  SE=16(n=4, accepts 1)  S=15(n=4, accepts 1)  SW=14(n=4, accepts 1)  W=22(n=4, accepts 1)  NW=27(n=4, accepts 1)
+      tile 24   4,3              N=29(n=4, accepts 1)  NE=30(n=4, accepts 1)  E=25(n=4, accepts 1)  SE=17(n=4, accepts 1)  S=16(n=4, accepts 1)  SW=15(n=4, accepts 1)  W=23(n=4, accepts 1)  NW=28(n=4, accepts 1)
+      tile 25   5,3              N=30(n=4, accepts 1)  SE=18(n=4, accepts 1)  S=17(n=4, accepts 1)  SW=16(n=4, accepts 1)  W=24(n=4, accepts 1)  NW=29(n=4, accepts 1)
+      tile 26   1,4              E=27(n=4, accepts 1)  SE=22(n=4, accepts 1)  S=21(n=4, accepts 1)
+      tile 27   2,4              E=28(n=4, accepts 1)  SE=23(n=4, accepts 1)  S=22(n=4, accepts 1)  SW=21(n=4, accepts 1)  W=26(n=4, accepts 1)
+      tile 28   3,4              E=29(n=4, accepts 1)  SE=24(n=4, accepts 1)  S=23(n=4, accepts 1)  SW=22(n=4, accepts 1)  W=27(n=4, accepts 1)
+      tile 29   4,4              E=30(n=4, accepts 1)  SE=25(n=4, accepts 1)  S=24(n=4, accepts 1)  SW=23(n=4, accepts 1)  W=28(n=4, accepts 1)
+      tile 30   5,4              S=25(n=4, accepts 1)  SW=24(n=4, accepts 1)  W=29(n=4, accepts 1)
+
+    layout from the walk
+
+    sheet layout  9 x 5, 31 of 31 tiles placed
+      .              1,4            2,4            3,4            4,4            5,4            .              .              .              
+      .              1,3            2,3            3,3            4,3            5,3            .              .              .              
+      0,2            1,2            2,2            3,2            4,2            5,2            6,2            7,2            8,2            
+      0,1            1,1            .              .              .              5,1            6,1            7,1            8,1            
+      0,0            1,0            .              .              .              5,0            6,0            7,0            8,0            
+    31 placed of 31, 0 conflicts
+
+    1 set after cutting where the art does not meet:  9x5/31 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 31 frames read, 31 placed by the walk]
+      tile 0     0 1 0 0   0x0000000000000100
+      tile 1     1 1 0 0   0x0100000000000100
+      tile 2     1 1 0 0   0x0100000000000100
+      tile 3     1 1 0 0   0x0100000000000100
+      tile 4     1 1 0 0   0x0100000000000100
+      tile 5     1 0 0 0   0x0100000000000000
+      tile 6     0 1 0 1   0x0000000001000100
+      tile 7     1 1 1 1   0x0100010001000100
+      tile 8     1 1 1 1   0x0100010001000100
+      tile 9     1 1 1 1   0x0100010001000100
+      tile 10    1 1 1 1   0x0100010001000100
+      tile 11    1 0 1 0   0x0100010000000000
+      tile 12    0 1 0 1   0x0000000001000100
+      tile 13    1 1 1 1   0x0100010001000100
+      tile 14    1 1 1 1   0x0100010001000100
+      tile 15    1 1 1 1   0x0100010001000100
+      tile 16    1 1 1 1   0x0100010001000100
+      tile 17    1 1 1 1   0x0100010001000100
+      tile 18    1 1 1 1   0x0100010001000100
+      tile 19    1 1 1 1   0x0100010001000100
+      tile 20    1 0 1 0   0x0100010000000000
+      tile 21    1 1 1 1   0x0100010001000100
+      tile 22    1 1 1 1   0x0100010001000100
+      tile 23    1 1 1 1   0x0100010001000100
+      tile 24    1 1 1 1   0x0100010001000100
+      tile 25    1 1 1 1   0x0100010001000100
+      tile 26    0 0 1 1   0x0000010001000000
+      tile 27    0 0 1 1   0x0000010001000000
+      tile 28    0 0 1 1   0x0000010001000000
+      tile 29    0 0 1 1   0x0000010001000000
+      tile 30    0 0 1 1   0x0000010001000000
+
+
+--- sheet 35: pokecenter.dmi --- 344 observations, 344 pairs
+    ids: 1="1"  2="2"  3="3"  4="4"  5="5"  6="6"  7="7"  8="8"  9="9"  10="10"  11="11"  12="12"  13="13"  14="14"  15="15"  16="16"  17="17"  18="18"  19="19"  20="20"  21="21"  22="22"  23="23"  24="24"  25="25"  
+
+  tile 1    "1"   11 obs   self 0.0%
+      N        1 :  2=1(100%)
+      W        1 :  6=1(100%)
+      NW       1 :  7=1(100%)
+
+  tile 2    "2"   13 obs   self 0.0%
+      N        1 :  3=1(100%)
+      S        1 :  1=1(100%)
+      SW       1 :  6=1(100%)
+      W        1 :  7=1(100%)
+      NW       1 :  8=1(100%)
+
+  tile 3    "3"   13 obs   self 0.0%
+      N        1 :  4=1(100%)
+      S        1 :  2=1(100%)
+      SW       1 :  7=1(100%)
+      W        1 :  8=1(100%)
+      NW       1 :  9=1(100%)
+
+  tile 4    "4"   13 obs   self 0.0%
+      N        1 :  5=1(100%)
+      S        1 :  3=1(100%)
+      SW       1 :  8=1(100%)
+      W        1 :  9=1(100%)
+      NW       1 :  10=1(100%)
+
+  tile 5    "5"   11 obs   self 0.0%
+      S        1 :  4=1(100%)
+      SW       1 :  9=1(100%)
+      W        1 :  10=1(100%)
+
+  tile 6    "6"   13 obs   self 0.0%
+      N        1 :  7=1(100%)
+      NE       1 :  2=1(100%)
+      E        1 :  1=1(100%)
+      W        1 :  11=1(100%)
+      NW       1 :  12=1(100%)
+
+  tile 7    "7"   16 obs   self 0.0%
+      N        1 :  8=1(100%)
+      NE       1 :  3=1(100%)
+      E        1 :  2=1(100%)
+      SE       1 :  1=1(100%)
+      S        1 :  6=1(100%)
+      SW       1 :  11=1(100%)
+      W        1 :  12=1(100%)
+      NW       1 :  13=1(100%)
+
+  tile 8    "8"   16 obs   self 0.0%
+      N        1 :  9=1(100%)
+      NE       1 :  4=1(100%)
+      E        1 :  3=1(100%)
+      SE       1 :  2=1(100%)
+      S        1 :  7=1(100%)
+      SW       1 :  12=1(100%)
+      W        1 :  13=1(100%)
+      NW       1 :  14=1(100%)
+
+  tile 9    "9"   16 obs   self 0.0%
+      N        1 :  10=1(100%)
+      NE       1 :  5=1(100%)
+      E        1 :  4=1(100%)
+      SE       1 :  3=1(100%)
+      S        1 :  8=1(100%)
+      SW       1 :  13=1(100%)
+      W        1 :  14=1(100%)
+      NW       1 :  15=1(100%)
+
+  tile 10   "10"   13 obs   self 0.0%
+      E        1 :  5=1(100%)
+      SE       1 :  4=1(100%)
+      S        1 :  9=1(100%)
+      SW       1 :  14=1(100%)
+      W        1 :  15=1(100%)
+
+  tile 11   "11"   13 obs   self 0.0%
+      N        1 :  12=1(100%)
+      NE       1 :  7=1(100%)
+      E        1 :  6=1(100%)
+      W        1 :  16=1(100%)
+      NW       1 :  17=1(100%)
+
+  tile 12   "12"   16 obs   self 0.0%
+      N        1 :  13=1(100%)
+      NE       1 :  8=1(100%)
+      E        1 :  7=1(100%)
+      SE       1 :  6=1(100%)
+      S        1 :  11=1(100%)
+      SW       1 :  16=1(100%)
+      W        1 :  17=1(100%)
+      NW       1 :  18=1(100%)
+
+  tile 13   "13"   16 obs   self 0.0%
+      N        1 :  14=1(100%)
+      NE       1 :  9=1(100%)
+      E        1 :  8=1(100%)
+      SE       1 :  7=1(100%)
+      S        1 :  12=1(100%)
+      SW       1 :  17=1(100%)
+      W        1 :  18=1(100%)
+      NW       1 :  19=1(100%)
+
+  tile 14   "14"   16 obs   self 0.0%
+      N        1 :  15=1(100%)
+      NE       1 :  10=1(100%)
+      E        1 :  9=1(100%)
+      SE       1 :  8=1(100%)
+      S        1 :  13=1(100%)
+      SW       1 :  18=1(100%)
+      W        1 :  19=1(100%)
+      NW       1 :  20=1(100%)
+
+  tile 15   "15"   13 obs   self 0.0%
+      E        1 :  10=1(100%)
+      SE       1 :  9=1(100%)
+      S        1 :  14=1(100%)
+      SW       1 :  19=1(100%)
+      W        1 :  20=1(100%)
+
+  tile 16   "16"   13 obs   self 0.0%
+      N        1 :  17=1(100%)
+      NE       1 :  12=1(100%)
+      E        1 :  11=1(100%)
+      W        1 :  21=1(100%)
+      NW       1 :  22=1(100%)
+
+  tile 17   "17"   16 obs   self 0.0%
+      N        1 :  18=1(100%)
+      NE       1 :  13=1(100%)
+      E        1 :  12=1(100%)
+      SE       1 :  11=1(100%)
+      S        1 :  16=1(100%)
+      SW       1 :  21=1(100%)
+      W        1 :  22=1(100%)
+      NW       1 :  23=1(100%)
+
+  tile 18   "18"   16 obs   self 0.0%
+      N        1 :  19=1(100%)
+      NE       1 :  14=1(100%)
+      E        1 :  13=1(100%)
+      SE       1 :  12=1(100%)
+      S        1 :  17=1(100%)
+      SW       1 :  22=1(100%)
+      W        1 :  23=1(100%)
+      NW       1 :  24=1(100%)
+
+  tile 19   "19"   16 obs   self 0.0%
+      N        1 :  20=1(100%)
+      NE       1 :  15=1(100%)
+      E        1 :  14=1(100%)
+      SE       1 :  13=1(100%)
+      S        1 :  18=1(100%)
+      SW       1 :  23=1(100%)
+      W        1 :  24=1(100%)
+      NW       1 :  25=1(100%)
+
+  tile 20   "20"   13 obs   self 0.0%
+      E        1 :  15=1(100%)
+      SE       1 :  14=1(100%)
+      S        1 :  19=1(100%)
+      SW       1 :  24=1(100%)
+      W        1 :  25=1(100%)
+
+  tile 21   "21"   11 obs   self 0.0%
+      N        1 :  22=1(100%)
+      NE       1 :  17=1(100%)
+      E        1 :  16=1(100%)
+
+  tile 22   "22"   13 obs   self 0.0%
+      N        1 :  23=1(100%)
+      NE       1 :  18=1(100%)
+      E        1 :  17=1(100%)
+      SE       1 :  16=1(100%)
+      S        1 :  21=1(100%)
+
+  tile 23   "23"   13 obs   self 0.0%
+      N        1 :  24=1(100%)
+      NE       1 :  19=1(100%)
+      E        1 :  18=1(100%)
+      SE       1 :  17=1(100%)
+      S        1 :  22=1(100%)
+
+  tile 24   "24"   13 obs   self 0.0%
+      N        1 :  25=1(100%)
+      NE       1 :  20=1(100%)
+      E        1 :  19=1(100%)
+      SE       1 :  18=1(100%)
+      S        1 :  23=1(100%)
+
+  tile 25   "25"   11 obs   self 0.0%
+      E        1 :  20=1(100%)
+      SE       1 :  19=1(100%)
+      S        1 :  24=1(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 1    1                N=2(n=1, accepts 1)  W=6(n=1, accepts 1)  NW=7(n=1, accepts 1)
+      tile 2    2                N=3(n=1, accepts 1)  S=1(n=1, accepts 1)  SW=6(n=1, accepts 1)  W=7(n=1, accepts 1)  NW=8(n=1, accepts 1)
+      tile 3    3                N=4(n=1, accepts 1)  S=2(n=1, accepts 1)  SW=7(n=1, accepts 1)  W=8(n=1, accepts 1)  NW=9(n=1, accepts 1)
+      tile 4    4                N=5(n=1, accepts 1)  S=3(n=1, accepts 1)  SW=8(n=1, accepts 1)  W=9(n=1, accepts 1)  NW=10(n=1, accepts 1)
+      tile 5    5                S=4(n=1, accepts 1)  SW=9(n=1, accepts 1)  W=10(n=1, accepts 1)
+      tile 6    6                N=7(n=1, accepts 1)  NE=2(n=1, accepts 1)  E=1(n=1, accepts 1)  W=11(n=1, accepts 1)  NW=12(n=1, accepts 1)
+      tile 7    7                N=8(n=1, accepts 1)  NE=3(n=1, accepts 1)  E=2(n=1, accepts 1)  SE=1(n=1, accepts 1)  S=6(n=1, accepts 1)  SW=11(n=1, accepts 1)  W=12(n=1, accepts 1)  NW=13(n=1, accepts 1)
+      tile 8    8                N=9(n=1, accepts 1)  NE=4(n=1, accepts 1)  E=3(n=1, accepts 1)  SE=2(n=1, accepts 1)  S=7(n=1, accepts 1)  SW=12(n=1, accepts 1)  W=13(n=1, accepts 1)  NW=14(n=1, accepts 1)
+      tile 9    9                N=10(n=1, accepts 1)  NE=5(n=1, accepts 1)  E=4(n=1, accepts 1)  SE=3(n=1, accepts 1)  S=8(n=1, accepts 1)  SW=13(n=1, accepts 1)  W=14(n=1, accepts 1)  NW=15(n=1, accepts 1)
+      tile 10   10               E=5(n=1, accepts 1)  SE=4(n=1, accepts 1)  S=9(n=1, accepts 1)  SW=14(n=1, accepts 1)  W=15(n=1, accepts 1)
+      tile 11   11               N=12(n=1, accepts 1)  NE=7(n=1, accepts 1)  E=6(n=1, accepts 1)  W=16(n=1, accepts 1)  NW=17(n=1, accepts 1)
+      tile 12   12               N=13(n=1, accepts 1)  NE=8(n=1, accepts 1)  E=7(n=1, accepts 1)  SE=6(n=1, accepts 1)  S=11(n=1, accepts 1)  SW=16(n=1, accepts 1)  W=17(n=1, accepts 1)  NW=18(n=1, accepts 1)
+      tile 13   13               N=14(n=1, accepts 1)  NE=9(n=1, accepts 1)  E=8(n=1, accepts 1)  SE=7(n=1, accepts 1)  S=12(n=1, accepts 1)  SW=17(n=1, accepts 1)  W=18(n=1, accepts 1)  NW=19(n=1, accepts 1)
+      tile 14   14               N=15(n=1, accepts 1)  NE=10(n=1, accepts 1)  E=9(n=1, accepts 1)  SE=8(n=1, accepts 1)  S=13(n=1, accepts 1)  SW=18(n=1, accepts 1)  W=19(n=1, accepts 1)  NW=20(n=1, accepts 1)
+      tile 15   15               E=10(n=1, accepts 1)  SE=9(n=1, accepts 1)  S=14(n=1, accepts 1)  SW=19(n=1, accepts 1)  W=20(n=1, accepts 1)
+      tile 16   16               N=17(n=1, accepts 1)  NE=12(n=1, accepts 1)  E=11(n=1, accepts 1)  W=21(n=1, accepts 1)  NW=22(n=1, accepts 1)
+      tile 17   17               N=18(n=1, accepts 1)  NE=13(n=1, accepts 1)  E=12(n=1, accepts 1)  SE=11(n=1, accepts 1)  S=16(n=1, accepts 1)  SW=21(n=1, accepts 1)  W=22(n=1, accepts 1)  NW=23(n=1, accepts 1)
+      tile 18   18               N=19(n=1, accepts 1)  NE=14(n=1, accepts 1)  E=13(n=1, accepts 1)  SE=12(n=1, accepts 1)  S=17(n=1, accepts 1)  SW=22(n=1, accepts 1)  W=23(n=1, accepts 1)  NW=24(n=1, accepts 1)
+      tile 19   19               N=20(n=1, accepts 1)  NE=15(n=1, accepts 1)  E=14(n=1, accepts 1)  SE=13(n=1, accepts 1)  S=18(n=1, accepts 1)  SW=23(n=1, accepts 1)  W=24(n=1, accepts 1)  NW=25(n=1, accepts 1)
+      tile 20   20               E=15(n=1, accepts 1)  SE=14(n=1, accepts 1)  S=19(n=1, accepts 1)  SW=24(n=1, accepts 1)  W=25(n=1, accepts 1)
+      tile 21   21               N=22(n=1, accepts 1)  NE=17(n=1, accepts 1)  E=16(n=1, accepts 1)
+      tile 22   22               N=23(n=1, accepts 1)  NE=18(n=1, accepts 1)  E=17(n=1, accepts 1)  SE=16(n=1, accepts 1)  S=21(n=1, accepts 1)
+      tile 23   23               N=24(n=1, accepts 1)  NE=19(n=1, accepts 1)  E=18(n=1, accepts 1)  SE=17(n=1, accepts 1)  S=22(n=1, accepts 1)
+      tile 24   24               N=25(n=1, accepts 1)  NE=20(n=1, accepts 1)  E=19(n=1, accepts 1)  SE=18(n=1, accepts 1)  S=23(n=1, accepts 1)
+      tile 25   25               E=20(n=1, accepts 1)  SE=19(n=1, accepts 1)  S=24(n=1, accepts 1)
+
+    layout from the walk
+
+    sheet layout  5 x 5, 25 of 25 tiles placed
+      25             20             15             10             5              
+      24             19             14             9              4              
+      23             18             13             8              3              
+      22             17             12             7              2              
+      21             16             11             6              1              
+    25 placed of 25, 0 conflicts
+
+    1 set after cutting where the art does not meet:  5x5/25 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 26 frames read, 25 placed by the walk]
+      tile 1     1 0 0 0   0x0100000000000000
+      tile 2     1 0 1 0   0x0100010000000000
+      tile 3     1 0 1 0   0x0100010000000000
+      tile 4     1 0 1 0   0x0100010000000000
+      tile 5     0 0 1 0   0x0000010000000000
+      tile 6     1 1 0 0   0x0100000000000100
+      tile 7     1 1 1 1   0x0100010001000100
+      tile 8     1 1 1 1   0x0100010001000100
+      tile 9     1 1 1 1   0x0100010001000100
+      tile 10    0 0 1 1   0x0000010001000000
+      tile 11    1 1 0 0   0x0100000000000100
+      tile 12    1 1 1 1   0x0100010001000100
+      tile 13    1 1 1 1   0x0100010001000100
+      tile 14    1 1 1 1   0x0100010001000100
+      tile 15    0 0 1 1   0x0000010001000000
+      tile 16    1 1 0 0   0x0100000000000100
+      tile 17    1 1 1 1   0x0100010001000100
+      tile 18    1 1 1 1   0x0100010001000100
+      tile 19    1 1 1 1   0x0100010001000100
+      tile 20    0 0 1 1   0x0000010001000000
+      tile 21    0 1 0 0   0x0000000000000100
+      tile 22    0 1 0 1   0x0000000001000100
+      tile 23    0 1 0 1   0x0000000001000100
+      tile 24    0 1 0 1   0x0000000001000100
+      tile 25    0 0 0 1   0x0000000001000000
+
+
+--- sheet 36: china bell.dmi --- 284 observations, 284 pairs
+    ids: 0="0,0"  1="1,0"  2="2,0"  3="3,0"  4="0,1"  5="1,1"  6="2,1"  7="3,1"  8="4,1"  9="0,2"  10="1,2"  11="2,2"  12="3,2"  13="0,3"  14="1,3"  15="2,3"  16="3,3"  17="0,4"  18="1,4"  19="2,4"  20="3,4"  
+
+  tile 0    "0,0"   11 obs   self 0.0%
+      N        1 :  4=1(100%)
+      NE       1 :  5=1(100%)
+      E        1 :  1=1(100%)
+
+  tile 1    "1,0"   13 obs   self 0.0%
+      N        1 :  5=1(100%)
+      NE       1 :  6=1(100%)
+      E        1 :  2=1(100%)
+      W        1 :  0=1(100%)
+      NW       1 :  4=1(100%)
+
+  tile 2    "2,0"   13 obs   self 0.0%
+      N        1 :  6=1(100%)
+      NE       1 :  7=1(100%)
+      E        1 :  3=1(100%)
+      W        1 :  1=1(100%)
+      NW       1 :  5=1(100%)
+
+  tile 3    "3,0"   12 obs   self 0.0%
+      N        1 :  7=1(100%)
+      NE       1 :  8=1(100%)
+      W        1 :  2=1(100%)
+      NW       1 :  6=1(100%)
+
+  tile 4    "0,1"   13 obs   self 0.0%
+      N        1 :  9=1(100%)
+      NE       1 :  10=1(100%)
+      E        1 :  5=1(100%)
+      SE       1 :  1=1(100%)
+      S        1 :  0=1(100%)
+
+  tile 5    "1,1"   16 obs   self 0.0%
+      N        1 :  10=1(100%)
+      NE       1 :  11=1(100%)
+      E        1 :  6=1(100%)
+      SE       1 :  2=1(100%)
+      S        1 :  1=1(100%)
+      SW       1 :  0=1(100%)
+      W        1 :  4=1(100%)
+      NW       1 :  9=1(100%)
+
+  tile 6    "2,1"   16 obs   self 0.0%
+      N        1 :  11=1(100%)
+      NE       1 :  12=1(100%)
+      E        1 :  7=1(100%)
+      SE       1 :  3=1(100%)
+      S        1 :  2=1(100%)
+      SW       1 :  1=1(100%)
+      W        1 :  5=1(100%)
+      NW       1 :  10=1(100%)
+
+  tile 7    "3,1"   14 obs   self 0.0%
+      N        1 :  12=1(100%)
+      E        1 :  8=1(100%)
+      S        1 :  3=1(100%)
+      SW       1 :  2=1(100%)
+      W        1 :  6=1(100%)
+      NW       1 :  11=1(100%)
+
+  tile 8    "4,1"   11 obs   self 0.0%
+      SW       1 :  3=1(100%)
+      W        1 :  7=1(100%)
+      NW       1 :  12=1(100%)
+
+  tile 9    "0,2"   13 obs   self 0.0%
+      N        1 :  13=1(100%)
+      NE       1 :  14=1(100%)
+      E        1 :  10=1(100%)
+      SE       1 :  5=1(100%)
+      S        1 :  4=1(100%)
+
+  tile 10   "1,2"   16 obs   self 0.0%
+      N        1 :  14=1(100%)
+      NE       1 :  15=1(100%)
+      E        1 :  11=1(100%)
+      SE       1 :  6=1(100%)
+      S        1 :  5=1(100%)
+      SW       1 :  4=1(100%)
+      W        1 :  9=1(100%)
+      NW       1 :  13=1(100%)
+
+  tile 11   "2,2"   16 obs   self 0.0%
+      N        1 :  15=1(100%)
+      NE       1 :  16=1(100%)
+      E        1 :  12=1(100%)
+      SE       1 :  7=1(100%)
+      S        1 :  6=1(100%)
+      SW       1 :  5=1(100%)
+      W        1 :  10=1(100%)
+      NW       1 :  14=1(100%)
+
+  tile 12   "3,2"   14 obs   self 0.0%
+      N        1 :  16=1(100%)
+      SE       1 :  8=1(100%)
+      S        1 :  7=1(100%)
+      SW       1 :  6=1(100%)
+      W        1 :  11=1(100%)
+      NW       1 :  15=1(100%)
+
+  tile 13   "0,3"   13 obs   self 0.0%
+      N        1 :  17=1(100%)
+      NE       1 :  18=1(100%)
+      E        1 :  14=1(100%)
+      SE       1 :  10=1(100%)
+      S        1 :  9=1(100%)
+
+  tile 14   "1,3"   16 obs   self 0.0%
+      N        1 :  18=1(100%)
+      NE       1 :  19=1(100%)
+      E        1 :  15=1(100%)
+      SE       1 :  11=1(100%)
+      S        1 :  10=1(100%)
+      SW       1 :  9=1(100%)
+      W        1 :  13=1(100%)
+      NW       1 :  17=1(100%)
+
+  tile 15   "2,3"   16 obs   self 0.0%
+      N        1 :  19=1(100%)
+      NE       1 :  20=1(100%)
+      E        1 :  16=1(100%)
+      SE       1 :  12=1(100%)
+      S        1 :  11=1(100%)
+      SW       1 :  10=1(100%)
+      W        1 :  14=1(100%)
+      NW       1 :  18=1(100%)
+
+  tile 16   "3,3"   13 obs   self 0.0%
+      N        1 :  20=1(100%)
+      S        1 :  12=1(100%)
+      SW       1 :  11=1(100%)
+      W        1 :  15=1(100%)
+      NW       1 :  19=1(100%)
+
+  tile 17   "0,4"   11 obs   self 0.0%
+      E        1 :  18=1(100%)
+      SE       1 :  14=1(100%)
+      S        1 :  13=1(100%)
+
+  tile 18   "1,4"   13 obs   self 0.0%
+      E        1 :  19=1(100%)
+      SE       1 :  15=1(100%)
+      S        1 :  14=1(100%)
+      SW       1 :  13=1(100%)
+      W        1 :  17=1(100%)
+
+  tile 19   "2,4"   13 obs   self 0.0%
+      E        1 :  20=1(100%)
+      SE       1 :  16=1(100%)
+      S        1 :  15=1(100%)
+      SW       1 :  14=1(100%)
+      W        1 :  18=1(100%)
+
+  tile 20   "3,4"   11 obs   self 0.0%
+      S        1 :  16=1(100%)
+      SW       1 :  15=1(100%)
+      W        1 :  19=1(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    0,0              N=4(n=1, accepts 1)  NE=5(n=1, accepts 1)  E=1(n=1, accepts 1)
+      tile 1    1,0              N=5(n=1, accepts 1)  NE=6(n=1, accepts 1)  E=2(n=1, accepts 1)  W=0(n=1, accepts 1)  NW=4(n=1, accepts 1)
+      tile 2    2,0              N=6(n=1, accepts 1)  NE=7(n=1, accepts 1)  E=3(n=1, accepts 1)  W=1(n=1, accepts 1)  NW=5(n=1, accepts 1)
+      tile 3    3,0              N=7(n=1, accepts 1)  NE=8(n=1, accepts 1)  W=2(n=1, accepts 1)  NW=6(n=1, accepts 1)
+      tile 4    0,1              N=9(n=1, accepts 1)  NE=10(n=1, accepts 1)  E=5(n=1, accepts 1)  SE=1(n=1, accepts 1)  S=0(n=1, accepts 1)
+      tile 5    1,1              N=10(n=1, accepts 1)  NE=11(n=1, accepts 1)  E=6(n=1, accepts 1)  SE=2(n=1, accepts 1)  S=1(n=1, accepts 1)  SW=0(n=1, accepts 1)  W=4(n=1, accepts 1)  NW=9(n=1, accepts 1)
+      tile 6    2,1              N=11(n=1, accepts 1)  NE=12(n=1, accepts 1)  E=7(n=1, accepts 1)  SE=3(n=1, accepts 1)  S=2(n=1, accepts 1)  SW=1(n=1, accepts 1)  W=5(n=1, accepts 1)  NW=10(n=1, accepts 1)
+      tile 7    3,1              N=12(n=1, accepts 1)  E=8(n=1, accepts 1)  S=3(n=1, accepts 1)  SW=2(n=1, accepts 1)  W=6(n=1, accepts 1)  NW=11(n=1, accepts 1)
+      tile 8    4,1              SW=3(n=1, accepts 1)  W=7(n=1, accepts 1)  NW=12(n=1, accepts 1)
+      tile 9    0,2              N=13(n=1, accepts 1)  NE=14(n=1, accepts 1)  E=10(n=1, accepts 1)  SE=5(n=1, accepts 1)  S=4(n=1, accepts 1)
+      tile 10   1,2              N=14(n=1, accepts 1)  NE=15(n=1, accepts 1)  E=11(n=1, accepts 1)  SE=6(n=1, accepts 1)  S=5(n=1, accepts 1)  SW=4(n=1, accepts 1)  W=9(n=1, accepts 1)  NW=13(n=1, accepts 1)
+      tile 11   2,2              N=15(n=1, accepts 1)  NE=16(n=1, accepts 1)  E=12(n=1, accepts 1)  SE=7(n=1, accepts 1)  S=6(n=1, accepts 1)  SW=5(n=1, accepts 1)  W=10(n=1, accepts 1)  NW=14(n=1, accepts 1)
+      tile 12   3,2              N=16(n=1, accepts 1)  SE=8(n=1, accepts 1)  S=7(n=1, accepts 1)  SW=6(n=1, accepts 1)  W=11(n=1, accepts 1)  NW=15(n=1, accepts 1)
+      tile 13   0,3              N=17(n=1, accepts 1)  NE=18(n=1, accepts 1)  E=14(n=1, accepts 1)  SE=10(n=1, accepts 1)  S=9(n=1, accepts 1)
+      tile 14   1,3              N=18(n=1, accepts 1)  NE=19(n=1, accepts 1)  E=15(n=1, accepts 1)  SE=11(n=1, accepts 1)  S=10(n=1, accepts 1)  SW=9(n=1, accepts 1)  W=13(n=1, accepts 1)  NW=17(n=1, accepts 1)
+      tile 15   2,3              N=19(n=1, accepts 1)  NE=20(n=1, accepts 1)  E=16(n=1, accepts 1)  SE=12(n=1, accepts 1)  S=11(n=1, accepts 1)  SW=10(n=1, accepts 1)  W=14(n=1, accepts 1)  NW=18(n=1, accepts 1)
+      tile 16   3,3              N=20(n=1, accepts 1)  S=12(n=1, accepts 1)  SW=11(n=1, accepts 1)  W=15(n=1, accepts 1)  NW=19(n=1, accepts 1)
+      tile 17   0,4              E=18(n=1, accepts 1)  SE=14(n=1, accepts 1)  S=13(n=1, accepts 1)
+      tile 18   1,4              E=19(n=1, accepts 1)  SE=15(n=1, accepts 1)  S=14(n=1, accepts 1)  SW=13(n=1, accepts 1)  W=17(n=1, accepts 1)
+      tile 19   2,4              E=20(n=1, accepts 1)  SE=16(n=1, accepts 1)  S=15(n=1, accepts 1)  SW=14(n=1, accepts 1)  W=18(n=1, accepts 1)
+      tile 20   3,4              S=16(n=1, accepts 1)  SW=15(n=1, accepts 1)  W=19(n=1, accepts 1)
+
+    layout from the walk
+
+    sheet layout  5 x 5, 21 of 21 tiles placed
+      0,4            1,4            2,4            3,4            .              
+      0,3            1,3            2,3            3,3            .              
+      0,2            1,2            2,2            3,2            .              
+      0,1            1,1            2,1            3,1            4,1            
+      0,0            1,0            2,0            3,0            .              
+    21 placed of 21, 0 conflicts
+
+    1 set after cutting where the art does not meet:  5x5/21 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 21 frames read, 21 placed by the walk]
+      tile 0     0 1 0 0   0x0000000000000100
+      tile 1     1 1 0 0   0x0100000000000100
+      tile 2     1 1 0 0   0x0100000000000100
+      tile 3     1 1 0 0   0x0100000000000100
+      tile 4     0 1 0 1   0x0000000001000100
+      tile 5     1 1 1 1   0x0100010001000100
+      tile 6     1 1 1 1   0x0100010001000100
+      tile 7     1 1 1 1   0x0100010001000100
+      tile 8     1 0 1 0   0x0100010000000000
+      tile 9     0 1 0 1   0x0000000001000100
+      tile 10    1 1 1 1   0x0100010001000100
+      tile 11    1 1 1 1   0x0100010001000100
+      tile 12    1 1 1 1   0x0100010001000100
+      tile 13    0 1 0 1   0x0000000001000100
+      tile 14    1 1 1 1   0x0100010001000100
+      tile 15    1 1 1 1   0x0100010001000100
+      tile 16    1 1 1 1   0x0100010001000100
+      tile 17    0 0 0 1   0x0000000001000000
+      tile 18    0 0 1 1   0x0000010001000000
+      tile 19    0 0 1 1   0x0000010001000000
+      tile 20    0 0 1 1   0x0000010001000000
+
+
+--- sheet 40: pokeshop.dmi --- 212 observations, 212 pairs
+    ids: 0="1"  1="2"  2="3"  3="4"  4="5"  5="6"  6="7"  7="8"  8="9"  9="10"  10="11"  11="12"  12="13"  13="14"  14="15"  15="16"  
+
+  tile 0    "1"   11 obs   self 0.0%
+      N        1 :  1=1(100%)
+      W        1 :  4=1(100%)
+      NW       1 :  5=1(100%)
+
+  tile 1    "2"   13 obs   self 0.0%
+      N        1 :  2=1(100%)
+      S        1 :  0=1(100%)
+      SW       1 :  4=1(100%)
+      W        1 :  5=1(100%)
+      NW       1 :  6=1(100%)
+
+  tile 2    "3"   13 obs   self 0.0%
+      N        1 :  3=1(100%)
+      S        1 :  1=1(100%)
+      SW       1 :  5=1(100%)
+      W        1 :  6=1(100%)
+      NW       1 :  7=1(100%)
+
+  tile 3    "4"   11 obs   self 0.0%
+      S        1 :  2=1(100%)
+      SW       1 :  6=1(100%)
+      W        1 :  7=1(100%)
+
+  tile 4    "5"   13 obs   self 0.0%
+      N        1 :  5=1(100%)
+      NE       1 :  1=1(100%)
+      E        1 :  0=1(100%)
+      W        1 :  8=1(100%)
+      NW       1 :  9=1(100%)
+
+  tile 5    "6"   16 obs   self 0.0%
+      N        1 :  6=1(100%)
+      NE       1 :  2=1(100%)
+      E        1 :  1=1(100%)
+      SE       1 :  0=1(100%)
+      S        1 :  4=1(100%)
+      SW       1 :  8=1(100%)
+      W        1 :  9=1(100%)
+      NW       1 :  10=1(100%)
+
+  tile 6    "7"   16 obs   self 0.0%
+      N        1 :  7=1(100%)
+      NE       1 :  3=1(100%)
+      E        1 :  2=1(100%)
+      SE       1 :  1=1(100%)
+      S        1 :  5=1(100%)
+      SW       1 :  9=1(100%)
+      W        1 :  10=1(100%)
+      NW       1 :  11=1(100%)
+
+  tile 7    "8"   13 obs   self 0.0%
+      E        1 :  3=1(100%)
+      SE       1 :  2=1(100%)
+      S        1 :  6=1(100%)
+      SW       1 :  10=1(100%)
+      W        1 :  11=1(100%)
+
+  tile 8    "9"   13 obs   self 0.0%
+      N        1 :  9=1(100%)
+      NE       1 :  5=1(100%)
+      E        1 :  4=1(100%)
+      W        1 :  12=1(100%)
+      NW       1 :  13=1(100%)
+
+  tile 9    "10"   16 obs   self 0.0%
+      N        1 :  10=1(100%)
+      NE       1 :  6=1(100%)
+      E        1 :  5=1(100%)
+      SE       1 :  4=1(100%)
+      S        1 :  8=1(100%)
+      SW       1 :  12=1(100%)
+      W        1 :  13=1(100%)
+      NW       1 :  14=1(100%)
+
+  tile 10   "11"   16 obs   self 0.0%
+      N        1 :  11=1(100%)
+      NE       1 :  7=1(100%)
+      E        1 :  6=1(100%)
+      SE       1 :  5=1(100%)
+      S        1 :  9=1(100%)
+      SW       1 :  13=1(100%)
+      W        1 :  14=1(100%)
+      NW       1 :  15=1(100%)
+
+  tile 11   "12"   13 obs   self 0.0%
+      E        1 :  7=1(100%)
+      SE       1 :  6=1(100%)
+      S        1 :  10=1(100%)
+      SW       1 :  14=1(100%)
+      W        1 :  15=1(100%)
+
+  tile 12   "13"   11 obs   self 0.0%
+      N        1 :  13=1(100%)
+      NE       1 :  9=1(100%)
+      E        1 :  8=1(100%)
+
+  tile 13   "14"   13 obs   self 0.0%
+      N        1 :  14=1(100%)
+      NE       1 :  10=1(100%)
+      E        1 :  9=1(100%)
+      SE       1 :  8=1(100%)
+      S        1 :  12=1(100%)
+
+  tile 14   "15"   13 obs   self 0.0%
+      N        1 :  15=1(100%)
+      NE       1 :  11=1(100%)
+      E        1 :  10=1(100%)
+      SE       1 :  9=1(100%)
+      S        1 :  13=1(100%)
+
+  tile 15   "16"   11 obs   self 0.0%
+      E        1 :  11=1(100%)
+      SE       1 :  10=1(100%)
+      S        1 :  14=1(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    1                N=1(n=1, accepts 1)  W=4(n=1, accepts 1)  NW=5(n=1, accepts 1)
+      tile 1    2                N=2(n=1, accepts 1)  S=0(n=1, accepts 1)  SW=4(n=1, accepts 1)  W=5(n=1, accepts 1)  NW=6(n=1, accepts 1)
+      tile 2    3                N=3(n=1, accepts 1)  S=1(n=1, accepts 1)  SW=5(n=1, accepts 1)  W=6(n=1, accepts 1)  NW=7(n=1, accepts 1)
+      tile 3    4                S=2(n=1, accepts 1)  SW=6(n=1, accepts 1)  W=7(n=1, accepts 1)
+      tile 4    5                N=5(n=1, accepts 1)  NE=1(n=1, accepts 1)  E=0(n=1, accepts 1)  W=8(n=1, accepts 1)  NW=9(n=1, accepts 1)
+      tile 5    6                N=6(n=1, accepts 1)  NE=2(n=1, accepts 1)  E=1(n=1, accepts 1)  SE=0(n=1, accepts 1)  S=4(n=1, accepts 1)  SW=8(n=1, accepts 1)  W=9(n=1, accepts 1)  NW=10(n=1, accepts 1)
+      tile 6    7                N=7(n=1, accepts 1)  NE=3(n=1, accepts 1)  E=2(n=1, accepts 1)  SE=1(n=1, accepts 1)  S=5(n=1, accepts 1)  SW=9(n=1, accepts 1)  W=10(n=1, accepts 1)  NW=11(n=1, accepts 1)
+      tile 7    8                E=3(n=1, accepts 1)  SE=2(n=1, accepts 1)  S=6(n=1, accepts 1)  SW=10(n=1, accepts 1)  W=11(n=1, accepts 1)
+      tile 8    9                N=9(n=1, accepts 1)  NE=5(n=1, accepts 1)  E=4(n=1, accepts 1)  W=12(n=1, accepts 1)  NW=13(n=1, accepts 1)
+      tile 9    10               N=10(n=1, accepts 1)  NE=6(n=1, accepts 1)  E=5(n=1, accepts 1)  SE=4(n=1, accepts 1)  S=8(n=1, accepts 1)  SW=12(n=1, accepts 1)  W=13(n=1, accepts 1)  NW=14(n=1, accepts 1)
+      tile 10   11               N=11(n=1, accepts 1)  NE=7(n=1, accepts 1)  E=6(n=1, accepts 1)  SE=5(n=1, accepts 1)  S=9(n=1, accepts 1)  SW=13(n=1, accepts 1)  W=14(n=1, accepts 1)  NW=15(n=1, accepts 1)
+      tile 11   12               E=7(n=1, accepts 1)  SE=6(n=1, accepts 1)  S=10(n=1, accepts 1)  SW=14(n=1, accepts 1)  W=15(n=1, accepts 1)
+      tile 12   13               N=13(n=1, accepts 1)  NE=9(n=1, accepts 1)  E=8(n=1, accepts 1)
+      tile 13   14               N=14(n=1, accepts 1)  NE=10(n=1, accepts 1)  E=9(n=1, accepts 1)  SE=8(n=1, accepts 1)  S=12(n=1, accepts 1)
+      tile 14   15               N=15(n=1, accepts 1)  NE=11(n=1, accepts 1)  E=10(n=1, accepts 1)  SE=9(n=1, accepts 1)  S=13(n=1, accepts 1)
+      tile 15   16               E=11(n=1, accepts 1)  SE=10(n=1, accepts 1)  S=14(n=1, accepts 1)
+
+    layout from the walk
+
+    sheet layout  4 x 4, 16 of 16 tiles placed
+      16             12             8              4              
+      15             11             7              3              
+      14             10             6              2              
+      13             9              5              1              
+    16 placed of 16, 0 conflicts
+
+    1 set after cutting where the art does not meet:  4x4/16 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 16 frames read, 16 placed by the walk]
+      tile 0     1 0 0 0   0x0100000000000000
+      tile 1     1 0 1 0   0x0100010000000000
+      tile 2     1 0 1 0   0x0100010000000000
+      tile 3     0 0 1 0   0x0000010000000000
+      tile 4     1 1 0 0   0x0100000000000100
+      tile 5     1 1 1 1   0x0100010001000100
+      tile 6     1 1 1 1   0x0100010001000100
+      tile 7     0 0 1 1   0x0000010001000000
+      tile 8     1 1 0 0   0x0100000000000100
+      tile 9     1 1 1 1   0x0100010001000100
+      tile 10    1 1 1 1   0x0100010001000100
+      tile 11    0 0 1 1   0x0000010001000000
+      tile 12    0 1 0 0   0x0000000000000100
+      tile 13    0 1 0 1   0x0000000001000100
+      tile 14    0 1 0 1   0x0000000001000100
+      tile 15    0 0 0 1   0x0000000001000000
+
+
+--- sheet 42: c:/users/atomix/byond_archives/byond sources/pokemon/pokemon bayshue/pokemon bayshue/castle.png --- 1008 observations, 16 pairs
+
+  tile 0    ""   1008 obs   self 87.1%
+      N      113 :  0=113(100%)
+      NE     105 :  0=105(100%)
+      E      116 :  0=116(100%)
+      SE     105 :  0=105(100%)
+      S      113 :  0=113(100%)
+      SW     105 :  0=105(100%)
+      W      116 :  0=116(100%)
+      NW     105 :  0=105(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                   
+
+
+--- sheet 50: china house.dmi --- 2468 observations, 1226 pairs
+    ids: 0="0,0"  1="1,0"  2="2,0"  3="3,0"  4="4,0"  5="5,0"  7="0,1"  8="1,1"  9="2,1"  10="3,1"  11="4,1"  12="5,1"  13="6,1"  14="0,2"  15="1,2"  16="2,2"  17="3,2"  18="4,2"  19="5,2"  20="6,2"  21="0,3"  22="1,3"  23="2,3"  24="3,3"  25="4,3"  26="5,3"  27="6,3"  28="0,4"  29="1,4"  30="2,4"  31="3,4"  32="4,4"  33="5,4"  34="6,4"  35="0,5"  36="1,5"  37="2,5"  38="3,5"  39="4,5"  40="5,5"  41="6,5"  42="0,6"  43="1,6"  44="2,6"  45="3,6"  46="4,6"  47="5,6"  48="6,6"  49="0,7"  50="1,7"  51="2,7"  52="3,7"  53="4,7"  54="5,7"  55="6,7"  56="0,8"  57="1,8"  58="2,8"  59="3,8"  60="4,8"  61="5,8"  62="6,8"  63="0,9"  64="1,9"  65="2,9"  66="3,9"  67="4,9"  68="5,9"  69="6,9"  70="0,10"  71="1,10"  72="2,10"  73="3,10"  74="4,10"  75="5,10"  76="6,10"  77="0,11"  78="1,11"  79="2,11"  80="3,11"  81="4,11"  82="5,11"  83="6,11"  
+
+  tile 0    "0,0"   22 obs   self 0.0%
+      N        2 :  7=2(100%)
+      NE       2 :  8=2(100%)
+      E        2 :  1=2(100%)
+
+  tile 1    "1,0"   26 obs   self 0.0%
+      N        2 :  8=2(100%)
+      NE       2 :  9=2(100%)
+      E        2 :  2=2(100%)
+      W        2 :  0=2(100%)
+      NW       2 :  7=2(100%)
+
+  tile 2    "2,0"   26 obs   self 0.0%
+      N        2 :  9=2(100%)
+      NE       2 :  10=2(100%)
+      E        2 :  3=2(100%)
+      W        2 :  1=2(100%)
+      NW       2 :  8=2(100%)
+
+  tile 3    "3,0"   26 obs   self 0.0%
+      N        2 :  10=2(100%)
+      NE       2 :  11=2(100%)
+      E        2 :  4=2(100%)
+      W        2 :  2=2(100%)
+      NW       2 :  9=2(100%)
+
+  tile 4    "4,0"   26 obs   self 0.0%
+      N        2 :  11=2(100%)
+      NE       2 :  12=2(100%)
+      E        2 :  5=2(100%)
+      W        2 :  3=2(100%)
+      NW       2 :  10=2(100%)
+
+  tile 5    "5,0"   26 obs   self 0.0%
+      N        2 :  12=2(100%)
+      NE       2 :  13=2(100%)
+      E        2 :  83=2(100%)
+      W        2 :  4=2(100%)
+      NW       2 :  11=2(100%)
+
+  tile 7    "0,1"   26 obs   self 0.0%
+      N        2 :  14=2(100%)
+      NE       2 :  15=2(100%)
+      E        2 :  8=2(100%)
+      SE       2 :  1=2(100%)
+      S        2 :  0=2(100%)
+
+  tile 8    "1,1"   32 obs   self 0.0%
+      N        2 :  15=2(100%)
+      NE       2 :  16=2(100%)
+      E        2 :  9=2(100%)
+      SE       2 :  2=2(100%)
+      S        2 :  1=2(100%)
+      SW       2 :  0=2(100%)
+      W        2 :  7=2(100%)
+      NW       2 :  14=2(100%)
+
+  tile 9    "2,1"   32 obs   self 0.0%
+      N        2 :  16=2(100%)
+      NE       2 :  17=2(100%)
+      E        2 :  10=2(100%)
+      SE       2 :  3=2(100%)
+      S        2 :  2=2(100%)
+      SW       2 :  1=2(100%)
+      W        2 :  8=2(100%)
+      NW       2 :  15=2(100%)
+
+  tile 10   "3,1"   32 obs   self 0.0%
+      N        2 :  17=2(100%)
+      NE       2 :  18=2(100%)
+      E        2 :  11=2(100%)
+      SE       2 :  4=2(100%)
+      S        2 :  3=2(100%)
+      SW       2 :  2=2(100%)
+      W        2 :  9=2(100%)
+      NW       2 :  16=2(100%)
+
+  tile 11   "4,1"   32 obs   self 0.0%
+      N        2 :  18=2(100%)
+      NE       2 :  19=2(100%)
+      E        2 :  12=2(100%)
+      SE       2 :  5=2(100%)
+      S        2 :  4=2(100%)
+      SW       2 :  3=2(100%)
+      W        2 :  10=2(100%)
+      NW       2 :  17=2(100%)
+
+  tile 12   "5,1"   32 obs   self 0.0%
+      N        2 :  19=2(100%)
+      NE       2 :  20=2(100%)
+      E        2 :  13=2(100%)
+      SE       2 :  83=2(100%)
+      S        2 :  5=2(100%)
+      SW       2 :  4=2(100%)
+      W        2 :  11=2(100%)
+      NW       2 :  18=2(100%)
+
+  tile 13   "6,1"   26 obs   self 0.0%
+      N        2 :  20=2(100%)
+      S        2 :  83=2(100%)
+      SW       2 :  5=2(100%)
+      W        2 :  12=2(100%)
+      NW       2 :  19=2(100%)
+
+  tile 14   "0,2"   26 obs   self 0.0%
+      N        2 :  21=2(100%)
+      NE       2 :  22=2(100%)
+      E        2 :  15=2(100%)
+      SE       2 :  8=2(100%)
+      S        2 :  7=2(100%)
+
+  tile 15   "1,2"   32 obs   self 0.0%
+      N        2 :  22=2(100%)
+      NE       2 :  23=2(100%)
+      E        2 :  16=2(100%)
+      SE       2 :  9=2(100%)
+      S        2 :  8=2(100%)
+      SW       2 :  7=2(100%)
+      W        2 :  14=2(100%)
+      NW       2 :  21=2(100%)
+
+  tile 16   "2,2"   32 obs   self 0.0%
+      N        2 :  23=2(100%)
+      NE       2 :  24=2(100%)
+      E        2 :  17=2(100%)
+      SE       2 :  10=2(100%)
+      S        2 :  9=2(100%)
+      SW       2 :  8=2(100%)
+      W        2 :  15=2(100%)
+      NW       2 :  22=2(100%)
+
+  tile 17   "3,2"   32 obs   self 0.0%
+      N        2 :  24=2(100%)
+      NE       2 :  25=2(100%)
+      E        2 :  18=2(100%)
+      SE       2 :  11=2(100%)
+      S        2 :  10=2(100%)
+      SW       2 :  9=2(100%)
+      W        2 :  16=2(100%)
+      NW       2 :  23=2(100%)
+
+  tile 18   "4,2"   32 obs   self 0.0%
+      N        2 :  25=2(100%)
+      NE       2 :  26=2(100%)
+      E        2 :  19=2(100%)
+      SE       2 :  12=2(100%)
+      S        2 :  11=2(100%)
+      SW       2 :  10=2(100%)
+      W        2 :  17=2(100%)
+      NW       2 :  24=2(100%)
+
+  tile 19   "5,2"   32 obs   self 0.0%
+      N        2 :  26=2(100%)
+      NE       2 :  27=2(100%)
+      E        2 :  20=2(100%)
+      SE       2 :  13=2(100%)
+      S        2 :  12=2(100%)
+      SW       2 :  11=2(100%)
+      W        2 :  18=2(100%)
+      NW       2 :  25=2(100%)
+
+  tile 20   "6,2"   26 obs   self 0.0%
+      N        2 :  27=2(100%)
+      S        2 :  13=2(100%)
+      SW       2 :  12=2(100%)
+      W        2 :  19=2(100%)
+      NW       2 :  26=2(100%)
+
+  tile 21   "0,3"   26 obs   self 0.0%
+      N        2 :  28=2(100%)
+      NE       2 :  29=2(100%)
+      E        2 :  22=2(100%)
+      SE       2 :  15=2(100%)
+      S        2 :  14=2(100%)
+
+  tile 22   "1,3"   32 obs   self 0.0%
+      N        2 :  29=2(100%)
+      NE       2 :  30=2(100%)
+      E        2 :  23=2(100%)
+      SE       2 :  16=2(100%)
+      S        2 :  15=2(100%)
+      SW       2 :  14=2(100%)
+      W        2 :  21=2(100%)
+      NW       2 :  28=2(100%)
+
+  tile 23   "2,3"   32 obs   self 0.0%
+      N        2 :  30=2(100%)
+      NE       2 :  31=2(100%)
+      E        2 :  24=2(100%)
+      SE       2 :  17=2(100%)
+      S        2 :  16=2(100%)
+      SW       2 :  15=2(100%)
+      W        2 :  22=2(100%)
+      NW       2 :  29=2(100%)
+
+  tile 24   "3,3"   32 obs   self 0.0%
+      N        2 :  31=2(100%)
+      NE       2 :  32=2(100%)
+      E        2 :  25=2(100%)
+      SE       2 :  18=2(100%)
+      S        2 :  17=2(100%)
+      SW       2 :  16=2(100%)
+      W        2 :  23=2(100%)
+      NW       2 :  30=2(100%)
+
+  tile 25   "4,3"   32 obs   self 0.0%
+      N        2 :  32=2(100%)
+      NE       2 :  33=2(100%)
+      E        2 :  26=2(100%)
+      SE       2 :  19=2(100%)
+      S        2 :  18=2(100%)
+      SW       2 :  17=2(100%)
+      W        2 :  24=2(100%)
+      NW       2 :  31=2(100%)
+
+  tile 26   "5,3"   32 obs   self 0.0%
+      N        2 :  33=2(100%)
+      NE       2 :  34=2(100%)
+      E        2 :  27=2(100%)
+      SE       2 :  20=2(100%)
+      S        2 :  19=2(100%)
+      SW       2 :  18=2(100%)
+      W        2 :  25=2(100%)
+      NW       2 :  32=2(100%)
+
+  tile 27   "6,3"   26 obs   self 0.0%
+      N        2 :  34=2(100%)
+      S        2 :  20=2(100%)
+      SW       2 :  19=2(100%)
+      W        2 :  26=2(100%)
+      NW       2 :  33=2(100%)
+
+  tile 28   "0,4"   26 obs   self 0.0%
+      N        2 :  35=2(100%)
+      NE       2 :  36=2(100%)
+      E        2 :  29=2(100%)
+      SE       2 :  22=2(100%)
+      S        2 :  21=2(100%)
+
+  tile 29   "1,4"   32 obs   self 0.0%
+      N        2 :  36=2(100%)
+      NE       2 :  37=2(100%)
+      E        2 :  30=2(100%)
+      SE       2 :  23=2(100%)
+      S        2 :  22=2(100%)
+      SW       2 :  21=2(100%)
+      W        2 :  28=2(100%)
+      NW       2 :  35=2(100%)
+
+  tile 30   "2,4"   32 obs   self 0.0%
+      N        2 :  37=2(100%)
+      NE       2 :  38=2(100%)
+      E        2 :  31=2(100%)
+      SE       2 :  24=2(100%)
+      S        2 :  23=2(100%)
+      SW       2 :  22=2(100%)
+      W        2 :  29=2(100%)
+      NW       2 :  36=2(100%)
+
+  tile 31   "3,4"   32 obs   self 0.0%
+      N        2 :  38=2(100%)
+      NE       2 :  39=2(100%)
+      E        2 :  32=2(100%)
+      SE       2 :  25=2(100%)
+      S        2 :  24=2(100%)
+      SW       2 :  23=2(100%)
+      W        2 :  30=2(100%)
+      NW       2 :  37=2(100%)
+
+  tile 32   "4,4"   32 obs   self 0.0%
+      N        2 :  39=2(100%)
+      NE       2 :  40=2(100%)
+      E        2 :  33=2(100%)
+      SE       2 :  26=2(100%)
+      S        2 :  25=2(100%)
+      SW       2 :  24=2(100%)
+      W        2 :  31=2(100%)
+      NW       2 :  38=2(100%)
+
+  tile 33   "5,4"   32 obs   self 0.0%
+      N        2 :  40=2(100%)
+      NE       2 :  41=2(100%)
+      E        2 :  34=2(100%)
+      SE       2 :  27=2(100%)
+      S        2 :  26=2(100%)
+      SW       2 :  25=2(100%)
+      W        2 :  32=2(100%)
+      NW       2 :  39=2(100%)
+
+  tile 34   "6,4"   26 obs   self 0.0%
+      N        2 :  41=2(100%)
+      S        2 :  27=2(100%)
+      SW       2 :  26=2(100%)
+      W        2 :  33=2(100%)
+      NW       2 :  40=2(100%)
+
+  tile 35   "0,5"   26 obs   self 0.0%
+      N        2 :  42=2(100%)
+      NE       2 :  43=2(100%)
+      E        2 :  36=2(100%)
+      SE       2 :  29=2(100%)
+      S        2 :  28=2(100%)
+
+  tile 36   "1,5"   32 obs   self 0.0%
+      N        2 :  43=2(100%)
+      NE       2 :  44=2(100%)
+      E        2 :  37=2(100%)
+      SE       2 :  30=2(100%)
+      S        2 :  29=2(100%)
+      SW       2 :  28=2(100%)
+      W        2 :  35=2(100%)
+      NW       2 :  42=2(100%)
+
+  tile 37   "2,5"   32 obs   self 0.0%
+      N        2 :  44=2(100%)
+      NE       2 :  45=2(100%)
+      E        2 :  38=2(100%)
+      SE       2 :  31=2(100%)
+      S        2 :  30=2(100%)
+      SW       2 :  29=2(100%)
+      W        2 :  36=2(100%)
+      NW       2 :  43=2(100%)
+
+  tile 38   "3,5"   32 obs   self 0.0%
+      N        2 :  45=2(100%)
+      NE       2 :  46=2(100%)
+      E        2 :  39=2(100%)
+      SE       2 :  32=2(100%)
+      S        2 :  31=2(100%)
+      SW       2 :  30=2(100%)
+      W        2 :  37=2(100%)
+      NW       2 :  44=2(100%)
+
+  tile 39   "4,5"   32 obs   self 0.0%
+      N        2 :  46=2(100%)
+      NE       2 :  47=2(100%)
+      E        2 :  40=2(100%)
+      SE       2 :  33=2(100%)
+      S        2 :  32=2(100%)
+      SW       2 :  31=2(100%)
+      W        2 :  38=2(100%)
+      NW       2 :  45=2(100%)
+
+  tile 40   "5,5"   32 obs   self 0.0%
+      N        2 :  47=2(100%)
+      NE       2 :  48=2(100%)
+      E        2 :  41=2(100%)
+      SE       2 :  34=2(100%)
+      S        2 :  33=2(100%)
+      SW       2 :  32=2(100%)
+      W        2 :  39=2(100%)
+      NW       2 :  46=2(100%)
+
+  tile 41   "6,5"   26 obs   self 0.0%
+      N        2 :  48=2(100%)
+      S        2 :  34=2(100%)
+      SW       2 :  33=2(100%)
+      W        2 :  40=2(100%)
+      NW       2 :  47=2(100%)
+
+  tile 42   "0,6"   26 obs   self 0.0%
+      N        2 :  49=2(100%)
+      NE       2 :  50=2(100%)
+      E        2 :  43=2(100%)
+      SE       2 :  36=2(100%)
+      S        2 :  35=2(100%)
+
+  tile 43   "1,6"   32 obs   self 0.0%
+      N        2 :  50=2(100%)
+      NE       2 :  51=2(100%)
+      E        2 :  44=2(100%)
+      SE       2 :  37=2(100%)
+      S        2 :  36=2(100%)
+      SW       2 :  35=2(100%)
+      W        2 :  42=2(100%)
+      NW       2 :  49=2(100%)
+
+  tile 44   "2,6"   32 obs   self 0.0%
+      N        2 :  51=2(100%)
+      NE       2 :  52=2(100%)
+      E        2 :  45=2(100%)
+      SE       2 :  38=2(100%)
+      S        2 :  37=2(100%)
+      SW       2 :  36=2(100%)
+      W        2 :  43=2(100%)
+      NW       2 :  50=2(100%)
+
+  tile 45   "3,6"   32 obs   self 0.0%
+      N        2 :  52=2(100%)
+      NE       2 :  53=2(100%)
+      E        2 :  46=2(100%)
+      SE       2 :  39=2(100%)
+      S        2 :  38=2(100%)
+      SW       2 :  37=2(100%)
+      W        2 :  44=2(100%)
+      NW       2 :  51=2(100%)
+
+  tile 46   "4,6"   32 obs   self 0.0%
+      N        2 :  53=2(100%)
+      NE       2 :  54=2(100%)
+      E        2 :  47=2(100%)
+      SE       2 :  40=2(100%)
+      S        2 :  39=2(100%)
+      SW       2 :  38=2(100%)
+      W        2 :  45=2(100%)
+      NW       2 :  52=2(100%)
+
+  tile 47   "5,6"   32 obs   self 0.0%
+      N        2 :  54=2(100%)
+      NE       2 :  55=2(100%)
+      E        2 :  48=2(100%)
+      SE       2 :  41=2(100%)
+      S        2 :  40=2(100%)
+      SW       2 :  39=2(100%)
+      W        2 :  46=2(100%)
+      NW       2 :  53=2(100%)
+
+  tile 48   "6,6"   26 obs   self 0.0%
+      N        2 :  55=2(100%)
+      S        2 :  41=2(100%)
+      SW       2 :  40=2(100%)
+      W        2 :  47=2(100%)
+      NW       2 :  54=2(100%)
+
+  tile 49   "0,7"   26 obs   self 0.0%
+      N        2 :  56=2(100%)
+      NE       2 :  57=2(100%)
+      E        2 :  50=2(100%)
+      SE       2 :  43=2(100%)
+      S        2 :  42=2(100%)
+
+  tile 50   "1,7"   32 obs   self 0.0%
+      N        2 :  57=2(100%)
+      NE       2 :  58=2(100%)
+      E        2 :  51=2(100%)
+      SE       2 :  44=2(100%)
+      S        2 :  43=2(100%)
+      SW       2 :  42=2(100%)
+      W        2 :  49=2(100%)
+      NW       2 :  56=2(100%)
+
+  tile 51   "2,7"   32 obs   self 0.0%
+      N        2 :  58=2(100%)
+      NE       2 :  59=2(100%)
+      E        2 :  52=2(100%)
+      SE       2 :  45=2(100%)
+      S        2 :  44=2(100%)
+      SW       2 :  43=2(100%)
+      W        2 :  50=2(100%)
+      NW       2 :  57=2(100%)
+
+  tile 52   "3,7"   32 obs   self 0.0%
+      N        2 :  59=2(100%)
+      NE       2 :  60=2(100%)
+      E        2 :  53=2(100%)
+      SE       2 :  46=2(100%)
+      S        2 :  45=2(100%)
+      SW       2 :  44=2(100%)
+      W        2 :  51=2(100%)
+      NW       2 :  58=2(100%)
+
+  tile 53   "4,7"   32 obs   self 0.0%
+      N        2 :  60=2(100%)
+      NE       2 :  61=2(100%)
+      E        2 :  54=2(100%)
+      SE       2 :  47=2(100%)
+      S        2 :  46=2(100%)
+      SW       2 :  45=2(100%)
+      W        2 :  52=2(100%)
+      NW       2 :  59=2(100%)
+
+  tile 54   "5,7"   32 obs   self 0.0%
+      N        2 :  61=2(100%)
+      NE       2 :  62=2(100%)
+      E        2 :  55=2(100%)
+      SE       2 :  48=2(100%)
+      S        2 :  47=2(100%)
+      SW       2 :  46=2(100%)
+      W        2 :  53=2(100%)
+      NW       2 :  60=2(100%)
+
+  tile 55   "6,7"   26 obs   self 0.0%
+      N        2 :  62=2(100%)
+      S        2 :  48=2(100%)
+      SW       2 :  47=2(100%)
+      W        2 :  54=2(100%)
+      NW       2 :  61=2(100%)
+
+  tile 56   "0,8"   26 obs   self 0.0%
+      N        2 :  63=2(100%)
+      NE       2 :  64=2(100%)
+      E        2 :  57=2(100%)
+      SE       2 :  50=2(100%)
+      S        2 :  49=2(100%)
+
+  tile 57   "1,8"   32 obs   self 0.0%
+      N        2 :  64=2(100%)
+      NE       2 :  65=2(100%)
+      E        2 :  58=2(100%)
+      SE       2 :  51=2(100%)
+      S        2 :  50=2(100%)
+      SW       2 :  49=2(100%)
+      W        2 :  56=2(100%)
+      NW       2 :  63=2(100%)
+
+  tile 58   "2,8"   32 obs   self 0.0%
+      N        2 :  65=2(100%)
+      NE       2 :  66=2(100%)
+      E        2 :  59=2(100%)
+      SE       2 :  52=2(100%)
+      S        2 :  51=2(100%)
+      SW       2 :  50=2(100%)
+      W        2 :  57=2(100%)
+      NW       2 :  64=2(100%)
+
+  tile 59   "3,8"   32 obs   self 0.0%
+      N        2 :  66=2(100%)
+      NE       2 :  67=2(100%)
+      E        2 :  60=2(100%)
+      SE       2 :  53=2(100%)
+      S        2 :  52=2(100%)
+      SW       2 :  51=2(100%)
+      W        2 :  58=2(100%)
+      NW       2 :  65=2(100%)
+
+  tile 60   "4,8"   32 obs   self 0.0%
+      N        2 :  67=2(100%)
+      NE       2 :  68=2(100%)
+      E        2 :  61=2(100%)
+      SE       2 :  54=2(100%)
+      S        2 :  53=2(100%)
+      SW       2 :  52=2(100%)
+      W        2 :  59=2(100%)
+      NW       2 :  66=2(100%)
+
+  tile 61   "5,8"   32 obs   self 0.0%
+      N        2 :  68=2(100%)
+      NE       2 :  69=2(100%)
+      E        2 :  62=2(100%)
+      SE       2 :  55=2(100%)
+      S        2 :  54=2(100%)
+      SW       2 :  53=2(100%)
+      W        2 :  60=2(100%)
+      NW       2 :  67=2(100%)
+
+  tile 62   "6,8"   26 obs   self 0.0%
+      N        2 :  69=2(100%)
+      S        2 :  55=2(100%)
+      SW       2 :  54=2(100%)
+      W        2 :  61=2(100%)
+      NW       2 :  68=2(100%)
+
+  tile 63   "0,9"   26 obs   self 0.0%
+      N        2 :  70=2(100%)
+      NE       2 :  71=2(100%)
+      E        2 :  64=2(100%)
+      SE       2 :  57=2(100%)
+      S        2 :  56=2(100%)
+
+  tile 64   "1,9"   32 obs   self 0.0%
+      N        2 :  71=2(100%)
+      NE       2 :  72=2(100%)
+      E        2 :  65=2(100%)
+      SE       2 :  58=2(100%)
+      S        2 :  57=2(100%)
+      SW       2 :  56=2(100%)
+      W        2 :  63=2(100%)
+      NW       2 :  70=2(100%)
+
+  tile 65   "2,9"   32 obs   self 0.0%
+      N        2 :  72=2(100%)
+      NE       2 :  73=2(100%)
+      E        2 :  66=2(100%)
+      SE       2 :  59=2(100%)
+      S        2 :  58=2(100%)
+      SW       2 :  57=2(100%)
+      W        2 :  64=2(100%)
+      NW       2 :  71=2(100%)
+
+  tile 66   "3,9"   32 obs   self 0.0%
+      N        2 :  73=2(100%)
+      NE       2 :  74=2(100%)
+      E        2 :  67=2(100%)
+      SE       2 :  60=2(100%)
+      S        2 :  59=2(100%)
+      SW       2 :  58=2(100%)
+      W        2 :  65=2(100%)
+      NW       2 :  72=2(100%)
+
+  tile 67   "4,9"   32 obs   self 0.0%
+      N        2 :  74=2(100%)
+      NE       2 :  75=2(100%)
+      E        2 :  68=2(100%)
+      SE       2 :  61=2(100%)
+      S        2 :  60=2(100%)
+      SW       2 :  59=2(100%)
+      W        2 :  66=2(100%)
+      NW       2 :  73=2(100%)
+
+  tile 68   "5,9"   32 obs   self 0.0%
+      N        2 :  75=2(100%)
+      NE       2 :  76=2(100%)
+      E        2 :  69=2(100%)
+      SE       2 :  62=2(100%)
+      S        2 :  61=2(100%)
+      SW       2 :  60=2(100%)
+      W        2 :  67=2(100%)
+      NW       2 :  74=2(100%)
+
+  tile 69   "6,9"   26 obs   self 0.0%
+      N        2 :  76=2(100%)
+      S        2 :  62=2(100%)
+      SW       2 :  61=2(100%)
+      W        2 :  68=2(100%)
+      NW       2 :  75=2(100%)
+
+  tile 70   "0,10"   26 obs   self 0.0%
+      N        2 :  77=2(100%)
+      NE       2 :  78=2(100%)
+      E        2 :  71=2(100%)
+      SE       2 :  64=2(100%)
+      S        2 :  63=2(100%)
+
+  tile 71   "1,10"   32 obs   self 0.0%
+      N        2 :  78=2(100%)
+      NE       2 :  79=2(100%)
+      E        2 :  72=2(100%)
+      SE       2 :  65=2(100%)
+      S        2 :  64=2(100%)
+      SW       2 :  63=2(100%)
+      W        2 :  70=2(100%)
+      NW       2 :  77=2(100%)
+
+  tile 72   "2,10"   32 obs   self 0.0%
+      N        2 :  79=2(100%)
+      NE       2 :  80=2(100%)
+      E        2 :  73=2(100%)
+      SE       2 :  66=2(100%)
+      S        2 :  65=2(100%)
+      SW       2 :  64=2(100%)
+      W        2 :  71=2(100%)
+      NW       2 :  78=2(100%)
+
+  tile 73   "3,10"   32 obs   self 0.0%
+      N        2 :  80=2(100%)
+      NE       2 :  81=2(100%)
+      E        2 :  74=2(100%)
+      SE       2 :  67=2(100%)
+      S        2 :  66=2(100%)
+      SW       2 :  65=2(100%)
+      W        2 :  72=2(100%)
+      NW       2 :  79=2(100%)
+
+  tile 74   "4,10"   32 obs   self 0.0%
+      N        2 :  81=2(100%)
+      NE       2 :  82=2(100%)
+      E        2 :  75=2(100%)
+      SE       2 :  68=2(100%)
+      S        2 :  67=2(100%)
+      SW       2 :  66=2(100%)
+      W        2 :  73=2(100%)
+      NW       2 :  80=2(100%)
+
+  tile 75   "5,10"   32 obs   self 0.0%
+      N        2 :  82=2(100%)
+      NE       2 :  83=2(100%)
+      E        2 :  76=2(100%)
+      SE       2 :  69=2(100%)
+      S        2 :  68=2(100%)
+      SW       2 :  67=2(100%)
+      W        2 :  74=2(100%)
+      NW       2 :  81=2(100%)
+
+  tile 76   "6,10"   26 obs   self 0.0%
+      N        2 :  83=2(100%)
+      S        2 :  69=2(100%)
+      SW       2 :  68=2(100%)
+      W        2 :  75=2(100%)
+      NW       2 :  82=2(100%)
+
+  tile 77   "0,11"   22 obs   self 0.0%
+      E        2 :  78=2(100%)
+      SE       2 :  71=2(100%)
+      S        2 :  70=2(100%)
+
+  tile 78   "1,11"   26 obs   self 0.0%
+      E        2 :  79=2(100%)
+      SE       2 :  72=2(100%)
+      S        2 :  71=2(100%)
+      SW       2 :  70=2(100%)
+      W        2 :  77=2(100%)
+
+  tile 79   "2,11"   26 obs   self 0.0%
+      E        2 :  80=2(100%)
+      SE       2 :  73=2(100%)
+      S        2 :  72=2(100%)
+      SW       2 :  71=2(100%)
+      W        2 :  78=2(100%)
+
+  tile 80   "3,11"   26 obs   self 0.0%
+      E        2 :  81=2(100%)
+      SE       2 :  74=2(100%)
+      S        2 :  73=2(100%)
+      SW       2 :  72=2(100%)
+      W        2 :  79=2(100%)
+
+  tile 81   "4,11"   26 obs   self 0.0%
+      E        2 :  82=2(100%)
+      SE       2 :  75=2(100%)
+      S        2 :  74=2(100%)
+      SW       2 :  73=2(100%)
+      W        2 :  80=2(100%)
+
+  tile 82   "5,11"   26 obs   self 0.0%
+      E        2 :  83=2(100%)
+      SE       2 :  76=2(100%)
+      S        2 :  75=2(100%)
+      SW       2 :  74=2(100%)
+      W        2 :  81=2(100%)
+
+  tile 83   "6,11"   44 obs   self 0.0%
+      N        2 :  13=2(100%)
+      S        2 :  76=2(100%)
+      SW       2 :  75=2(100%)
+      W        4 :  5=2(50%)  82=2(50%)
+      NW       2 :  12=2(100%)
+
+    neighbours (mutual: both tiles name each other)   2 one-sided claims dropped
+      tile 0    0,0              N=7(n=2, accepts 1)  NE=8(n=2, accepts 1)  E=1(n=2, accepts 1)
+      tile 1    1,0              N=8(n=2, accepts 1)  NE=9(n=2, accepts 1)  E=2(n=2, accepts 1)  W=0(n=2, accepts 1)  NW=7(n=2, accepts 1)
+      tile 2    2,0              N=9(n=2, accepts 1)  NE=10(n=2, accepts 1)  E=3(n=2, accepts 1)  W=1(n=2, accepts 1)  NW=8(n=2, accepts 1)
+      tile 3    3,0              N=10(n=2, accepts 1)  NE=11(n=2, accepts 1)  E=4(n=2, accepts 1)  W=2(n=2, accepts 1)  NW=9(n=2, accepts 1)
+      tile 4    4,0              N=11(n=2, accepts 1)  NE=12(n=2, accepts 1)  E=5(n=2, accepts 1)  W=3(n=2, accepts 1)  NW=10(n=2, accepts 1)
+      tile 5    5,0              N=12(n=2, accepts 1)  NE=13(n=2, accepts 1)  W=4(n=2, accepts 1)  NW=11(n=2, accepts 1)
+      tile 7    0,1              N=14(n=2, accepts 1)  NE=15(n=2, accepts 1)  E=8(n=2, accepts 1)  SE=1(n=2, accepts 1)  S=0(n=2, accepts 1)
+      tile 8    1,1              N=15(n=2, accepts 1)  NE=16(n=2, accepts 1)  E=9(n=2, accepts 1)  SE=2(n=2, accepts 1)  S=1(n=2, accepts 1)  SW=0(n=2, accepts 1)  W=7(n=2, accepts 1)  NW=14(n=2, accepts 1)
+      tile 9    2,1              N=16(n=2, accepts 1)  NE=17(n=2, accepts 1)  E=10(n=2, accepts 1)  SE=3(n=2, accepts 1)  S=2(n=2, accepts 1)  SW=1(n=2, accepts 1)  W=8(n=2, accepts 1)  NW=15(n=2, accepts 1)
+      tile 10   3,1              N=17(n=2, accepts 1)  NE=18(n=2, accepts 1)  E=11(n=2, accepts 1)  SE=4(n=2, accepts 1)  S=3(n=2, accepts 1)  SW=2(n=2, accepts 1)  W=9(n=2, accepts 1)  NW=16(n=2, accepts 1)
+      tile 11   4,1              N=18(n=2, accepts 1)  NE=19(n=2, accepts 1)  E=12(n=2, accepts 1)  SE=5(n=2, accepts 1)  S=4(n=2, accepts 1)  SW=3(n=2, accepts 1)  W=10(n=2, accepts 1)  NW=17(n=2, accepts 1)
+      tile 12   5,1              N=19(n=2, accepts 1)  NE=20(n=2, accepts 1)  E=13(n=2, accepts 1)  SE=83(n=2, accepts 1)  S=5(n=2, accepts 1)  SW=4(n=2, accepts 1)  W=11(n=2, accepts 1)  NW=18(n=2, accepts 1)
+      tile 13   6,1              N=20(n=2, accepts 1)  S=83(n=2, accepts 1)  SW=5(n=2, accepts 1)  W=12(n=2, accepts 1)  NW=19(n=2, accepts 1)
+      tile 14   0,2              N=21(n=2, accepts 1)  NE=22(n=2, accepts 1)  E=15(n=2, accepts 1)  SE=8(n=2, accepts 1)  S=7(n=2, accepts 1)
+      tile 15   1,2              N=22(n=2, accepts 1)  NE=23(n=2, accepts 1)  E=16(n=2, accepts 1)  SE=9(n=2, accepts 1)  S=8(n=2, accepts 1)  SW=7(n=2, accepts 1)  W=14(n=2, accepts 1)  NW=21(n=2, accepts 1)
+      tile 16   2,2              N=23(n=2, accepts 1)  NE=24(n=2, accepts 1)  E=17(n=2, accepts 1)  SE=10(n=2, accepts 1)  S=9(n=2, accepts 1)  SW=8(n=2, accepts 1)  W=15(n=2, accepts 1)  NW=22(n=2, accepts 1)
+      tile 17   3,2              N=24(n=2, accepts 1)  NE=25(n=2, accepts 1)  E=18(n=2, accepts 1)  SE=11(n=2, accepts 1)  S=10(n=2, accepts 1)  SW=9(n=2, accepts 1)  W=16(n=2, accepts 1)  NW=23(n=2, accepts 1)
+      tile 18   4,2              N=25(n=2, accepts 1)  NE=26(n=2, accepts 1)  E=19(n=2, accepts 1)  SE=12(n=2, accepts 1)  S=11(n=2, accepts 1)  SW=10(n=2, accepts 1)  W=17(n=2, accepts 1)  NW=24(n=2, accepts 1)
+      tile 19   5,2              N=26(n=2, accepts 1)  NE=27(n=2, accepts 1)  E=20(n=2, accepts 1)  SE=13(n=2, accepts 1)  S=12(n=2, accepts 1)  SW=11(n=2, accepts 1)  W=18(n=2, accepts 1)  NW=25(n=2, accepts 1)
+      tile 20   6,2              N=27(n=2, accepts 1)  S=13(n=2, accepts 1)  SW=12(n=2, accepts 1)  W=19(n=2, accepts 1)  NW=26(n=2, accepts 1)
+      tile 21   0,3              N=28(n=2, accepts 1)  NE=29(n=2, accepts 1)  E=22(n=2, accepts 1)  SE=15(n=2, accepts 1)  S=14(n=2, accepts 1)
+      tile 22   1,3              N=29(n=2, accepts 1)  NE=30(n=2, accepts 1)  E=23(n=2, accepts 1)  SE=16(n=2, accepts 1)  S=15(n=2, accepts 1)  SW=14(n=2, accepts 1)  W=21(n=2, accepts 1)  NW=28(n=2, accepts 1)
+      tile 23   2,3              N=30(n=2, accepts 1)  NE=31(n=2, accepts 1)  E=24(n=2, accepts 1)  SE=17(n=2, accepts 1)  S=16(n=2, accepts 1)  SW=15(n=2, accepts 1)  W=22(n=2, accepts 1)  NW=29(n=2, accepts 1)
+      tile 24   3,3              N=31(n=2, accepts 1)  NE=32(n=2, accepts 1)  E=25(n=2, accepts 1)  SE=18(n=2, accepts 1)  S=17(n=2, accepts 1)  SW=16(n=2, accepts 1)  W=23(n=2, accepts 1)  NW=30(n=2, accepts 1)
+      tile 25   4,3              N=32(n=2, accepts 1)  NE=33(n=2, accepts 1)  E=26(n=2, accepts 1)  SE=19(n=2, accepts 1)  S=18(n=2, accepts 1)  SW=17(n=2, accepts 1)  W=24(n=2, accepts 1)  NW=31(n=2, accepts 1)
+      tile 26   5,3              N=33(n=2, accepts 1)  NE=34(n=2, accepts 1)  E=27(n=2, accepts 1)  SE=20(n=2, accepts 1)  S=19(n=2, accepts 1)  SW=18(n=2, accepts 1)  W=25(n=2, accepts 1)  NW=32(n=2, accepts 1)
+      tile 27   6,3              N=34(n=2, accepts 1)  S=20(n=2, accepts 1)  SW=19(n=2, accepts 1)  W=26(n=2, accepts 1)  NW=33(n=2, accepts 1)
+      tile 28   0,4              N=35(n=2, accepts 1)  NE=36(n=2, accepts 1)  E=29(n=2, accepts 1)  SE=22(n=2, accepts 1)  S=21(n=2, accepts 1)
+      tile 29   1,4              N=36(n=2, accepts 1)  NE=37(n=2, accepts 1)  E=30(n=2, accepts 1)  SE=23(n=2, accepts 1)  S=22(n=2, accepts 1)  SW=21(n=2, accepts 1)  W=28(n=2, accepts 1)  NW=35(n=2, accepts 1)
+      tile 30   2,4              N=37(n=2, accepts 1)  NE=38(n=2, accepts 1)  E=31(n=2, accepts 1)  SE=24(n=2, accepts 1)  S=23(n=2, accepts 1)  SW=22(n=2, accepts 1)  W=29(n=2, accepts 1)  NW=36(n=2, accepts 1)
+      tile 31   3,4              N=38(n=2, accepts 1)  NE=39(n=2, accepts 1)  E=32(n=2, accepts 1)  SE=25(n=2, accepts 1)  S=24(n=2, accepts 1)  SW=23(n=2, accepts 1)  W=30(n=2, accepts 1)  NW=37(n=2, accepts 1)
+      tile 32   4,4              N=39(n=2, accepts 1)  NE=40(n=2, accepts 1)  E=33(n=2, accepts 1)  SE=26(n=2, accepts 1)  S=25(n=2, accepts 1)  SW=24(n=2, accepts 1)  W=31(n=2, accepts 1)  NW=38(n=2, accepts 1)
+      tile 33   5,4              N=40(n=2, accepts 1)  NE=41(n=2, accepts 1)  E=34(n=2, accepts 1)  SE=27(n=2, accepts 1)  S=26(n=2, accepts 1)  SW=25(n=2, accepts 1)  W=32(n=2, accepts 1)  NW=39(n=2, accepts 1)
+      tile 34   6,4              N=41(n=2, accepts 1)  S=27(n=2, accepts 1)  SW=26(n=2, accepts 1)  W=33(n=2, accepts 1)  NW=40(n=2, accepts 1)
+      tile 35   0,5              N=42(n=2, accepts 1)  NE=43(n=2, accepts 1)  E=36(n=2, accepts 1)  SE=29(n=2, accepts 1)  S=28(n=2, accepts 1)
+      tile 36   1,5              N=43(n=2, accepts 1)  NE=44(n=2, accepts 1)  E=37(n=2, accepts 1)  SE=30(n=2, accepts 1)  S=29(n=2, accepts 1)  SW=28(n=2, accepts 1)  W=35(n=2, accepts 1)  NW=42(n=2, accepts 1)
+      tile 37   2,5              N=44(n=2, accepts 1)  NE=45(n=2, accepts 1)  E=38(n=2, accepts 1)  SE=31(n=2, accepts 1)  S=30(n=2, accepts 1)  SW=29(n=2, accepts 1)  W=36(n=2, accepts 1)  NW=43(n=2, accepts 1)
+      tile 38   3,5              N=45(n=2, accepts 1)  NE=46(n=2, accepts 1)  E=39(n=2, accepts 1)  SE=32(n=2, accepts 1)  S=31(n=2, accepts 1)  SW=30(n=2, accepts 1)  W=37(n=2, accepts 1)  NW=44(n=2, accepts 1)
+      tile 39   4,5              N=46(n=2, accepts 1)  NE=47(n=2, accepts 1)  E=40(n=2, accepts 1)  SE=33(n=2, accepts 1)  S=32(n=2, accepts 1)  SW=31(n=2, accepts 1)  W=38(n=2, accepts 1)  NW=45(n=2, accepts 1)
+      tile 40   5,5              N=47(n=2, accepts 1)  NE=48(n=2, accepts 1)  E=41(n=2, accepts 1)  SE=34(n=2, accepts 1)  S=33(n=2, accepts 1)  SW=32(n=2, accepts 1)  W=39(n=2, accepts 1)  NW=46(n=2, accepts 1)
+      tile 41   6,5              N=48(n=2, accepts 1)  S=34(n=2, accepts 1)  SW=33(n=2, accepts 1)  W=40(n=2, accepts 1)  NW=47(n=2, accepts 1)
+      tile 42   0,6              N=49(n=2, accepts 1)  NE=50(n=2, accepts 1)  E=43(n=2, accepts 1)  SE=36(n=2, accepts 1)  S=35(n=2, accepts 1)
+      tile 43   1,6              N=50(n=2, accepts 1)  NE=51(n=2, accepts 1)  E=44(n=2, accepts 1)  SE=37(n=2, accepts 1)  S=36(n=2, accepts 1)  SW=35(n=2, accepts 1)  W=42(n=2, accepts 1)  NW=49(n=2, accepts 1)
+      tile 44   2,6              N=51(n=2, accepts 1)  NE=52(n=2, accepts 1)  E=45(n=2, accepts 1)  SE=38(n=2, accepts 1)  S=37(n=2, accepts 1)  SW=36(n=2, accepts 1)  W=43(n=2, accepts 1)  NW=50(n=2, accepts 1)
+      tile 45   3,6              N=52(n=2, accepts 1)  NE=53(n=2, accepts 1)  E=46(n=2, accepts 1)  SE=39(n=2, accepts 1)  S=38(n=2, accepts 1)  SW=37(n=2, accepts 1)  W=44(n=2, accepts 1)  NW=51(n=2, accepts 1)
+      tile 46   4,6              N=53(n=2, accepts 1)  NE=54(n=2, accepts 1)  E=47(n=2, accepts 1)  SE=40(n=2, accepts 1)  S=39(n=2, accepts 1)  SW=38(n=2, accepts 1)  W=45(n=2, accepts 1)  NW=52(n=2, accepts 1)
+      tile 47   5,6              N=54(n=2, accepts 1)  NE=55(n=2, accepts 1)  E=48(n=2, accepts 1)  SE=41(n=2, accepts 1)  S=40(n=2, accepts 1)  SW=39(n=2, accepts 1)  W=46(n=2, accepts 1)  NW=53(n=2, accepts 1)
+      tile 48   6,6              N=55(n=2, accepts 1)  S=41(n=2, accepts 1)  SW=40(n=2, accepts 1)  W=47(n=2, accepts 1)  NW=54(n=2, accepts 1)
+      tile 49   0,7              N=56(n=2, accepts 1)  NE=57(n=2, accepts 1)  E=50(n=2, accepts 1)  SE=43(n=2, accepts 1)  S=42(n=2, accepts 1)
+      tile 50   1,7              N=57(n=2, accepts 1)  NE=58(n=2, accepts 1)  E=51(n=2, accepts 1)  SE=44(n=2, accepts 1)  S=43(n=2, accepts 1)  SW=42(n=2, accepts 1)  W=49(n=2, accepts 1)  NW=56(n=2, accepts 1)
+      tile 51   2,7              N=58(n=2, accepts 1)  NE=59(n=2, accepts 1)  E=52(n=2, accepts 1)  SE=45(n=2, accepts 1)  S=44(n=2, accepts 1)  SW=43(n=2, accepts 1)  W=50(n=2, accepts 1)  NW=57(n=2, accepts 1)
+      tile 52   3,7              N=59(n=2, accepts 1)  NE=60(n=2, accepts 1)  E=53(n=2, accepts 1)  SE=46(n=2, accepts 1)  S=45(n=2, accepts 1)  SW=44(n=2, accepts 1)  W=51(n=2, accepts 1)  NW=58(n=2, accepts 1)
+      tile 53   4,7              N=60(n=2, accepts 1)  NE=61(n=2, accepts 1)  E=54(n=2, accepts 1)  SE=47(n=2, accepts 1)  S=46(n=2, accepts 1)  SW=45(n=2, accepts 1)  W=52(n=2, accepts 1)  NW=59(n=2, accepts 1)
+      tile 54   5,7              N=61(n=2, accepts 1)  NE=62(n=2, accepts 1)  E=55(n=2, accepts 1)  SE=48(n=2, accepts 1)  S=47(n=2, accepts 1)  SW=46(n=2, accepts 1)  W=53(n=2, accepts 1)  NW=60(n=2, accepts 1)
+      tile 55   6,7              N=62(n=2, accepts 1)  S=48(n=2, accepts 1)  SW=47(n=2, accepts 1)  W=54(n=2, accepts 1)  NW=61(n=2, accepts 1)
+      tile 56   0,8              N=63(n=2, accepts 1)  NE=64(n=2, accepts 1)  E=57(n=2, accepts 1)  SE=50(n=2, accepts 1)  S=49(n=2, accepts 1)
+      tile 57   1,8              N=64(n=2, accepts 1)  NE=65(n=2, accepts 1)  E=58(n=2, accepts 1)  SE=51(n=2, accepts 1)  S=50(n=2, accepts 1)  SW=49(n=2, accepts 1)  W=56(n=2, accepts 1)  NW=63(n=2, accepts 1)
+      tile 58   2,8              N=65(n=2, accepts 1)  NE=66(n=2, accepts 1)  E=59(n=2, accepts 1)  SE=52(n=2, accepts 1)  S=51(n=2, accepts 1)  SW=50(n=2, accepts 1)  W=57(n=2, accepts 1)  NW=64(n=2, accepts 1)
+      tile 59   3,8              N=66(n=2, accepts 1)  NE=67(n=2, accepts 1)  E=60(n=2, accepts 1)  SE=53(n=2, accepts 1)  S=52(n=2, accepts 1)  SW=51(n=2, accepts 1)  W=58(n=2, accepts 1)  NW=65(n=2, accepts 1)
+      tile 60   4,8              N=67(n=2, accepts 1)  NE=68(n=2, accepts 1)  E=61(n=2, accepts 1)  SE=54(n=2, accepts 1)  S=53(n=2, accepts 1)  SW=52(n=2, accepts 1)  W=59(n=2, accepts 1)  NW=66(n=2, accepts 1)
+      tile 61   5,8              N=68(n=2, accepts 1)  NE=69(n=2, accepts 1)  E=62(n=2, accepts 1)  SE=55(n=2, accepts 1)  S=54(n=2, accepts 1)  SW=53(n=2, accepts 1)  W=60(n=2, accepts 1)  NW=67(n=2, accepts 1)
+      tile 62   6,8              N=69(n=2, accepts 1)  S=55(n=2, accepts 1)  SW=54(n=2, accepts 1)  W=61(n=2, accepts 1)  NW=68(n=2, accepts 1)
+      tile 63   0,9              N=70(n=2, accepts 1)  NE=71(n=2, accepts 1)  E=64(n=2, accepts 1)  SE=57(n=2, accepts 1)  S=56(n=2, accepts 1)
+      tile 64   1,9              N=71(n=2, accepts 1)  NE=72(n=2, accepts 1)  E=65(n=2, accepts 1)  SE=58(n=2, accepts 1)  S=57(n=2, accepts 1)  SW=56(n=2, accepts 1)  W=63(n=2, accepts 1)  NW=70(n=2, accepts 1)
+      tile 65   2,9              N=72(n=2, accepts 1)  NE=73(n=2, accepts 1)  E=66(n=2, accepts 1)  SE=59(n=2, accepts 1)  S=58(n=2, accepts 1)  SW=57(n=2, accepts 1)  W=64(n=2, accepts 1)  NW=71(n=2, accepts 1)
+      tile 66   3,9              N=73(n=2, accepts 1)  NE=74(n=2, accepts 1)  E=67(n=2, accepts 1)  SE=60(n=2, accepts 1)  S=59(n=2, accepts 1)  SW=58(n=2, accepts 1)  W=65(n=2, accepts 1)  NW=72(n=2, accepts 1)
+      tile 67   4,9              N=74(n=2, accepts 1)  NE=75(n=2, accepts 1)  E=68(n=2, accepts 1)  SE=61(n=2, accepts 1)  S=60(n=2, accepts 1)  SW=59(n=2, accepts 1)  W=66(n=2, accepts 1)  NW=73(n=2, accepts 1)
+      tile 68   5,9              N=75(n=2, accepts 1)  NE=76(n=2, accepts 1)  E=69(n=2, accepts 1)  SE=62(n=2, accepts 1)  S=61(n=2, accepts 1)  SW=60(n=2, accepts 1)  W=67(n=2, accepts 1)  NW=74(n=2, accepts 1)
+      tile 69   6,9              N=76(n=2, accepts 1)  S=62(n=2, accepts 1)  SW=61(n=2, accepts 1)  W=68(n=2, accepts 1)  NW=75(n=2, accepts 1)
+      tile 70   0,10             N=77(n=2, accepts 1)  NE=78(n=2, accepts 1)  E=71(n=2, accepts 1)  SE=64(n=2, accepts 1)  S=63(n=2, accepts 1)
+      tile 71   1,10             N=78(n=2, accepts 1)  NE=79(n=2, accepts 1)  E=72(n=2, accepts 1)  SE=65(n=2, accepts 1)  S=64(n=2, accepts 1)  SW=63(n=2, accepts 1)  W=70(n=2, accepts 1)  NW=77(n=2, accepts 1)
+      tile 72   2,10             N=79(n=2, accepts 1)  NE=80(n=2, accepts 1)  E=73(n=2, accepts 1)  SE=66(n=2, accepts 1)  S=65(n=2, accepts 1)  SW=64(n=2, accepts 1)  W=71(n=2, accepts 1)  NW=78(n=2, accepts 1)
+      tile 73   3,10             N=80(n=2, accepts 1)  NE=81(n=2, accepts 1)  E=74(n=2, accepts 1)  SE=67(n=2, accepts 1)  S=66(n=2, accepts 1)  SW=65(n=2, accepts 1)  W=72(n=2, accepts 1)  NW=79(n=2, accepts 1)
+      tile 74   4,10             N=81(n=2, accepts 1)  NE=82(n=2, accepts 1)  E=75(n=2, accepts 1)  SE=68(n=2, accepts 1)  S=67(n=2, accepts 1)  SW=66(n=2, accepts 1)  W=73(n=2, accepts 1)  NW=80(n=2, accepts 1)
+      tile 75   5,10             N=82(n=2, accepts 1)  NE=83(n=2, accepts 1)  E=76(n=2, accepts 1)  SE=69(n=2, accepts 1)  S=68(n=2, accepts 1)  SW=67(n=2, accepts 1)  W=74(n=2, accepts 1)  NW=81(n=2, accepts 1)
+      tile 76   6,10             N=83(n=2, accepts 1)  S=69(n=2, accepts 1)  SW=68(n=2, accepts 1)  W=75(n=2, accepts 1)  NW=82(n=2, accepts 1)
+      tile 77   0,11             E=78(n=2, accepts 1)  SE=71(n=2, accepts 1)  S=70(n=2, accepts 1)
+      tile 78   1,11             E=79(n=2, accepts 1)  SE=72(n=2, accepts 1)  S=71(n=2, accepts 1)  SW=70(n=2, accepts 1)  W=77(n=2, accepts 1)
+      tile 79   2,11             E=80(n=2, accepts 1)  SE=73(n=2, accepts 1)  S=72(n=2, accepts 1)  SW=71(n=2, accepts 1)  W=78(n=2, accepts 1)
+      tile 80   3,11             E=81(n=2, accepts 1)  SE=74(n=2, accepts 1)  S=73(n=2, accepts 1)  SW=72(n=2, accepts 1)  W=79(n=2, accepts 1)
+      tile 81   4,11             E=82(n=2, accepts 1)  SE=75(n=2, accepts 1)  S=74(n=2, accepts 1)  SW=73(n=2, accepts 1)  W=80(n=2, accepts 1)
+      tile 82   5,11             SE=76(n=2, accepts 1)  S=75(n=2, accepts 1)  SW=74(n=2, accepts 1)  W=81(n=2, accepts 1)
+      tile 83   6,11             N=13(n=2, accepts 1)  S=76(n=2, accepts 1)  SW=75(n=2, accepts 1)  NW=12(n=2, accepts 1)
+
+    layout from the walk
+
+    sheet layout  7 x 12, 83 of 83 tiles placed
+      0,11           1,11           2,11           3,11           4,11           5,11           .              
+      0,10           1,10           2,10           3,10           4,10           5,10           6,10           
+      0,9            1,9            2,9            3,9            4,9            5,9            6,9            
+      0,8            1,8            2,8            3,8            4,8            5,8            6,8            
+      0,7            1,7            2,7            3,7            4,7            5,7            6,7            
+      0,6            1,6            2,6            3,6            4,6            5,6            6,6            
+      0,5            1,5            2,5            3,5            4,5            5,5            6,5            
+      0,4            1,4            2,4            3,4            4,4            5,4            6,4            
+      0,3            1,3            2,3            3,3            4,3            5,3            6,3            
+      0,2            1,2            2,2            3,2            4,2            5,2            6,2            
+      0,1            1,1            2,1            3,1            4,1            5,1            6,1            
+      0,0            1,0            2,0            3,0            4,0            5,0            6,11           
+    83 placed of 83, 2 conflicts   (partial)
+
+    1 set after cutting where the art does not meet:  7x12/83 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 84 frames read, 83 placed by the walk]
+      tile 0     0 1 0 0   0x0000000000000100
+      tile 1     1 1 0 0   0x0100000000000100
+      tile 2     1 1 0 0   0x0100000000000100
+      tile 3     1 1 0 0   0x0100000000000100
+      tile 4     1 1 0 0   0x0100000000000100
+      tile 5     1 1 0 0   0x0100000000000100
+      tile 7     0 1 0 1   0x0000000001000100
+      tile 8     1 1 1 1   0x0100010001000100
+      tile 9     1 1 1 1   0x0100010001000100
+      tile 10    1 1 1 1   0x0100010001000100
+      tile 11    1 1 1 1   0x0100010001000100
+      tile 12    1 1 1 1   0x0100010001000100
+      tile 13    1 0 1 0   0x0100010000000000
+      tile 14    0 1 0 1   0x0000000001000100
+      tile 15    1 1 1 1   0x0100010001000100
+      tile 16    1 1 1 1   0x0100010001000100
+      tile 17    1 1 1 1   0x0100010001000100
+      tile 18    1 1 1 1   0x0100010001000100
+      tile 19    1 1 1 1   0x0100010001000100
+      tile 20    1 0 1 0   0x0100010000000000
+      tile 21    0 1 0 1   0x0000000001000100
+      tile 22    1 1 1 1   0x0100010001000100
+      tile 23    1 1 1 1   0x0100010001000100
+      tile 24    1 1 1 1   0x0100010001000100
+      tile 25    1 1 1 1   0x0100010001000100
+      tile 26    1 1 1 1   0x0100010001000100
+      tile 27    1 0 1 0   0x0100010000000000
+      tile 28    0 1 0 1   0x0000000001000100
+      tile 29    1 1 1 1   0x0100010001000100
+      tile 30    1 1 1 1   0x0100010001000100
+      tile 31    1 1 1 1   0x0100010001000100
+      tile 32    1 1 1 1   0x0100010001000100
+      tile 33    1 1 1 1   0x0100010001000100
+      tile 34    1 0 1 0   0x0100010000000000
+      tile 35    0 1 0 1   0x0000000001000100
+      tile 36    1 1 1 1   0x0100010001000100
+      tile 37    1 1 1 1   0x0100010001000100
+      tile 38    1 1 1 1   0x0100010001000100
+      tile 39    1 1 1 1   0x0100010001000100
+      tile 40    1 1 1 1   0x0100010001000100
+      tile 41    1 0 1 0   0x0100010000000000
+      tile 42    0 1 0 1   0x0000000001000100
+      tile 43    1 1 1 1   0x0100010001000100
+      tile 44    1 1 1 1   0x0100010001000100
+      tile 45    1 1 1 1   0x0100010001000100
+      tile 46    1 1 1 1   0x0100010001000100
+      tile 47    1 1 1 1   0x0100010001000100
+      tile 48    1 0 1 0   0x0100010000000000
+      tile 49    0 1 0 1   0x0000000001000100
+      tile 50    1 1 1 1   0x0100010001000100
+      tile 51    1 1 1 1   0x0100010001000100
+      tile 52    1 1 1 1   0x0100010001000100
+      tile 53    1 1 1 1   0x0100010001000100
+      tile 54    1 1 1 1   0x0100010001000100
+      tile 55    1 0 1 0   0x0100010000000000
+      tile 56    0 1 0 1   0x0000000001000100
+      tile 57    1 1 1 1   0x0100010001000100
+      tile 58    1 1 1 1   0x0100010001000100
+      tile 59    1 1 1 1   0x0100010001000100
+      tile 60    1 1 1 1   0x0100010001000100
+      tile 61    1 1 1 1   0x0100010001000100
+      tile 62    1 0 1 0   0x0100010000000000
+      tile 63    0 1 0 1   0x0000000001000100
+      tile 64    1 1 1 1   0x0100010001000100
+      tile 65    1 1 1 1   0x0100010001000100
+      tile 66    1 1 1 1   0x0100010001000100
+      tile 67    1 1 1 1   0x0100010001000100
+      tile 68    1 1 1 1   0x0100010001000100
+      tile 69    1 0 1 0   0x0100010000000000
+      tile 70    0 1 0 1   0x0000000001000100
+      tile 71    1 1 1 1   0x0100010001000100
+      tile 72    1 1 1 1   0x0100010001000100
+      tile 73    1 1 1 1   0x0100010001000100
+      tile 74    1 1 1 1   0x0100010001000100
+      tile 75    1 1 1 1   0x0100010001000100
+      tile 76    1 0 1 0   0x0100010000000000
+      tile 77    0 0 0 1   0x0000000001000000
+      tile 78    0 0 1 1   0x0000010001000000
+      tile 79    0 0 1 1   0x0000010001000000
+      tile 80    0 0 1 1   0x0000010001000000
+      tile 81    0 0 1 1   0x0000010001000000
+      tile 82    0 0 1 1   0x0000010001000000
+      tile 83    1 0 0 0   0x0100000000000000
+
+
+--- sheet 53: china house2.dmi --- 810 observations, 270 pairs
+    ids: 0="0,0"  1="1,0"  2="2,0"  3="3,0"  4="4,0"  5="0,1"  6="1,1"  7="2,1"  8="3,1"  9="4,1"  10="0,2"  11="1,2"  12="2,2"  13="3,2"  14="4,2"  15="0,3"  16="1,3"  17="2,3"  18="3,3"  19="4,3"  
+
+  tile 0    "0,0"   33 obs   self 0.0%
+      N        3 :  5=3(100%)
+      NE       3 :  6=3(100%)
+      E        3 :  1=3(100%)
+
+  tile 1    "1,0"   39 obs   self 0.0%
+      N        3 :  6=3(100%)
+      NE       3 :  7=3(100%)
+      E        3 :  2=3(100%)
+      W        3 :  0=3(100%)
+      NW       3 :  5=3(100%)
+
+  tile 2    "2,0"   39 obs   self 0.0%
+      N        3 :  7=3(100%)
+      NE       3 :  8=3(100%)
+      E        3 :  3=3(100%)
+      W        3 :  1=3(100%)
+      NW       3 :  6=3(100%)
+
+  tile 3    "3,0"   39 obs   self 0.0%
+      N        3 :  8=3(100%)
+      NE       3 :  9=3(100%)
+      E        3 :  4=3(100%)
+      W        3 :  2=3(100%)
+      NW       3 :  7=3(100%)
+
+  tile 4    "4,0"   33 obs   self 0.0%
+      N        3 :  9=3(100%)
+      W        3 :  3=3(100%)
+      NW       3 :  8=3(100%)
+
+  tile 5    "0,1"   39 obs   self 0.0%
+      N        3 :  10=3(100%)
+      NE       3 :  11=3(100%)
+      E        3 :  6=3(100%)
+      SE       3 :  1=3(100%)
+      S        3 :  0=3(100%)
+
+  tile 6    "1,1"   48 obs   self 0.0%
+      N        3 :  11=3(100%)
+      NE       3 :  12=3(100%)
+      E        3 :  7=3(100%)
+      SE       3 :  2=3(100%)
+      S        3 :  1=3(100%)
+      SW       3 :  0=3(100%)
+      W        3 :  5=3(100%)
+      NW       3 :  10=3(100%)
+
+  tile 7    "2,1"   48 obs   self 0.0%
+      N        3 :  12=3(100%)
+      NE       3 :  13=3(100%)
+      E        3 :  8=3(100%)
+      SE       3 :  3=3(100%)
+      S        3 :  2=3(100%)
+      SW       3 :  1=3(100%)
+      W        3 :  6=3(100%)
+      NW       3 :  11=3(100%)
+
+  tile 8    "3,1"   48 obs   self 0.0%
+      N        3 :  13=3(100%)
+      NE       3 :  14=3(100%)
+      E        3 :  9=3(100%)
+      SE       3 :  4=3(100%)
+      S        3 :  3=3(100%)
+      SW       3 :  2=3(100%)
+      W        3 :  7=3(100%)
+      NW       3 :  12=3(100%)
+
+  tile 9    "4,1"   39 obs   self 0.0%
+      N        3 :  14=3(100%)
+      S        3 :  4=3(100%)
+      SW       3 :  3=3(100%)
+      W        3 :  8=3(100%)
+      NW       3 :  13=3(100%)
+
+  tile 10   "0,2"   39 obs   self 0.0%
+      N        3 :  15=3(100%)
+      NE       3 :  16=3(100%)
+      E        3 :  11=3(100%)
+      SE       3 :  6=3(100%)
+      S        3 :  5=3(100%)
+
+  tile 11   "1,2"   48 obs   self 0.0%
+      N        3 :  16=3(100%)
+      NE       3 :  17=3(100%)
+      E        3 :  12=3(100%)
+      SE       3 :  7=3(100%)
+      S        3 :  6=3(100%)
+      SW       3 :  5=3(100%)
+      W        3 :  10=3(100%)
+      NW       3 :  15=3(100%)
+
+  tile 12   "2,2"   48 obs   self 0.0%
+      N        3 :  17=3(100%)
+      NE       3 :  18=3(100%)
+      E        3 :  13=3(100%)
+      SE       3 :  8=3(100%)
+      S        3 :  7=3(100%)
+      SW       3 :  6=3(100%)
+      W        3 :  11=3(100%)
+      NW       3 :  16=3(100%)
+
+  tile 13   "3,2"   48 obs   self 0.0%
+      N        3 :  18=3(100%)
+      NE       3 :  19=3(100%)
+      E        3 :  14=3(100%)
+      SE       3 :  9=3(100%)
+      S        3 :  8=3(100%)
+      SW       3 :  7=3(100%)
+      W        3 :  12=3(100%)
+      NW       3 :  17=3(100%)
+
+  tile 14   "4,2"   39 obs   self 0.0%
+      N        3 :  19=3(100%)
+      S        3 :  9=3(100%)
+      SW       3 :  8=3(100%)
+      W        3 :  13=3(100%)
+      NW       3 :  18=3(100%)
+
+  tile 15   "0,3"   33 obs   self 0.0%
+      E        3 :  16=3(100%)
+      SE       3 :  11=3(100%)
+      S        3 :  10=3(100%)
+
+  tile 16   "1,3"   39 obs   self 0.0%
+      E        3 :  17=3(100%)
+      SE       3 :  12=3(100%)
+      S        3 :  11=3(100%)
+      SW       3 :  10=3(100%)
+      W        3 :  15=3(100%)
+
+  tile 17   "2,3"   39 obs   self 0.0%
+      E        3 :  18=3(100%)
+      SE       3 :  13=3(100%)
+      S        3 :  12=3(100%)
+      SW       3 :  11=3(100%)
+      W        3 :  16=3(100%)
+
+  tile 18   "3,3"   39 obs   self 0.0%
+      E        3 :  19=3(100%)
+      SE       3 :  14=3(100%)
+      S        3 :  13=3(100%)
+      SW       3 :  12=3(100%)
+      W        3 :  17=3(100%)
+
+  tile 19   "4,3"   33 obs   self 0.0%
+      S        3 :  14=3(100%)
+      SW       3 :  13=3(100%)
+      W        3 :  18=3(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    0,0              N=5(n=3, accepts 1)  NE=6(n=3, accepts 1)  E=1(n=3, accepts 1)
+      tile 1    1,0              N=6(n=3, accepts 1)  NE=7(n=3, accepts 1)  E=2(n=3, accepts 1)  W=0(n=3, accepts 1)  NW=5(n=3, accepts 1)
+      tile 2    2,0              N=7(n=3, accepts 1)  NE=8(n=3, accepts 1)  E=3(n=3, accepts 1)  W=1(n=3, accepts 1)  NW=6(n=3, accepts 1)
+      tile 3    3,0              N=8(n=3, accepts 1)  NE=9(n=3, accepts 1)  E=4(n=3, accepts 1)  W=2(n=3, accepts 1)  NW=7(n=3, accepts 1)
+      tile 4    4,0              N=9(n=3, accepts 1)  W=3(n=3, accepts 1)  NW=8(n=3, accepts 1)
+      tile 5    0,1              N=10(n=3, accepts 1)  NE=11(n=3, accepts 1)  E=6(n=3, accepts 1)  SE=1(n=3, accepts 1)  S=0(n=3, accepts 1)
+      tile 6    1,1              N=11(n=3, accepts 1)  NE=12(n=3, accepts 1)  E=7(n=3, accepts 1)  SE=2(n=3, accepts 1)  S=1(n=3, accepts 1)  SW=0(n=3, accepts 1)  W=5(n=3, accepts 1)  NW=10(n=3, accepts 1)
+      tile 7    2,1              N=12(n=3, accepts 1)  NE=13(n=3, accepts 1)  E=8(n=3, accepts 1)  SE=3(n=3, accepts 1)  S=2(n=3, accepts 1)  SW=1(n=3, accepts 1)  W=6(n=3, accepts 1)  NW=11(n=3, accepts 1)
+      tile 8    3,1              N=13(n=3, accepts 1)  NE=14(n=3, accepts 1)  E=9(n=3, accepts 1)  SE=4(n=3, accepts 1)  S=3(n=3, accepts 1)  SW=2(n=3, accepts 1)  W=7(n=3, accepts 1)  NW=12(n=3, accepts 1)
+      tile 9    4,1              N=14(n=3, accepts 1)  S=4(n=3, accepts 1)  SW=3(n=3, accepts 1)  W=8(n=3, accepts 1)  NW=13(n=3, accepts 1)
+      tile 10   0,2              N=15(n=3, accepts 1)  NE=16(n=3, accepts 1)  E=11(n=3, accepts 1)  SE=6(n=3, accepts 1)  S=5(n=3, accepts 1)
+      tile 11   1,2              N=16(n=3, accepts 1)  NE=17(n=3, accepts 1)  E=12(n=3, accepts 1)  SE=7(n=3, accepts 1)  S=6(n=3, accepts 1)  SW=5(n=3, accepts 1)  W=10(n=3, accepts 1)  NW=15(n=3, accepts 1)
+      tile 12   2,2              N=17(n=3, accepts 1)  NE=18(n=3, accepts 1)  E=13(n=3, accepts 1)  SE=8(n=3, accepts 1)  S=7(n=3, accepts 1)  SW=6(n=3, accepts 1)  W=11(n=3, accepts 1)  NW=16(n=3, accepts 1)
+      tile 13   3,2              N=18(n=3, accepts 1)  NE=19(n=3, accepts 1)  E=14(n=3, accepts 1)  SE=9(n=3, accepts 1)  S=8(n=3, accepts 1)  SW=7(n=3, accepts 1)  W=12(n=3, accepts 1)  NW=17(n=3, accepts 1)
+      tile 14   4,2              N=19(n=3, accepts 1)  S=9(n=3, accepts 1)  SW=8(n=3, accepts 1)  W=13(n=3, accepts 1)  NW=18(n=3, accepts 1)
+      tile 15   0,3              E=16(n=3, accepts 1)  SE=11(n=3, accepts 1)  S=10(n=3, accepts 1)
+      tile 16   1,3              E=17(n=3, accepts 1)  SE=12(n=3, accepts 1)  S=11(n=3, accepts 1)  SW=10(n=3, accepts 1)  W=15(n=3, accepts 1)
+      tile 17   2,3              E=18(n=3, accepts 1)  SE=13(n=3, accepts 1)  S=12(n=3, accepts 1)  SW=11(n=3, accepts 1)  W=16(n=3, accepts 1)
+      tile 18   3,3              E=19(n=3, accepts 1)  SE=14(n=3, accepts 1)  S=13(n=3, accepts 1)  SW=12(n=3, accepts 1)  W=17(n=3, accepts 1)
+      tile 19   4,3              S=14(n=3, accepts 1)  SW=13(n=3, accepts 1)  W=18(n=3, accepts 1)
+
+    layout from the walk
+
+    sheet layout  5 x 4, 20 of 20 tiles placed
+      0,3            1,3            2,3            3,3            4,3            
+      0,2            1,2            2,2            3,2            4,2            
+      0,1            1,1            2,1            3,1            4,1            
+      0,0            1,0            2,0            3,0            4,0            
+    20 placed of 20, 0 conflicts
+
+    1 set after cutting where the art does not meet:  5x4/20 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 20 frames read, 20 placed by the walk]
+      tile 0     0 1 0 0   0x0000000000000100
+      tile 1     1 1 0 0   0x0100000000000100
+      tile 2     1 1 0 0   0x0100000000000100
+      tile 3     1 1 0 0   0x0100000000000100
+      tile 4     1 0 0 0   0x0100000000000000
+      tile 5     0 1 0 1   0x0000000001000100
+      tile 6     1 1 1 1   0x0100010001000100
+      tile 7     1 1 1 1   0x0100010001000100
+      tile 8     1 1 1 1   0x0100010001000100
+      tile 9     1 0 1 0   0x0100010000000000
+      tile 10    0 1 0 1   0x0000000001000100
+      tile 11    1 1 1 1   0x0100010001000100
+      tile 12    1 1 1 1   0x0100010001000100
+      tile 13    1 1 1 1   0x0100010001000100
+      tile 14    1 0 1 0   0x0100010000000000
+      tile 15    0 0 0 1   0x0000000001000000
+      tile 16    0 0 1 1   0x0000010001000000
+      tile 17    0 0 1 1   0x0000010001000000
+      tile 18    0 0 1 1   0x0000010001000000
+      tile 19    0 0 1 0   0x0000010000000000
+
+
+--- sheet 78: china house3.dmi --- 540 observations, 270 pairs
+    ids: 0="0,0"  1="1,0"  2="2,0"  3="3,0"  4="4,0"  5="0,1"  6="1,1"  7="2,1"  8="3,1"  9="4,1"  10="0,2"  11="1,2"  12="2,2"  13="3,2"  14="4,2"  15="0,3"  16="1,3"  17="2,3"  18="3,3"  19="4,3"  
+
+  tile 0    "0,0"   22 obs   self 0.0%
+      N        2 :  5=2(100%)
+      NE       2 :  6=2(100%)
+      E        2 :  1=2(100%)
+
+  tile 1    "1,0"   26 obs   self 0.0%
+      N        2 :  6=2(100%)
+      NE       2 :  7=2(100%)
+      E        2 :  2=2(100%)
+      W        2 :  0=2(100%)
+      NW       2 :  5=2(100%)
+
+  tile 2    "2,0"   26 obs   self 0.0%
+      N        2 :  7=2(100%)
+      NE       2 :  8=2(100%)
+      E        2 :  3=2(100%)
+      W        2 :  1=2(100%)
+      NW       2 :  6=2(100%)
+
+  tile 3    "3,0"   26 obs   self 0.0%
+      N        2 :  8=2(100%)
+      NE       2 :  9=2(100%)
+      E        2 :  4=2(100%)
+      W        2 :  2=2(100%)
+      NW       2 :  7=2(100%)
+
+  tile 4    "4,0"   22 obs   self 0.0%
+      N        2 :  9=2(100%)
+      W        2 :  3=2(100%)
+      NW       2 :  8=2(100%)
+
+  tile 5    "0,1"   26 obs   self 0.0%
+      N        2 :  10=2(100%)
+      NE       2 :  11=2(100%)
+      E        2 :  6=2(100%)
+      SE       2 :  1=2(100%)
+      S        2 :  0=2(100%)
+
+  tile 6    "1,1"   32 obs   self 0.0%
+      N        2 :  11=2(100%)
+      NE       2 :  12=2(100%)
+      E        2 :  7=2(100%)
+      SE       2 :  2=2(100%)
+      S        2 :  1=2(100%)
+      SW       2 :  0=2(100%)
+      W        2 :  5=2(100%)
+      NW       2 :  10=2(100%)
+
+  tile 7    "2,1"   32 obs   self 0.0%
+      N        2 :  12=2(100%)
+      NE       2 :  13=2(100%)
+      E        2 :  8=2(100%)
+      SE       2 :  3=2(100%)
+      S        2 :  2=2(100%)
+      SW       2 :  1=2(100%)
+      W        2 :  6=2(100%)
+      NW       2 :  11=2(100%)
+
+  tile 8    "3,1"   32 obs   self 0.0%
+      N        2 :  13=2(100%)
+      NE       2 :  14=2(100%)
+      E        2 :  9=2(100%)
+      SE       2 :  4=2(100%)
+      S        2 :  3=2(100%)
+      SW       2 :  2=2(100%)
+      W        2 :  7=2(100%)
+      NW       2 :  12=2(100%)
+
+  tile 9    "4,1"   26 obs   self 0.0%
+      N        2 :  14=2(100%)
+      S        2 :  4=2(100%)
+      SW       2 :  3=2(100%)
+      W        2 :  8=2(100%)
+      NW       2 :  13=2(100%)
+
+  tile 10   "0,2"   26 obs   self 0.0%
+      N        2 :  15=2(100%)
+      NE       2 :  16=2(100%)
+      E        2 :  11=2(100%)
+      SE       2 :  6=2(100%)
+      S        2 :  5=2(100%)
+
+  tile 11   "1,2"   32 obs   self 0.0%
+      N        2 :  16=2(100%)
+      NE       2 :  17=2(100%)
+      E        2 :  12=2(100%)
+      SE       2 :  7=2(100%)
+      S        2 :  6=2(100%)
+      SW       2 :  5=2(100%)
+      W        2 :  10=2(100%)
+      NW       2 :  15=2(100%)
+
+  tile 12   "2,2"   32 obs   self 0.0%
+      N        2 :  17=2(100%)
+      NE       2 :  18=2(100%)
+      E        2 :  13=2(100%)
+      SE       2 :  8=2(100%)
+      S        2 :  7=2(100%)
+      SW       2 :  6=2(100%)
+      W        2 :  11=2(100%)
+      NW       2 :  16=2(100%)
+
+  tile 13   "3,2"   32 obs   self 0.0%
+      N        2 :  18=2(100%)
+      NE       2 :  19=2(100%)
+      E        2 :  14=2(100%)
+      SE       2 :  9=2(100%)
+      S        2 :  8=2(100%)
+      SW       2 :  7=2(100%)
+      W        2 :  12=2(100%)
+      NW       2 :  17=2(100%)
+
+  tile 14   "4,2"   26 obs   self 0.0%
+      N        2 :  19=2(100%)
+      S        2 :  9=2(100%)
+      SW       2 :  8=2(100%)
+      W        2 :  13=2(100%)
+      NW       2 :  18=2(100%)
+
+  tile 15   "0,3"   22 obs   self 0.0%
+      E        2 :  16=2(100%)
+      SE       2 :  11=2(100%)
+      S        2 :  10=2(100%)
+
+  tile 16   "1,3"   26 obs   self 0.0%
+      E        2 :  17=2(100%)
+      SE       2 :  12=2(100%)
+      S        2 :  11=2(100%)
+      SW       2 :  10=2(100%)
+      W        2 :  15=2(100%)
+
+  tile 17   "2,3"   26 obs   self 0.0%
+      E        2 :  18=2(100%)
+      SE       2 :  13=2(100%)
+      S        2 :  12=2(100%)
+      SW       2 :  11=2(100%)
+      W        2 :  16=2(100%)
+
+  tile 18   "3,3"   26 obs   self 0.0%
+      E        2 :  19=2(100%)
+      SE       2 :  14=2(100%)
+      S        2 :  13=2(100%)
+      SW       2 :  12=2(100%)
+      W        2 :  17=2(100%)
+
+  tile 19   "4,3"   22 obs   self 0.0%
+      S        2 :  14=2(100%)
+      SW       2 :  13=2(100%)
+      W        2 :  18=2(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    0,0              N=5(n=2, accepts 1)  NE=6(n=2, accepts 1)  E=1(n=2, accepts 1)
+      tile 1    1,0              N=6(n=2, accepts 1)  NE=7(n=2, accepts 1)  E=2(n=2, accepts 1)  W=0(n=2, accepts 1)  NW=5(n=2, accepts 1)
+      tile 2    2,0              N=7(n=2, accepts 1)  NE=8(n=2, accepts 1)  E=3(n=2, accepts 1)  W=1(n=2, accepts 1)  NW=6(n=2, accepts 1)
+      tile 3    3,0              N=8(n=2, accepts 1)  NE=9(n=2, accepts 1)  E=4(n=2, accepts 1)  W=2(n=2, accepts 1)  NW=7(n=2, accepts 1)
+      tile 4    4,0              N=9(n=2, accepts 1)  W=3(n=2, accepts 1)  NW=8(n=2, accepts 1)
+      tile 5    0,1              N=10(n=2, accepts 1)  NE=11(n=2, accepts 1)  E=6(n=2, accepts 1)  SE=1(n=2, accepts 1)  S=0(n=2, accepts 1)
+      tile 6    1,1              N=11(n=2, accepts 1)  NE=12(n=2, accepts 1)  E=7(n=2, accepts 1)  SE=2(n=2, accepts 1)  S=1(n=2, accepts 1)  SW=0(n=2, accepts 1)  W=5(n=2, accepts 1)  NW=10(n=2, accepts 1)
+      tile 7    2,1              N=12(n=2, accepts 1)  NE=13(n=2, accepts 1)  E=8(n=2, accepts 1)  SE=3(n=2, accepts 1)  S=2(n=2, accepts 1)  SW=1(n=2, accepts 1)  W=6(n=2, accepts 1)  NW=11(n=2, accepts 1)
+      tile 8    3,1              N=13(n=2, accepts 1)  NE=14(n=2, accepts 1)  E=9(n=2, accepts 1)  SE=4(n=2, accepts 1)  S=3(n=2, accepts 1)  SW=2(n=2, accepts 1)  W=7(n=2, accepts 1)  NW=12(n=2, accepts 1)
+      tile 9    4,1              N=14(n=2, accepts 1)  S=4(n=2, accepts 1)  SW=3(n=2, accepts 1)  W=8(n=2, accepts 1)  NW=13(n=2, accepts 1)
+      tile 10   0,2              N=15(n=2, accepts 1)  NE=16(n=2, accepts 1)  E=11(n=2, accepts 1)  SE=6(n=2, accepts 1)  S=5(n=2, accepts 1)
+      tile 11   1,2              N=16(n=2, accepts 1)  NE=17(n=2, accepts 1)  E=12(n=2, accepts 1)  SE=7(n=2, accepts 1)  S=6(n=2, accepts 1)  SW=5(n=2, accepts 1)  W=10(n=2, accepts 1)  NW=15(n=2, accepts 1)
+      tile 12   2,2              N=17(n=2, accepts 1)  NE=18(n=2, accepts 1)  E=13(n=2, accepts 1)  SE=8(n=2, accepts 1)  S=7(n=2, accepts 1)  SW=6(n=2, accepts 1)  W=11(n=2, accepts 1)  NW=16(n=2, accepts 1)
+      tile 13   3,2              N=18(n=2, accepts 1)  NE=19(n=2, accepts 1)  E=14(n=2, accepts 1)  SE=9(n=2, accepts 1)  S=8(n=2, accepts 1)  SW=7(n=2, accepts 1)  W=12(n=2, accepts 1)  NW=17(n=2, accepts 1)
+      tile 14   4,2              N=19(n=2, accepts 1)  S=9(n=2, accepts 1)  SW=8(n=2, accepts 1)  W=13(n=2, accepts 1)  NW=18(n=2, accepts 1)
+      tile 15   0,3              E=16(n=2, accepts 1)  SE=11(n=2, accepts 1)  S=10(n=2, accepts 1)
+      tile 16   1,3              E=17(n=2, accepts 1)  SE=12(n=2, accepts 1)  S=11(n=2, accepts 1)  SW=10(n=2, accepts 1)  W=15(n=2, accepts 1)
+      tile 17   2,3              E=18(n=2, accepts 1)  SE=13(n=2, accepts 1)  S=12(n=2, accepts 1)  SW=11(n=2, accepts 1)  W=16(n=2, accepts 1)
+      tile 18   3,3              E=19(n=2, accepts 1)  SE=14(n=2, accepts 1)  S=13(n=2, accepts 1)  SW=12(n=2, accepts 1)  W=17(n=2, accepts 1)
+      tile 19   4,3              S=14(n=2, accepts 1)  SW=13(n=2, accepts 1)  W=18(n=2, accepts 1)
+
+    layout from the walk
+
+    sheet layout  5 x 4, 20 of 20 tiles placed
+      0,3            1,3            2,3            3,3            4,3            
+      0,2            1,2            2,2            3,2            4,2            
+      0,1            1,1            2,1            3,1            4,1            
+      0,0            1,0            2,0            3,0            4,0            
+    20 placed of 20, 0 conflicts
+
+    1 set after cutting where the art does not meet:  5x4/20 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 20 frames read, 20 placed by the walk]
+      tile 0     0 1 0 0   0x0000000000000100
+      tile 1     1 1 0 0   0x0100000000000100
+      tile 2     1 1 0 0   0x0100000000000100
+      tile 3     1 1 0 0   0x0100000000000100
+      tile 4     1 0 0 0   0x0100000000000000
+      tile 5     0 1 0 1   0x0000000001000100
+      tile 6     1 1 1 1   0x0100010001000100
+      tile 7     1 1 1 1   0x0100010001000100
+      tile 8     1 1 1 1   0x0100010001000100
+      tile 9     1 0 1 0   0x0100010000000000
+      tile 10    0 1 0 1   0x0000000001000100
+      tile 11    1 1 1 1   0x0100010001000100
+      tile 12    1 1 1 1   0x0100010001000100
+      tile 13    1 1 1 1   0x0100010001000100
+      tile 14    1 0 1 0   0x0100010000000000
+      tile 15    0 0 0 1   0x0000000001000000
+      tile 16    0 0 1 1   0x0000010001000000
+      tile 17    0 0 1 1   0x0000010001000000
+      tile 18    0 0 1 1   0x0000010001000000
+      tile 19    0 0 1 0   0x0000010000000000
+
+
+--- sheet 80: lightgreengrass.dmi --- 1929 observations, 36 pairs
+    ids: 35="36"  39="40"  
+
+  tile 35   "36"   1847 obs   self 65.1%
+      N      158 :  35=156(99%)  39=2(1%)
+      NE     134 :  35=133(99%)  39=1(1%)
+      E      177 :  35=176(99%)  39=1(1%)
+      SE     136 :  35=136(100%)
+      S      156 :  35=156(100%)
+      SW     134 :  35=133(99%)  39=1(1%)
+      W      178 :  35=176(99%)  39=2(1%)
+      NW     139 :  35=136(98%)  39=3(2%)
+
+  tile 39   "40"   82 obs   self 0.0%
+      NE       1 :  35=1(100%)
+      E        2 :  35=2(100%)
+      SE       3 :  35=3(100%)
+      S        2 :  35=2(100%)
+      SW       1 :  35=1(100%)
+      W        1 :  35=1(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 35   36               N=39(n=2, accepts 1)  NE=39(n=1, accepts 1)  E=39(n=1, accepts 1)  SW=39(n=1, accepts 1)  W=39(n=2, accepts 1)  NW=39(n=3, accepts 1)
+      tile 39   40               NE=35(n=1, accepts 1)  E=35(n=2, accepts 1)  SE=35(n=3, accepts 1)  S=35(n=2, accepts 1)  SW=35(n=1, accepts 1)  W=35(n=1, accepts 1)
+
+    layout from the walk
+
+    sheet layout  2 x 1, 2 of 2 tiles placed
+      36             40             
+    2 placed of 2, 4 conflicts   (partial)
+
+    1 set after cutting where the art does not meet:  2x1/2 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 40 frames read, 2 placed by the walk]
+      tile 35    0 1 0 0   0x0000000000000100
+      tile 39    1 0 0 0   0x0100000000000000

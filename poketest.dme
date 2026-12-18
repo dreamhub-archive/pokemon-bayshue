@@ -1,0 +1,85 @@
+// DM Environment file for poketest.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "battle"
+#define FILE_DIR "fonts"
+#define FILE_DIR "icons"
+#define FILE_DIR "iconsb"
+#define FILE_DIR "Music"
+#define FILE_DIR "Music/Intros"
+#define FILE_DIR "Music/Sound Effects"
+#define FILE_DIR "Music/Sound Effects/BGS"
+#define FILE_DIR "Music/Sound Effects/SE"
+#define FILE_DIR "New Folder"
+#define FILE_DIR "people"
+#define FILE_DIR "picons"
+#define FILE_DIR "pokemenu"
+#define FILE_DIR "shinyicons"
+#define FILE_DIR "shinyiconsb"
+#define FILE_DIR "statmenu"
+#define FILE_DIR "turfs"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Admin.dm"
+#include "areas.dm"
+#include "Audio.dm"
+#include "backpack.dm"
+#include "Banner.dm"
+#include "battlehandler.dm"
+#include "bhandlerdraw.dm"
+#include "breeding.dm"
+#include "Client Side.dm"
+#include "common procs.dm"
+#include "computer.dm"
+#include "Help.dm"
+#include "House Buying.dm"
+#include "Item Grouping.dm"
+#include "items.dm"
+#include "Logging System.dm"
+#include "Movement.dm"
+#include "moves.dm"
+#include "New Turfs.dm"
+#include "npcs.dm"
+#include "PC.dm"
+#include "player.dm"
+#include "pokedex.dm"
+#include "pokemon.dm"
+#include "pokemonmenu.dm"
+#include "pokemonprocs.dm"
+#include "pokestats.dm"
+#include "poketest.dm"
+#include "pvp.dm"
+#include "quest.dm"
+#include "Shop.dm"
+#include "stathandler.dm"
+#include "testdraw.dm"
+#include "Text.dm"
+#include "Tiles.dm"
+#include "tmcompat.dm"
+#include "turfs.dm"
+#include "Var.dm"
+#include "Bambotta City.dmp"
+#include "Battle Field.dmp"
+#include "EverLakeCity.dmp"
+#include "New Map.dmp"
+#include "PineFallCity.dmp"
+#include "Rooms.dmp"
+#include "Route1.dmp"
+#include "Route22.dmp"
+#include "snowtown.dmp"
+#include "Title Screen.dmp"
+#include "Zanryu Island.dmp"
+#include "ZB1.dmp"
+#include "ZB2.dmp"
+#include "ZB3.dmp"
+// END_INCLUDE
+

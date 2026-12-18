@@ -1,0 +1,93 @@
+"a" = (/turf/movingwater/water2,/area)
+"b" = (/turf/Sand2/Sand26,/area)
+"c" = (/turf/Sand2/Sand27,/area)
+"d" = (/turf/Sand2/Sand27,/turf/islandhut/islandhut0_2,/area)
+"e" = (/turf/Sand2/Sand27,/turf/islandhut/islandhut1_2,/area)
+"f" = (/turf/Sand2/Sand27,/turf/islandhut/islandhut2_2,/area)
+"g" = (/turf/Sand2/Sand28,/area)
+"h" = (/turf/Sand2/Sand24,/area)
+"i" = (/turf/Sand2/Sand29,/area)
+"j" = (/turf/Sand2/Sand29,/turf/islandhut/islandhut0_1,/area)
+"k" = (/turf/islandhut/islandhut1_1,/area)
+"l" = (/turf/Sand2/Sand29,/turf/islandhut/islandhut2_1,/area)
+"m" = (/turf/Sand2/Sand25,/area)
+"n" = (/turf/Sand2/Sand29,/turf/islandhut/islandhut0_0,/area)
+"o" = (/turf/islandhut/islandhut1_0,/area)
+"p" = (/turf/Sand2/Sand29,/turf/islandhut/islandhut2_0,/area)
+"q" = (/mob/nurse{name = "Dummy"},/turf/Sand2/Sand29,/area)
+"r" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse0_3,/area)
+"s" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse1_3,/area)
+"t" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse2_3,/area)
+"u" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse3_3,/area)
+"v" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse4_3,/area)
+"w" = (/turf/islandhouse1/islandhouse0_2,/area)
+"x" = (/turf/islandhouse1/islandhouse1_2,/area)
+"y" = (/turf/islandhouse1/islandhouse2_2,/area)
+"z" = (/turf/islandhouse1/islandhouse3_2,/area)
+"A" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse4_2,/area)
+"B" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse0_1,/area)
+"C" = (/turf/islandhouse1/islandhouse1_1,/area)
+"D" = (/turf/islandhouse1/islandhouse2_1,/area)
+"E" = (/turf/islandhouse1/islandhouse3_1,/area)
+"F" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse4_1,/area)
+"G" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse0_0,/area)
+"H" = (/turf/islandhouse1/islandhouse1_0,/area)
+"I" = (/turf/islandhouse1/islandhouse2_0,/area)
+"J" = (/turf/islandhouse1/islandhouse3_0,/area)
+"K" = (/turf/Sand2/Sand29,/turf/islandhouse1/islandhouse4_0,/area)
+"L" = (/turf/Sand2/Sand21,/area)
+"M" = (/turf/Sand2/Sand22,/area)
+"N" = (/turf/Sand2/Sand23,/area)
+
+(1,1,1) = {"
+aabccccccdefcccccccccccgaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiijkliiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiinopiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiiiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiiiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiiiiiqiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiiiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahirstuviiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiwxyzAiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiBCDEFiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiGHIJKiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiiiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiiiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aahiiiiiiiiiiiiiiiiiiiimaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaLMMMMMMMMMMMMMMMMMMMMNaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}

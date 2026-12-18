@@ -1,0 +1,170 @@
+"aa" = (/turf/snow/snowcliffside2,/area)
+"ab" = (/turf/snow/snowgrass,/area)
+"ac" = (/turf/snow/snowgrass,/turf/snow/snowtreetop,/area)
+"ad" = (/turf/snow/snowcliffside1,/area)
+"ae" = (/turf/snow/snowgrass,/turf/snowgym/snowgym0_4,/area)
+"af" = (/turf/snow/snowgrass,/turf/snowgym/snowgym1_4,/area)
+"ag" = (/turf/snow/snowgrass,/turf/snowgym/snowgym2_4,/area)
+"ah" = (/turf/snow/snowgrass,/turf/snowgym/snowgym3_4,/area)
+"ai" = (/turf/snow/snowgrass,/turf/snowgym/snowgym4_4,/area)
+"aj" = (/turf/snow/snowgrass,/turf/snowgym/snowgym5_4,/area)
+"ak" = (/turf/snow/snowgrass,/turf/snowgym/snowgym6_4,/area)
+"al" = (/turf/snow/snowgrass,/turf/snow/snowposts3,/area)
+"am" = (/turf/snow/snowgrass,/area/dense)
+"an" = (/turf/snow/snowgrass,/turf/snow/snowtreebottom,/area)
+"ao" = (/turf/snowgym/snowgym0_3,/area)
+"ap" = (/turf/snowgym/snowgym1_3,/area)
+"aq" = (/turf/snowgym/snowgym2_3,/area)
+"ar" = (/turf/snowgym/snowgym3_3,/area)
+"as" = (/turf/snowgym/snowgym4_3,/area)
+"at" = (/turf/snowgym/snowgym5_3,/area)
+"au" = (/turf/snowgym/snowgym6_3,/area)
+"av" = (/turf/snow/snowgrass,/turf/snow/snowtreemiddle,/area)
+"aw" = (/turf/snow/snowgrass,/turf/snow/snowflower,/area)
+"ax" = (/turf/snowgym/snowgym0_2,/area)
+"ay" = (/turf/snowgym/snowgym1_2,/area)
+"az" = (/turf/snowgym/snowgym2_2,/area)
+"aA" = (/turf/snowgym/snowgym3_2,/area)
+"aB" = (/turf/snowgym/snowgym4_2,/area)
+"aC" = (/turf/snowgym/snowgym5_2,/area)
+"aD" = (/turf/snowgym/snowgym6_2,/area)
+"aE" = (/turf/snow/snowgrass,/turf/snow/snowtreetop,/turf/snow/snowtreemiddle,/area)
+"aF" = (/turf/snowgym/snowgym0_1,/area)
+"aG" = (/turf/snowgym/snowgym1_1,/area)
+"aH" = (/turf/snowgym/snowgym2_1,/area)
+"aI" = (/turf/snowgym/snowgym3_1,/area)
+"aJ" = (/turf/snowgym/snowgym4_1,/area)
+"aK" = (/turf/snowgym/snowgym5_1,/area)
+"aL" = (/turf/snowgym/snowgym6_1,/area)
+"aM" = (/turf/snow/snowgrass,/turf/snowgym/snowgym0_0,/turf/snow/snowtreetop,/area)
+"aN" = (/turf/snow/snowgrass,/turf/snowgym/snowgym1_0,/turf/snow/snowtreetop,/area)
+"aO" = (/turf/snow/snowgrass,/turf/snowgym/snowgym2_0,/area)
+"aP" = (/turf/snowgym/snowgym3_0,/area)
+"aQ" = (/turf/snow/snowgrass,/turf/snowgym/snowgym4_0,/area)
+"aR" = (/turf/snow/snowgrass,/turf/snowgym/snowgym5_0,/turf/snow/snowtreetop,/area/dense)
+"aS" = (/turf/snow/snowgrass,/turf/snowgym/snowgym6_0,/turf/snow/snowtreetop,/area/dense)
+"aT" = (/turf/snow/snowcliffcorner2,/area)
+"aU" = (/turf/snow/snowclifffront,/area)
+"aV" = (/turf/snow/snowclifffront,/turf/snowcenter/snowcenter0_4,/area)
+"aW" = (/turf/snow/snowclifffront,/turf/snowcenter/snowcenter1_4,/area)
+"aX" = (/turf/snow/snowclifffront,/turf/snowcenter/snowcenter2_4,/area)
+"aY" = (/turf/snow/snowclifffront,/turf/snowcenter/snowcenter3_4,/area)
+"aZ" = (/turf/snow/snowclifffront,/turf/snowcenter/snowcenter4_4,/area)
+"ba" = (/turf/snow/snowclifffront,/turf/snow/snowtreetop,/area)
+"bb" = (/turf/snow/snowcliffcorner1,/turf/snow/snowtreetop,/area)
+"bc" = (/turf/snow/snowsign,/area)
+"bd" = (/turf/snow/snowcliffcorner2,/turf/snow/snowtreetop,/area/dense)
+"be" = (/turf/snow/snowcliffcorner1,/area)
+"bf" = (/turf/snowcenter/snowcenter0_3,/area)
+"bg" = (/turf/snowcenter/snowcenter1_3,/area)
+"bh" = (/turf/snowcenter/snowcenter2_3,/area)
+"bi" = (/turf/snowcenter/snowcenter3_3,/area)
+"bj" = (/turf/snowcenter/snowcenter4_3,/area)
+"bk" = (/turf/snow/snowgrass,/turf/snowshop/snowshop0_3,/area)
+"bl" = (/turf/snow/snowgrass,/turf/snowshop/snowshop1_3,/area)
+"bm" = (/turf/snow/snowgrass,/turf/snowshop/snowshop2_3,/area)
+"bn" = (/turf/snow/snowgrass,/turf/snowshop/snowshop3_3,/area)
+"bo" = (/turf/snowcenter/snowcenter0_2,/area)
+"bp" = (/turf/snowcenter/snowcenter1_2,/area)
+"bq" = (/turf/snowcenter/snowcenter2_2,/area)
+"br" = (/turf/snowcenter/snowcenter3_2,/area)
+"bs" = (/turf/snowcenter/snowcenter4_2,/area)
+"bt" = (/turf/snow/snowclifffront,/turf/snow/snowtreetop,/area/dense)
+"bu" = (/turf/snow/stairs,/area)
+"bv" = (/turf/snow/stairs2,/area)
+"bw" = (/turf/snowshop/snowshop0_2,/area)
+"bx" = (/turf/snowshop/snowshop1_2,/area)
+"by" = (/turf/snowshop/snowshop2_2,/area)
+"bz" = (/turf/snowshop/snowshop3_2,/area)
+"bA" = (/turf/snow/snowgrass,/turf/snow/snowposts2,/area)
+"bB" = (/turf/snowcenter/snowcenter0_1,/area)
+"bC" = (/turf/snowcenter/snowcenter1_1,/area)
+"bD" = (/turf/snowcenter/snowcenter2_1,/area)
+"bE" = (/turf/snowcenter/snowcenter3_1,/area)
+"bF" = (/turf/snowcenter/snowcenter4_1,/area)
+"bG" = (/turf/snowshop/snowshop0_1,/area)
+"bH" = (/turf/snowshop/snowshop1_1,/area)
+"bI" = (/turf/snowshop/snowshop2_1,/area)
+"bJ" = (/turf/snowshop/snowshop3_1,/area)
+"bK" = (/turf/snowcenter/snowcenter0_0,/area)
+"bL" = (/turf/snowcenter/snowcenter1_0,/area)
+"bM" = (/turf/snowcenter/snowcenter2_0,/area/Teleporting/warp{name = "snowcenterenter"; GX = 91; GY = 90; GZ = 13})
+"bN" = (/turf/snowcenter/snowcenter3_0,/area)
+"bO" = (/turf/snowcenter/snowcenter4_0,/area)
+"bP" = (/turf/snow/snowgrass,/turf/snowshop/snowshop0_0,/area)
+"bQ" = (/turf/snowshop/snowshop1_0,/area)
+"bR" = (/turf/snowshop/snowshop2_0,/area/Teleporting/warp{name = "snowshopenter"; GX = 73; GY = 90; GZ = 13})
+"bS" = (/turf/snow/snowgrass,/turf/snowshop/snowshop3_0,/area)
+"bT" = (/turf/snow/snowposts,/area)
+"bU" = (/turf/snow/snowposts,/turf/snow/snowtreetop,/area)
+"bV" = (/turf/snow/snowgrass,/turf/snow/snowflower,/turf/snow/snowtreetop,/area)
+"bW" = (/turf/snow/snowgrass,/turf/snowhouse/snowhouse0_3,/area)
+"bX" = (/turf/snow/snowgrass,/turf/snowhouse/snowhouse1_3,/area)
+"bY" = (/turf/snow/snowgrass,/turf/snowhouse/snowhouse2_3,/area)
+"bZ" = (/turf/snow/snowgrass,/turf/snowhouse/snowhouse3_3,/area)
+"ca" = (/turf/snow/snowgrass,/turf/snowhouse/snowhouse4_3,/area)
+"cb" = (/turf/snowhouse/snowhouse0_2,/area)
+"cc" = (/turf/snowhouse/snowhouse1_2,/area)
+"cd" = (/turf/snowhouse/snowhouse2_2,/area)
+"ce" = (/turf/snowhouse/snowhouse3_2,/area)
+"cf" = (/turf/snowhouse/snowhouse4_2,/area)
+"cg" = (/turf/snow/snowgrass,/turf/snowhouse/snowhouse0_1,/area)
+"ch" = (/turf/snowhouse/snowhouse1_1,/area)
+"ci" = (/turf/snowhouse/snowhouse2_1,/area)
+"cj" = (/turf/snowhouse/snowhouse3_1,/area)
+"ck" = (/turf/snowhouse/snowhouse4_1,/area)
+"cl" = (/turf/snow/snowgrass,/turf/snowhouse/snowhouse0_0,/area)
+"cm" = (/turf/snowhouse/snowhouse1_0,/area)
+"cn" = (/turf/snowhouse/snowhouse2_0,/area)
+"co" = (/turf/snowhouse/snowhouse3_0,/area)
+"cp" = (/turf/snowhouse/snowhouse4_0,/area)
+"cq" = (/turf/snow/snowgrass,/turf/snow/snowtreemiddle,/turf/snow/snowtreebottom,/area)
+"cr" = (/turf/snow/snowgrass,/turf/Ice_Cave/_7,/area)
+"cs" = (/turf/snow/snowgrass,/turf/Ice_Cave/_10{density = 0},/area/Teleporting/warp{name = "snowleave"; GX = 99; GY = 57; GZ = 13})
+"ct" = (/turf/snow/snowgrass,/turf/Ice_Cave/_9,/area)
+"cu" = (/turf/Ice_Cave/_4,/area)
+"cv" = (/turf/Ice_Cave/_5,/area)
+"cw" = (/turf/Ice_Cave/_6,/area)
+
+(1,1,1) = {"
+aaabaaabababababababababababacadaeafagahaiajakaaacacacacacacacacacadadalamamamad
+aaabaaabababababacababababacanadaoapaqarasatauaaavavavavavavavavavadadalabababad
+aaabaaabacacacabanawacacacanawadaxayazaAaBaCaDaaavavavavavavavavavadadalabababad
+aaabaaacanananacabacanaEanawabadaFaGaHaIaJaKaLaaavavavavavavavavavadadalabababad
+aaabaaanabawabanawanawanabawabadaMaNaOaPaQaRaSaaanananananananananadadalabababad
+aaabaTaUaUaUaVaWaXaYaZaUaUbababbananbcabawananbdaUaUaUaUaUaUaUaUaUbeadalabababad
+aaabababababbfbgbhbibjabawanananabawabababababanabababbkblbmbnabababadalabababad
+aTaUbababaaUbobpbqbrbsaUaUaUaUaUbtbtbubvbvbtbtaUaUaUaUbwbxbybzbabababealabababad
+aabAavavavbAbBbCbDbEbFalababababananabababananabababbAbGbHbIbJavavavadalabababad
+aabAanananbAbKbLbMbNbOalabawababababababababababababbAbPbQbRbSavavavadalabababad
+aabAabababbTbTbcababbTbTababababawababawababababawabbTbTbcabbTavavavadalabababad
+aabAabawabababababawababababababababababababababababababawababavavavadalabababad
+aabAawababawababababababababawabababababababawababawababababawanananadalabababad
+aabTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTababababbTbTbTbTbTbTbTbTbTbTbTbTadalabababad
+aTaUaUaUaUbabababababaaUaUaUaUaUaUaUbubvbvbvaUaUaUaUaUaUaUaUaUaUaUaUbealabababad
+aabTbTbTbAavavavavavavalbUbTbTbTbTbTababababbTbTbTbTbTbTbTbTbTbTbTbTbTbTabababad
+aaacabbVbAavavavavavavalanabababababababababababbWbXbYbZcabWbXbYbZcaabababababad
+aaanabanbAavavavavavavalawabacabawabababababababcbcccdcecfcbcccdcecfabababababad
+aaawacabbAavavavavavavalababaEabababababababababcgchcicjckcgchcicjckacacabababad
+aaabanabbAananananananalababanabababababababababclcmcncocpclcmcncocpananabababad
+aaabawabbTbTbTbTbTbTbTbTababawababababababawababababbcababababbcabababababababad
+aaabababababababababababababababababacababababababacababababababababababacabawad
+aaabababababawabababababababababababanababababababanabababawababacabababanababad
+aaabababababababababababababacabababawababababababawababababababanababababababad
+aaababababababababawababababanababababababacabababababababababacabacabawabababad
+aaabbWbXbYbZcaacabababacababawabababababacanacacbWbXbYbZcaababanabanabababacabad
+aaaccbcccdcecfavabababanabababababacabacanabaEaEcbcccdcecfabacawabacabababanabad
+aaavcgchcicjckavabababawabababababanabanababanancgchcicjckabanacabanabacacacabad
+aaavclcmcncocpanabababababababababawababababawabclcmcncocpababanabababanananabad
+aaanbcabababababababababababababababababababababawabbcababababawababawababababad
+aTbtbtbtbtbtbtbtbtbtbtbtbtaUbubvbvbvaUbtbtbtbtbtbtbtbtbtbtbtbtbtbtbtbtbtbtbtbtbe
+bAavavavavavavavavavavavavalababababbAavavavavavavavavavavavavavavavavavavavaval
+bAavavavavavavavavavavavavalababababbAavavavavavavavavavavavavavavavavavavavaval
+bAavavavavavavavavavavavavalababababbAavavavavavavavavavavavavavavavavavavavaval
+bAavavavavavavavavavavavavalababababbAavavavavavavavavavavavavavavavavavavavaval
+bAavavavavavavavavavavavavalababababbAavavavavavavavavavavavavavavavavavavavaval
+bAavavavavavavavavavavavavalababababbAavavavavavavavavavavavavavavavavavavavaval
+bAavavavavavavavavavavavavalababababbAavavavavavavavavavavavavavavavavavavavaval
+bAcqcqcqcqcqcqcqcqcqcqcqcqalcrcscsctbAananananananananananananananananananananal
+bTbTbTbTbTbTbTbTbTbTbTbTbTbTcucvcvcwbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbTbT
+"}

@@ -1,0 +1,137 @@
+"aa" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/area)
+"ab" = (/turf/lightgrass/lightgrass36,/turf/tree/treemiddle,/area)
+"ac" = (/turf/tree/treebottom,/area)
+"ad" = (/turf/lightgrass/lightgrass36,/turf/tree/tallgrass,/area/random_battle)
+"ae" = (/turf/lightgrass/lightgrass36,/area)
+"af" = (/turf/lightgrass/lightgrass36,/turf/flower/flower1,/area)
+"ag" = (/turf/lightgrass/lightgrass40,/area)
+"ah" = (/turf/tree/treebottom,/turf/tree/treetop,/area)
+"ai" = (/turf/lightgrass/lightgrass36,/area/Teleporting/warp{name = "pinefallenter"; GX = 2; GY = 16; GZ = 5})
+"aj" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/tree/tallgrass,/area/random_battle)
+"ak" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/area/dense)
+"al" = (/turf/lightgrass/lightgrass36,/turf/flower/flower2,/area)
+"am" = (/turf/tree/smalltree,/area)
+"an" = (/turf/lightgrass/lightgrass36,/turf/Ledges/Ledges2/Ledge6,/area)
+"ao" = (/turf/lightgrass/lightgrass36,/turf/Ledges/Ledges2/Ledge2,/area)
+"ap" = (/turf/lightgrass/lightgrass36,/turf/Ledges/Ledges2/Ledge7,/area)
+"aq" = (/turf/lightgrass/lightgrass36,/area/random_battle)
+"ar" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/tree/tallgrass,/turf/tree/treetop,/area/random_battle)
+"as" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/flower/flower1,/area)
+"at" = (/turf/lightgrass/lightgrass36,/area/Teleporting/warp{name = "town1enter"; GX = 29; GY = 18; GZ = 4})
+"au" = (/turf/lightgrass/lightgrass36,/turf/tree/treemiddle,/turf/tree/treetop,/area)
+"av" = (/turf/lightgrass/lightgrass36,/turf/tree/tallgrass,/turf/tree/treetop,/area/random_battle)
+"aw" = (/turf/lightgrass/lightgrass36,/turf/tree/tallgrass,/turf/tree/treetop,/area)
+"ax" = (/turf/tree/smalltree,/turf/tree/treetop,/area)
+"ay" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/tree/treemiddle,/area)
+"az" = (/turf/lightgrass/lightgrass36,/turf/tree/tallgrass,/area)
+"aA" = (/turf/tree/treebottom,/turf/tree/treemiddle,/area)
+"aB" = (/turf/tree/treebottom,/turf/NewIcons/tree7,/area/dense)
+"aC" = (/turf/tree/treebottom,/turf/NewIcons/tree8,/area/dense)
+"aD" = (/turf/tree/treebottom,/turf/NewIcons/tree9,/area/dense)
+"aE" = (/turf/lightgrass/lightgrass36,/turf/NewIcons/tree4,/area/dense)
+"aF" = (/turf/NewIcons/tree5,/area/dense)
+"aG" = (/turf/lightgrass/lightgrass36,/turf/flower/flower2,/turf/NewIcons/tree6,/area/dense)
+"aH" = (/turf/lightgrass/lightgrass36,/turf/NewIcons/tree1,/area/dense)
+"aI" = (/turf/NewIcons/tree2,/area/dense)
+"aJ" = (/turf/lightgrass/lightgrass36,/turf/NewIcons/tree3,/area/dense)
+"aK" = (/turf/pond/pond29,/turf/pond/pond30,/area)
+"aL" = (/turf/pond/pond20,/area)
+"aM" = (/turf/Water/Water1,/turf/pond/pond5,/area)
+"aN" = (/turf/pond/pond29,/area)
+"aO" = (/turf/pond/pond21,/area)
+"aP" = (/turf/pond/pond21,/turf/islandhut/islandhut0_2,/area)
+"aQ" = (/turf/pond/pond21,/turf/islandhut/islandhut1_2,/area)
+"aR" = (/turf/pond/pond21,/turf/islandhut/islandhut2_2,/area)
+"aS" = (/turf/Water/Water1,/area)
+"aT" = (/turf/pond/pond4,/area)
+"aU" = (/turf/lightgrass/lightgrass38,/turf/movingwater/edge1,/area)
+"aV" = (/turf/lightgrass/lightgrass36,/turf/islandhut/islandhut0_1,/area)
+"aW" = (/turf/islandhut/islandhut1_1,/area)
+"aX" = (/turf/lightgrass/lightgrass36,/turf/islandhut/islandhut2_1,/area)
+"aY" = (/turf/lightgrass/lightgrass3,/turf/movingwater/edge5,/area)
+"aZ" = (/turf/Water/Water1,/turf/Azumarill,/area)
+"ba" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/turf/tree/tallgrass,/turf/tree/treetop,/area)
+"bb" = (/turf/lightgrass/lightgrass18,/turf/islandhut/islandhut0_0,/area)
+"bc" = (/turf/islandhut/islandhut1_0,/area)
+"bd" = (/turf/lightgrass/lightgrass18,/turf/islandhut/islandhut2_0,/area)
+"be" = (/turf/Water/Water1,/turf/NewIcons/tree7,/area/dense)
+"bf" = (/turf/Water/Water1,/turf/NewIcons/tree8,/area/dense)
+"bg" = (/turf/Water/Water1,/turf/NewIcons/tree9,/area/dense)
+"bh" = (/turf/logfence/logfence2,/turf/Misc/Poles,/turf/movingwater/edge3,/turf/Misc/Poles,/area)
+"bi" = (/turf/stonepath/stonepaths13,/turf/movingwater/edge3,/turf/flower/flower1,/turf/movingwater/edge3,/turf/NewIcons/tree7,/area/dense)
+"bj" = (/turf/snow/stairs,/turf/NewIcons/tree8,/area/dense)
+"bk" = (/turf/stonepath/stonepaths3,/turf/movingwater/edge3,/turf/flower/flower1,/turf/movingwater/edge3,/turf/NewIcons/tree9,/area/dense)
+"bl" = (/turf/Water/Water1,/turf/NewIcons/tree4,/area/dense)
+"bm" = (/turf/Water/Water1,/turf/NewIcons/tree6,/area/dense)
+"bn" = (/turf/stonepath/stonepaths6,/turf/NewIcons/tree4,/area/dense)
+"bo" = (/turf/stonepath/stonepaths6,/turf/NewIcons/tree6,/area/dense)
+"bp" = (/turf/Water/Water1,/turf/stonepath/stonepaths18,/area)
+"bq" = (/turf/Water/Water1,/turf/stonepath/stonepaths18,/turf/NewIcons/tree1,/area/dense)
+"br" = (/turf/stonepath/stonepaths18,/turf/Water/Water1,/turf/stonepath/stonepaths3,/turf/NewIcons/tree3,/area/dense)
+"bs" = (/turf/Water/Water1,/area/dense)
+"bt" = (/turf/Water/Water1,/turf/pond/pond32,/turf/tree/treetop,/area)
+"bu" = (/turf/pond/pond21,/turf/tree/treetop,/area)
+"bv" = (/turf/pond/pond21,/turf/stonepath/stonepaths1,/turf/tree/treetop,/turf/stonepath/stonepaths3,/turf/NewIcons/tree1,/area/dense)
+"bw" = (/turf/pond/pond21,/turf/stonepath/stonepaths1,/turf/tree/treetop,/turf/NewIcons/tree3,/area/dense)
+"bx" = (/turf/pond/pond21,/turf/stonepath/stonepaths1,/area)
+"by" = (/turf/pond/pond21,/turf/stonepath/stonepaths1,/turf/stonepath/stonepaths17,/area)
+"bz" = (/turf/stonepath/stonepaths3,/area)
+"bA" = (/turf/pond/pond21,/turf/newsign/newsign4,/area/dense)
+"bB" = (/turf/pond/pond21,/turf/newsign/newsign2,/area/dense)
+"bC" = (/turf/Water/Water1,/turf/pond/pond31,/area)
+"bD" = (/turf/lightgrass/lightgrass36,/turf/newsign/newsign3,/area/dense)
+"bE" = (/turf/lightgrass/lightgrass36,/turf/newsign/newsign1,/area/dense)
+"bF" = (/turf/lightgrass/lightgrass36,/turf/NewIcons/tree7,/area/dense)
+"bG" = (/turf/lightgrass/lightgrass36,/turf/NewIcons/tree8,/area/dense)
+"bH" = (/turf/lightgrass/lightgrass36,/turf/NewIcons/tree9,/area/dense)
+"bI" = (/turf/lightgrass/lightgrass36,/turf/NewIcons/tree6,/area/dense)
+"bJ" = (/turf/lightgrass/lightgrass36,/turf/tree/treemiddle,/area/random_battle)
+"bK" = (/turf/lightgrass/lightgrass36,/turf/tree/tallgrass,/turf/NewIcons/tree1,/turf/tree/treetop,/area/dense)
+"bL" = (/turf/NewIcons/tree2,/turf/tree/treetop,/area/dense)
+"bM" = (/turf/lightgrass/lightgrass36,/turf/tree/tallgrass,/turf/NewIcons/tree3,/turf/tree/treetop,/area/dense)
+"bN" = (/turf/lightgrass/lightgrass36,/turf/tree/treemiddle,/area/dense)
+"bO" = (/turf/lightgrass/lightgrass36,/turf/flower/flower2,/area/random_battle)
+"bP" = (/turf/lightgrass/lightgrass36,/turf/tree/treetop,/area/random_battle)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abababababababacacacacacacacacacacacacacababababababababababacacacacacacacacacac
+abababababababadaeafadaeadaeadadaeadaeagababababababababahahaeadaeadadaeaeaeaeai
+abababababababafadadaeaeaeaeaeaeaeafadaeababababababababahacaeaeaeadajaaaaaaaaak
+abababababababaeadalaeaeaeaeaeaeaeadaladababababababababacadadadadaeabababababab
+ababababababacadafadaeaeaeaeaeaeaeaeadafababababababababamaeaeaeaeadabababababab
+ababababababadaladaeadaaanaoapaeaeanaoapabababacacacacacaeadadadadaeabababababab
+ababababababaqadaeadaaabamalamaeaeamalamabababadadaeadadadadadadaeadabababababab
+abababababacaeafadafababaeaeaeaeaeadadadabababaeadaeadadadadadadadadabababababab
+abababababaeadadaeadababaaadadaeadaeadafabababadaeadadaeadadadadaeadabababababab
+acacacacacadaeadaeadabababarasadadadadadabababadadaqaeadadadadadaeadabababababab
+aeaeaeaeaeaeaeaeaeaeabababababadadadadadabababaeadaqadadaeadadadadadabababababab
+ataeaeaeaeaeaeaeaeaeabababauauanapaeanapabababavaaavavaaadawadaeaeadabababababab
+ataeaeaeaeaeaeaeaeaeabababababamafadafamacacababababababaxabadadadaeabababababab
+aeaeaeaeaeaeaeaeaeaeababayayacadadadadaeadadababababababababaeaeadadacacacacabab
+aaaaaaazaeazadaaaaaaayayacacaeadaeadaeaeaeaeabaAaAabababababadadaeaeadadadadabab
+abababaeaaaeadaAaBaCaDacadadadadadadadaeawaeaAababaAaAaAaAaAaqadaeadadadadadaAaA
+abababaaabaaaaabaEaFaGadadadadadadadaladabadacacacacacacacacadaeadadaeadadadabab
+ababababababababaHaIaJadaeaeaeadaeadaeaeabadadaKaLaLaLaLaLaLaLaLaLaLaMaeadadayab
+ababababababababaladadadadaealadadadadaeabaeadaNaOaPaQaRaOaSaSaSaSaSaTadaeadacab
+ababababababababadadadadadadadadadadadadabawaaaNaUaVaWaXaYaZaSaSaSaSaTaeadadbaab
+ababagabababababadaeaeadaeadadaeadaeaeadaAaAaAaNaUbbbcbdaYbebfbgaSaSaTadaeadaAaA
+acabazabacabababadadaeadaeadadadadadaeadabababaNbhbibjbkbhblaFbmaSaSaTadadadabay
+azabaeabazabababadadadaeadadadadadaladadaAaAaAaNaZbnaFbobpbqaIbrbsbsaTadadaeayab
+aeacazacaeababacadaeadadadadaaaaaaaeaeaeacababbtbubvaIbwbxbxbybzbAbBbCaeadadabab
+azazazazazababagadaeadadadadacacacaeaaazadacaAabaAaAawacaaafaeaebDbEadadaqadabab
+azaeaeaeazababadaeadadaeadadadbFbGbHabaaaeadababababaAbaacaeaeadadadaeadadadabab
+aaazazazazababaaadadadadaeadadaEaFbIabaAaaaaabababababaAaeaeadadadadadadaeadbJab
+abaaazazaeacacacaeadadaeaaaaaabKbLbMababababacacabababayacadaeadadaeaearararabab
+ababaaaaazazaeadadadaeaeacacababababbNbNabacadaeababayacamaeadadadamaaababababab
+ababababaaazaeaeadaqaeadadaeaAaAaAaAabacacadaeadabayaAaaaeadadaeadaeabababababab
+abababababazadadadadadaeadadababababacadaeadaeadabaAayabadadadasavavabababababab
+abababababazadaeaeadadaeaaaaabababacadaeaeadaaaaababaAayadaqadababababababababab
+abababababaaavavaeadaeadababababacadadaeaeaaababababayacadadaeababababababababab
+ababababababababadadadaeacacacacagadadadaaabababayayacafadaeadababababababababab
+abababababababacaeadaeadaeadaeadadafadadacacacacacacadadadadaeababababababababab
+abababababababaaadaladaeadbOadaeaeazaqadaeaeadaeadadadaeaeadaaababababababababab
+ababababababababadadaeadadadaeadadaeaeaeadadaeaeaeaeadadadaaabababababababababab
+ababababababababaaaabPaaaabPaabPaabPbPbPaabPaabPaaaaaaaaaaababababababababababab
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+"}
