@@ -17,7 +17,7 @@ The source carries the full type chart — Normal, Water, Fire, Grass, Poison an
 | **Contents** | 40 source files · 19 maps · 335 icon sheets · 242 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/pokemon-bayshue
+https://atomixentertainment.org/pokemon-bayshue
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
